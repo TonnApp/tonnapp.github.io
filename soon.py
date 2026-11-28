@@ -5,16 +5,16 @@ BADGE = {"en": "In development", "uk": "У розробці", "es": "En desarrol
          "tr": "Geliştiriliyor", "it": "In sviluppo"}
 
 SOON = [
- ("TonnProSport", {
-  "en": "All-in-one offline app: yoga, gym, stretching, outdoor and daily workouts, breathing and meditation.",
-  "uk": "Усе в одному офлайн-додатку: йога, зал, розтяжка, тренування просто неба й щоденні вправи, дихання та медитації.",
-  "es": "Todo en una app sin conexión: yoga, gimnasio, estiramientos, entrenamiento al aire libre y diario, respiración y meditación.",
-  "de": "Alles in einer Offline-App: Yoga, Fitnessstudio, Dehnen, Outdoor- und Tagestraining, Atmung und Meditation.",
-  "fr": "Tout en une appli hors ligne : yoga, salle, étirements, entraînement en plein air et quotidien, respiration et méditation.",
-  "pt": "Tudo num só app offline: yoga, ginásio, alongamento, treino ao ar livre e diário, respiração e meditação.",
-  "pl": "Wszystko w jednej aplikacji offline: joga, siłownia, rozciąganie, trening na dworze i codzienny, oddychanie i medytacja.",
-  "tr": "Hepsi bir arada çevrimdışı uygulama: yoga, spor salonu, esneme, açık hava ve günlük antrenman, nefes ve meditasyon.",
-  "it": "Tutto in un'unica app offline: yoga, palestra, stretching, allenamento all'aperto e quotidiano, respirazione e meditazione."}),
+ ("TonnCalis", {
+  "en": "Offline calisthenics app: skill tree with tests, timed workouts and programs.",
+  "uk": "Офлайн-застосунок для калістеніки: дерево навичок із тестами, комплекси на час і програми.",
+  "es": "App de calistenia sin conexión: árbol de habilidades con tests, entrenos cronometrados y programas.",
+  "de": "Offline-Calisthenics-App: Skill-Baum mit Tests, Zeit-Workouts und Programme.",
+  "fr": "Appli de callisthénie hors ligne : arbre de compétences avec tests, entraînements chronométrés et programmes.",
+  "pt": "App de calistenia offline: árvore de habilidades com testes, treinos cronometrados e programas.",
+  "pl": "Aplikacja do kalisteniki offline: drzewko umiejętności z testami, treningi na czas i programy.",
+  "tr": "Çevrimdışı calisthenics uygulaması: testli yetenek ağacı, süreli antrenmanlar ve programlar.",
+  "it": "App di calisthenics offline: albero delle abilità con test, allenamenti a tempo e programmi."}),
  ("TonnPower", {
   "en": "Offline gym workout diary: machines, dumbbells and barbell.",
   "uk": "Офлайн-щоденник тренувань у залі: тренажери, гантелі й штанга.",
@@ -55,14 +55,14 @@ SOON = [
   "pl": "Aplikacja offline do codziennych ćwiczeń ze śledzeniem postępów.",
   "tr": "İlerleme takipli, günlük egzersizler için çevrimdışı uygulama.",
   "it": "App offline per esercizi quotidiani con monitoraggio dei progressi."}),
- ("TonnCalis", {
-  "en": "Offline calisthenics app: skill tree with tests, timed workouts and programs.",
-  "uk": "Офлайн-застосунок для калістеніки: дерево навичок із тестами, комплекси на час і програми.",
-  "es": "App de calistenia sin conexión: árbol de habilidades con tests, entrenos cronometrados y programas.",
-  "de": "Offline-Calisthenics-App: Skill-Baum mit Tests, Zeit-Workouts und Programme.",
-  "fr": "Appli de callisthénie hors ligne : arbre de compétences avec tests, entraînements chronométrés et programmes.",
-  "pt": "App de calistenia offline: árvore de habilidades com testes, treinos cronometrados e programas.",
-  "pl": "Aplikacja do kalisteniki offline: drzewko umiejętności z testami, treningi na czas i programy.",
-  "tr": "Çevrimdışı calisthenics uygulaması: testli yetenek ağacı, süreli antrenmanlar ve programlar.",
-  "it": "App di calisthenics offline: albero delle abilità con test, allenamenti a tempo e programmi."}),
+ ("TonnProSport", {
+  "en": "All-in-one offline app: yoga, gym, stretching, outdoor and daily workouts, breathing and meditation.",
+  "uk": "Усе в одному офлайн-додатку: йога, зал, розтяжка, тренування просто неба й щоденні вправи, дихання та медитації.",
+  "es": "Todo en una app sin conexión: yoga, gimnasio, estiramientos, entrenamiento al aire libre y diario, respiración y meditación.",
+  "de": "Alles in einer Offline-App: Yoga, Fitnessstudio, Dehnen, Outdoor- und Tagestraining, Atmung und Meditation.",
+  "fr": "Tout en une appli hors ligne : yoga, salle, étirements, entraînement en plein air et quotidien, respiration et méditation.",
+  "pt": "Tudo num só app offline: yoga, ginásio, alongamento, treino ao ar livre e diário, respiração e meditação.",
+  "pl": "Wszystko w jednej aplikacji offline: joga, siłownia, rozciąganie, trening na dworze i codzienny, oddychanie i medytacja.",
+  "tr": "Hepsi bir arada çevrimdışı uygulama: yoga, spor salonu, esneme, açık hava ve günlük antrenman, nefes ve meditasyon.",
+  "it": "Tutto in un'unica app offline: yoga, palestra, stretching, allenamento all'aperto e quotidiano, respirazione e meditazione."}),
 ]
