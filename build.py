@@ -164,7 +164,7 @@ def home_page(lang):
         extra = f'<p style="margin-top:10px"><a class="btn sm" href="{play}" rel="noopener">Google Play</a></p>' if live else f'<span class="badge">{BADGE[lang]}</span>'
         cards += card(n.lower(), n, tx[lang], extra, not live)
     return head(lang, d["home_title"], d["home_desc"], urlfn(lang), alts_for(urlfn), ld) + \
-        f'<header><b>Tonn</b>{hnav(lang, urlfn)}</header><main><section class="hero home"><div><h1>{d["home_h1"]}</h1><p style="font-size:19px">{d["home_lead"]}</p></div></section>{guides_block(lang)}<div class="grid">{cards}</div></main><footer><p>© TonnProSport</p></footer></div></body></html>'
+        f'<header><b>Tonn</b>{hnav(lang, urlfn)}</header><main><section class="hero home"><div><h1>{d["home_h1"]}</h1><p style="font-size:19px">{d["home_lead"]}</p></div></section><div class="grid">{cards}</div></main><footer><p>© TonnProSport</p></footer></div></body></html>'
 
 
 def soon_page(lang, name, texts):
