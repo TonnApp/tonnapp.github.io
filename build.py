@@ -3,6 +3,7 @@
 import json, pathlib, re
 from langs import L, NAMES
 from aim_langs import AIM
+from calis_langs import CALIS
 from soon import SOON, BADGE
 from posts import POSTS, DISCLAIMER
 from features import FEAT, APP_FEATS, TAGS, COMMON, ORDER
@@ -17,6 +18,9 @@ APPS = [("tonnyog", "TonnYog", PLAY)]    # сюди додаються інші 
 # Коли додаток вийде: вписати сюди посилання (AIM_PLAY = "https://play.google.com/store/apps/details?id=com.TonnProSport.Tonn_AIM"),
 # запустити build.py — сторінка стане звичайною (кнопка Google Play, індексація, sitemap, картка на головній).
 AIM_PLAY = None
+# TonnCalis: так само, як TonnAIM (полна сторінка, але «У розробці», noindex, поза sitemap) — доки CALIS_PLAY = None.
+CALIS_PLAY = None
+PLAY_OF = {"TonnAIM": lambda: AIM_PLAY, "TonnCalis": lambda: CALIS_PLAY}
 
 
 def pre(lang):                           # англійська — у корені, решта — у /<мова>/
@@ -75,7 +79,7 @@ def head(lang, title, desc, canon, alts, extra="", image=None):
 <style>{CSS}</style>{extra}</head><body><div class="w">"""
 
 
-ACCENT = {"tonnyog": "#2f6b3a", "tonnaim": "#b04a8c", "tonnfit": "#d96a00", "tonnpower": "#566a8e",
+ACCENT = {"tonnyog": "#2f6b3a", "tonnaim": "#b04a8c", "tonncalis": "#b36b00", "tonnfit": "#d96a00", "tonnpower": "#566a8e",
           "tonnworkout": "#00833a", "tonnprosport": "#3d3d3d"}
 
 def accent(slug):
@@ -125,6 +129,8 @@ def app_page(lang, slug, name, play, texts=None, shots_prefix="", og=None, icon=
     btn = f'<a class="btn" href="{play}" rel="noopener">{d["cta"]}</a>' if live else f'<span class="btn off" aria-disabled="true">{BADGE[lang]}</span>'
     more = yoga_link(lang) if slug == "tonnyog" else hub_link(lang, HUB_MAIN_BY_APP.get(slug, ""))
     gp = f'<a href="{play}" rel="noopener">Google Play</a>' if live else ""
+    # політика й умови — лише якщо файли існують (для TonnCalis їх ще немає)
+    legal = "".join(f'<a href="{SITE}/{slug}/{f}">{d[k]}</a>' for f, k in (("privacy-policy.html", "priv"), ("terms-of-use.html", "terms")) if (ROOT / slug / f).exists())
     return h + f"""
 <header><b><a href="{url_home(lang)}" style="text-decoration:none">Tonn</a> / {name}</b>{hnav(lang, urlfn)}</header>
 <main><section class="hero"><div><h1>{d['h1']}</h1><p>{d['lead']}</p>
@@ -134,7 +140,7 @@ def app_page(lang, slug, name, play, texts=None, shots_prefix="", og=None, icon=
 <h2>{d['feat_h']}</h2><div class="grid">{feats}</div>
 {more}<div class="band"><h2 style="margin-top:0">{d['lvl_h']}</h2><p>{d['lvl']}</p><p>{btn}</p></div>
 <h2>{d['faq_h']}</h2>{faqs}</main>
-<footer><a href="{url_home(lang)}">{d['all']}</a><a href="{SITE}/{slug}/privacy-policy.html">{d['priv']}</a><a href="{SITE}/{slug}/terms-of-use.html">{d['terms']}</a>{gp}<p>© TonnProSport · {d['foot']}</p></footer>
+<footer><a href="{url_home(lang)}">{d['all']}</a>{legal}{gp}<p>© TonnProSport · {d['foot']}</p></footer>
 </div></body></html>"""
 
 
@@ -153,8 +159,9 @@ def home_page(lang):
         return f'<div class="card app{" soon" if soon else ""}">{logo(slug, name)}<div><h3><a href="{url_app(lang, slug)}">{name}</a></h3><p>{text}</p>{extra}</div></div>'
     cards = "".join(card(s, n, d["card"], f'<p style="margin-top:10px"><a class="btn sm" href="{pl}" rel="noopener">Google Play</a></p>', False) for s, n, pl in APPS)
     for n, tx in SOON:
-        live = n == "TonnAIM" and AIM_PLAY
-        extra = f'<p style="margin-top:10px"><a class="btn sm" href="{AIM_PLAY}" rel="noopener">Google Play</a></p>' if live else f'<span class="badge">{BADGE[lang]}</span>'
+        play = PLAY_OF[n]() if n in PLAY_OF else None
+        live = bool(play)
+        extra = f'<p style="margin-top:10px"><a class="btn sm" href="{play}" rel="noopener">Google Play</a></p>' if live else f'<span class="badge">{BADGE[lang]}</span>'
         cards += card(n.lower(), n, tx[lang], extra, not live)
     return head(lang, d["home_title"], d["home_desc"], urlfn(lang), alts_for(urlfn), ld) + \
         f'<header><b>Tonn</b>{hnav(lang, urlfn)}</header><main><section class="hero home"><div><h1>{d["home_h1"]}</h1><p style="font-size:19px">{d["home_lead"]}</p></div></section>{guides_block(lang)}<div class="grid">{cards}</div></main><footer><p>© TonnProSport</p></footer></div></body></html>'
@@ -204,7 +211,7 @@ BLOG_T = {
         "tryh": "Практикуйте з додатком", "get": "Завантажити в Google Play", "soon": "у розробці", "tryy": "А поки що спробуйте пози в TonnYog", "pub": "Опубліковано"},
 }
 APP_NAMES = {"tonnyog": "TonnYog", "tonnpower": "TonnPower", "tonnfit": "TonnFit",
-             "tonnworkout": "TonnWorkout", "tonnaim": "TonnAIM", "tonnprosport": "TonnProSport"}
+             "tonnworkout": "TonnWorkout", "tonnaim": "TonnAIM", "tonncalis": "TonnCalis", "tonnprosport": "TonnProSport"}
 
 def url_blog(lang): return f"{SITE}/{pre(lang)}blog/"
 def url_post(lang, slug): return f"{SITE}/{pre(lang)}blog/{slug}/"
@@ -349,7 +356,7 @@ for _k in ["breathing"] + HUB_ORDER:
         for _s in _g:
             HUB_OF.setdefault(_s, _k)
 HUB_MAIN_BY_APP = {"tonnyog": "yoga", "tonnpower": "strength", "tonnfit": "home-workouts",
-                   "tonnaim": "home-workouts", "tonnworkout": "outdoor"}
+                   "tonnaim": "home-workouts", "tonncalis": "home-workouts", "tonnworkout": "outdoor"}
 
 def url_hub(lang, key): return f"{SITE}/{pre(lang)}{HUBS[key]['dir']}/"
 def url_yoga(lang): return url_hub(lang, "yoga")
@@ -482,6 +489,8 @@ for lang in LANGS:
     for name, texts in SOON:
         if name == "TonnAIM":
             write(f"{pre(lang)}tonnaim/index.html", app_page(lang, "tonnaim", "TonnAIM", AIM_PLAY, AIM[lang], "tonnaim-", f"{SITE}/img/og-tonnaim.jpg", f"{SITE}/img/apps/tonnaim.png"))
+        elif name == "TonnCalis":
+            write(f"{pre(lang)}tonncalis/index.html", app_page(lang, "tonncalis", "TonnCalis", CALIS_PLAY, CALIS[lang], "tonncalis-", f"{SITE}/img/og-tonncalis.jpg", f"{SITE}/img/apps/tonncalis.png"))
         else:
             write(f"{pre(lang)}{name.lower()}/index.html", soon_page(lang, name, texts))
 
@@ -532,8 +541,10 @@ slugs = [s for s, _, _ in APPS] + [n.lower() for n, _ in SOON]
 body = sm_entry(url_home) + "".join(sm_entry(lambda c, s=s: url_app(c, s)) for s, _, _ in APPS)
 if AIM_PLAY:
     body += sm_entry(lambda c: url_app(c, "tonnaim"))
+if CALIS_PLAY:
+    body += sm_entry(lambda c: url_app(c, "tonncalis"))
 body += "".join(sm_blog(lambda c, k=k: url_hub(c, k)) for k in HUB_ORDER) + sm_blog(url_blog) + "".join(sm_blog(lambda c, q=q: url_post(c, q["slug"])) for q in POSTS)
-body += "".join(f"<url><loc>{SITE}/{s}/{f}</loc></url>\n" for s in slugs for f in ("privacy-policy.html", "terms-of-use.html"))
+body += "".join(f"<url><loc>{SITE}/{s}/{f}</loc></url>\n" for s in slugs for f in ("privacy-policy.html", "terms-of-use.html") if (ROOT / s / f).exists())
 write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + body + "</urlset>\n")
 # Простий sitemap без hreflang (резервний): лише <loc> і <lastmod>.
 import re as _re

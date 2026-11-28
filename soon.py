@@ -55,4 +55,14 @@ SOON = [
   "pl": "Aplikacja offline do codziennych ćwiczeń ze śledzeniem postępów.",
   "tr": "İlerleme takipli, günlük egzersizler için çevrimdışı uygulama.",
   "it": "App offline per esercizi quotidiani con monitoraggio dei progressi."}),
+ ("TonnCalis", {
+  "en": "Offline calisthenics app: skill tree with tests, timed workouts and programs.",
+  "uk": "Офлайн-застосунок для калістеніки: дерево навичок із тестами, комплекси на час і програми.",
+  "es": "App de calistenia sin conexión: árbol de habilidades con tests, entrenos cronometrados y programas.",
+  "de": "Offline-Calisthenics-App: Skill-Baum mit Tests, Zeit-Workouts und Programme.",
+  "fr": "Appli de callisthénie hors ligne : arbre de compétences avec tests, entraînements chronométrés et programmes.",
+  "pt": "App de calistenia offline: árvore de habilidades com testes, treinos cronometrados e programas.",
+  "pl": "Aplikacja do kalisteniki offline: drzewko umiejętności z testami, treningi na czas i programy.",
+  "tr": "Çevrimdışı calisthenics uygulaması: testli yetenek ağacı, süreli antrenmanlar ve programlar.",
+  "it": "App di calisthenics offline: albero delle abilità con test, allenamenti a tempo e programmi."}),
 ]
