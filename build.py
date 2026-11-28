@@ -353,6 +353,7 @@ HUB_ORDER = ["yoga", "stretching", "strength", "home-workouts", "outdoor", "brea
 # Польська версія блогу додається порціями (blog_pl.py): сторінка є лише там, де є переклад.
 import blog_pl
 import blog_pl_2  # порція 2 (доповнює словники blog_pl)
+import blog_pl_3  # порція 3
 BLOG_T["pl"] = blog_pl.BLOG_T_PL
 DISCLAIMER["pl"] = blog_pl.DISCLAIMER_PL
 for _k, _v in blog_pl.HUB_PL.items():
