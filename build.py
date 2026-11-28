@@ -201,7 +201,7 @@ def soon_page(lang, name, texts):
 </div></body></html>"""
 
 
-BLOG_LANGS = ["en", "uk", "pl"]
+BLOG_LANGS = ["en", "uk", "pl", "de"]
 BLOG_T = {
  "en": {"blog": "Blog", "title": "Tonn blog – yoga, stretching and breathing guides", "desc": "Practical guides on yoga for beginners, stretching, breathing and healthy habits from the Tonn apps team.", "h1": "Tonn blog",
         "lead": "Practical guides on yoga, stretching and breathing.", "min": "min read", "related": "More articles",
@@ -351,16 +351,22 @@ HUBS["breathing"] = _hub("breathing", [
 HUB_ORDER = ["yoga", "stretching", "strength", "home-workouts", "outdoor", "breathing"]
 
 # Польська версія блогу додається порціями (blog_pl.py): сторінка є лише там, де є переклад.
-import blog_pl
-import blog_pl_2  # порція 2 (доповнює словники blog_pl)
-import blog_pl_3  # порція 3
-BLOG_T["pl"] = blog_pl.BLOG_T_PL
-DISCLAIMER["pl"] = blog_pl.DISCLAIMER_PL
-for _k, _v in blog_pl.HUB_PL.items():
-    HUBS[_k]["T"]["pl"] = _v
-for _p in POSTS:
-    if _p["slug"] in blog_pl.POSTS_PL:
-        _p["pl"] = blog_pl.POSTS_PL[_p["slug"]]
+import importlib
+for _lg in ("pl", "de"):
+    _m = importlib.import_module(f"blog_{_lg}")
+    for _n in (2, 3):                       # порції перекладу: blog_<мова>_2.py, _3.py (доповнюють словники основного модуля)
+        try:
+            importlib.import_module(f"blog_{_lg}_{_n}")
+        except ModuleNotFoundError:
+            pass
+    BLOG_T[_lg] = getattr(_m, "BLOG_T_" + _lg.upper())
+    DISCLAIMER[_lg] = getattr(_m, "DISCLAIMER_" + _lg.upper())
+    for _k, _v in getattr(_m, "HUB_" + _lg.upper()).items():
+        HUBS[_k]["T"][_lg] = _v
+    _tr = getattr(_m, "POSTS_" + _lg.upper())
+    for _p in POSTS:
+        if _p["slug"] in _tr:
+            _p[_lg] = _tr[_p["slug"]]
 
 def hubs_in(lang): return [k for k in HUB_ORDER if lang in HUBS[k]["T"]]
 def hub_langs(key): return [l for l in BLOG_LANGS if l in HUBS[key]["T"]]
