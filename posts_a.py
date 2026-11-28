@@ -302,7 +302,7 @@ MORE = [
  },
 },
 {
- "slug": "yoga-for-men-myths-and-benefits", "date": D, "image": "dog", "app": "tonnyog",
+ "slug": "yoga-for-men-myths-and-benefits", "date": D, "image": "triangle", "app": "tonnyog",
  "en": {
   "title": "Yoga for Men: Myths, Benefits and Where to Start",
   "desc": "Yoga for men: common myths about flexibility, the benefits for strength and recovery, and a simple starting plan.",
@@ -595,7 +595,7 @@ MORE = [
  },
 },
 {
- "slug": "guided-breathing-circle-explained", "date": D, "image": "twist", "app": "tonnyog",
+ "slug": "guided-breathing-circle-explained", "date": D, "image": "child", "app": "tonnyog",
  "en": {
   "title": "What Is a Guided Breathing Circle and Why It Works",
   "desc": "A guided breathing circle is a visual pacer for slow breathing. Learn how it works, how to use it and who benefits.",

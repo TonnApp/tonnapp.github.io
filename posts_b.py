@@ -718,7 +718,7 @@ MORE = [
  },
 },
 {
- "slug": "why-offline-fitness-apps-are-better", "date": D, "image": "m_squat", "app": "tonnprosport",
+ "slug": "why-offline-fitness-apps-are-better", "date": D, "image": "m_glute", "app": "tonnprosport",
  "en": {
   "title": "Why Offline Fitness Apps Are More Convenient",
   "desc": "The advantages of offline fitness apps: no internet needed, better privacy, no interruptions and lower data and battery use.",
