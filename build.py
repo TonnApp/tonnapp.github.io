@@ -201,7 +201,7 @@ def soon_page(lang, name, texts):
 </div></body></html>"""
 
 
-BLOG_LANGS = ["en", "uk", "pl", "de", "es"]
+BLOG_LANGS = ["en", "uk", "pl", "de", "es", "fr"]
 BLOG_T = {
  "en": {"blog": "Blog", "title": "Tonn blog – yoga, stretching and breathing guides", "desc": "Practical guides on yoga for beginners, stretching, breathing and healthy habits from the Tonn apps team.", "h1": "Tonn blog",
         "lead": "Practical guides on yoga, stretching and breathing.", "min": "min read", "related": "More articles",
@@ -352,7 +352,7 @@ HUB_ORDER = ["yoga", "stretching", "strength", "home-workouts", "outdoor", "brea
 
 # Польська версія блогу додається порціями (blog_pl.py): сторінка є лише там, де є переклад.
 import importlib
-for _lg in ("pl", "de", "es"):
+for _lg in ("pl", "de", "es", "fr"):
     _m = importlib.import_module(f"blog_{_lg}")
     for _n in (2, 3):                       # порції перекладу: blog_<мова>_2.py, _3.py (доповнюють словники основного модуля)
         try:
