@@ -201,7 +201,7 @@ def soon_page(lang, name, texts):
 </div></body></html>"""
 
 
-BLOG_LANGS = ["en", "uk"]
+BLOG_LANGS = ["en", "uk", "pl"]
 BLOG_T = {
  "en": {"blog": "Blog", "title": "Tonn blog – yoga, stretching and breathing guides", "desc": "Practical guides on yoga for beginners, stretching, breathing and healthy habits from the Tonn apps team.", "h1": "Tonn blog",
         "lead": "Practical guides on yoga, stretching and breathing.", "min": "min read", "related": "More articles",
@@ -217,7 +217,7 @@ def url_blog(lang): return f"{SITE}/{pre(lang)}blog/"
 def url_post(lang, slug): return f"{SITE}/{pre(lang)}blog/{slug}/"
 
 def hnav(lang, urlfn, langs=None):
-    bl = (f'<a class="bl" href="{url_blog(lang)}">{BLOG_T[lang]["blog"]}</a>' + "".join(f'<a class="bl" href="{url_hub(lang, k)}">{HUBS[k]["T"][lang]["nav"]}</a>' for k in HUB_ORDER)) if lang in BLOG_LANGS else ""
+    bl = (f'<a class="bl" href="{url_blog(lang)}">{BLOG_T[lang]["blog"]}</a>' + "".join(f'<a class="bl" href="{url_hub(lang, k)}">{HUBS[k]["T"][lang]["nav"]}</a>' for k in hubs_in(lang))) if lang in BLOG_LANGS else ""
     return f'<div class="hr"><nav class="hn">{bl}</nav>{switcher(lang, urlfn, langs)}</div>'
 
 def _hub(dir_, groups, apps, image, en, uk):
@@ -349,6 +349,25 @@ HUBS["breathing"] = _hub("breathing", [
   "app_p": "TonnYog це офлайн-додаток для йоги на Android: програми на 30 днів, заняття з голосовим супроводом, довідник поз із зображеннями й конструктор власних програм."})
 
 HUB_ORDER = ["yoga", "stretching", "strength", "home-workouts", "outdoor", "breathing"]
+
+# Польська версія блогу додається порціями (blog_pl.py): сторінка є лише там, де є переклад.
+import blog_pl
+BLOG_T["pl"] = blog_pl.BLOG_T_PL
+DISCLAIMER["pl"] = blog_pl.DISCLAIMER_PL
+for _k, _v in blog_pl.HUB_PL.items():
+    HUBS[_k]["T"]["pl"] = _v
+for _p in POSTS:
+    if _p["slug"] in blog_pl.POSTS_PL:
+        _p["pl"] = blog_pl.POSTS_PL[_p["slug"]]
+
+def hubs_in(lang): return [k for k in HUB_ORDER if lang in HUBS[k]["T"]]
+def hub_langs(key): return [l for l in BLOG_LANGS if l in HUBS[key]["T"]]
+def post_langs(p): return [l for l in BLOG_LANGS if l in p]
+def hub_of(lang, slug):
+    for k in ["breathing"] + HUB_ORDER:
+        if lang in HUBS[k]["T"] and any(slug in g for g in HUBS[k]["groups"]):
+            return k
+    return None
 HUB_T = {l: HUBS["yoga"]["T"][l] for l in ("en", "uk")}
 HUB_OF = {}
 for _k in ["breathing"] + HUB_ORDER:
@@ -362,7 +381,7 @@ def url_hub(lang, key): return f"{SITE}/{pre(lang)}{HUBS[key]['dir']}/"
 def url_yoga(lang): return url_hub(lang, "yoga")
 
 def hub_link(lang, key):
-    if lang not in BLOG_LANGS or key not in HUBS:
+    if lang not in BLOG_LANGS or key not in HUBS or lang not in HUBS[key]["T"]:
         return ""
     return f'<p><a href="{url_hub(lang, key)}"><strong>{HUBS[key]["T"][lang]["h1"]} →</strong></a></p>'
 
@@ -372,19 +391,22 @@ def yoga_link(lang):
 def topics_nav(lang):
     if lang not in BLOG_LANGS:
         return ""
-    links = "".join(f'<a href="{url_hub(lang, k)}">{HUBS[k]["T"][lang]["nav"]}</a>' for k in HUB_ORDER)
+    links = "".join(f'<a href="{url_hub(lang, k)}">{HUBS[k]["T"][lang]["nav"]}</a>' for k in hubs_in(lang))
     return f'<nav class="topics" aria-label="Topics">{links}</nav>'
 
 def hub_page(lang, key):
     H = HUBS[key]; h = H["T"][lang]; bt = BLOG_T[lang]
     by = {p["slug"]: p for p in POSTS}
     urlfn = lambda c: url_hub(c, key)
-    alts = [("en", urlfn("en")), ("uk", urlfn("uk")), ("x-default", urlfn("en"))]
+    alts = [(c, urlfn(c)) for c in hub_langs(key)] + [("x-default", urlfn("en"))]
     secs = ""; items = []
     for title, slugs in zip(h["groups"], H["groups"]):
         cards = ""
         for s in slugs:
-            p = by[s]; items.append(url_post(lang, s))
+            p = by[s]
+            if lang not in p:
+                continue
+            items.append(url_post(lang, s))
             cards += (f'<div class="card pc"><a href="{url_post(lang, s)}"><img src="{SITE}/img/blog/{p["image"]}.jpg" width="900" height="507" loading="lazy" alt="{p[lang]["title"]}"></a>'
                       f'<div class="tx"><h3><a href="{url_post(lang, s)}">{p[lang]["title"]}</a></h3><p>{p[lang]["desc"]}</p></div></div>')
         secs += f'<h2>{title}</h2><div class="grid">{cards}</div>'
@@ -402,7 +424,7 @@ def hub_page(lang, key):
         names = " · ".join(f'<a href="{url_app(lang, a)}"><strong>{APP_NAMES[a]}</strong></a>' for a in H["apps"])
         cta = f'<p>{names} — {bt["soon"]}.</p><p>{bt["tryy"]}:</p><a class="btn" href="{PLAY}" rel="noopener">{bt["get"]}</a>'
     return head(lang, h["title"], h["desc"], urlfn(lang), alts, ldx, f"{SITE}/img/blog/{H['image']}.jpg") + \
-        f'<header><b><a href="{url_home(lang)}" style="text-decoration:none">Tonn</a> / {h["nav"]}</b>{hnav(lang, urlfn, BLOG_LANGS)}</header>' \
+        f'<header><b><a href="{url_home(lang)}" style="text-decoration:none">Tonn</a> / {h["nav"]}</b>{hnav(lang, urlfn, hub_langs(key))}</header>' \
         f'<main><h1>{h["h1"]}</h1>{intro}{secs}' \
         f'<div class="band"><h2 style="margin-top:0">{h["app_h"]}</h2><p>{h["app_p"]}</p>{cta if H["apps"] != ["tonnyog"] else "<p>" + cta + "</p>"}</div>' \
         f'<p class="disc">{DISCLAIMER[lang]}</p></main>' \
@@ -434,11 +456,11 @@ def render_body(lang, html):
 
 def blog_index(lang):
     bt = BLOG_T[lang]
-    alts = [("en", url_blog("en")), ("uk", url_blog("uk")), ("x-default", url_blog("en"))]
+    alts = [(c, url_blog(c)) for c in BLOG_LANGS] + [("x-default", url_blog("en"))]
     cards = "".join(
         f'<div class="card pc"><a href="{url_post(lang, p["slug"])}"><img src="{SITE}/img/blog/{p["image"]}.jpg" width="900" height="507" loading="lazy" alt="{p[lang]["title"]}"></a>'
         f'<div class="tx"><h3><a href="{url_post(lang, p["slug"])}">{p[lang]["title"]}</a></h3><p>{p[lang]["desc"]}</p>'
-        f'<p class="meta">{reading_min(p[lang]["body"])} {bt["min"]}</p></div></div>' for p in POSTS)
+        f'<p class="meta">{reading_min(p[lang]["body"])} {bt["min"]}</p></div></div>' for p in POSTS if lang in p)
     return head(lang, bt["title"], bt["desc"], url_blog(lang), alts) + \
         f'<header><b><a href="{url_home(lang)}" style="text-decoration:none">Tonn</a> / {bt["blog"]}</b>{hnav(lang, url_blog, BLOG_LANGS)}</header>' \
         f'<main><h1>{bt["h1"]}</h1><p>{bt["lead"]}</p><div class="grid">{cards}</div></main>' \
@@ -447,7 +469,7 @@ def blog_index(lang):
 def blog_post(lang, p):
     bt = BLOG_T[lang]; d = p[lang]
     urlfn = lambda c: url_post(c, p["slug"])
-    alts = [("en", url_post("en", p["slug"])), ("uk", url_post("uk", p["slug"])), ("x-default", url_post("en", p["slug"]))]
+    alts = [(c, url_post(c, p["slug"])) for c in post_langs(p)] + [("x-default", url_post("en", p["slug"]))]
     img = f"{SITE}/img/blog/{p['image']}.jpg"
     art = {"@context": "https://schema.org", "@type": "Article", "headline": d["title"], "description": d["desc"], "inLanguage": lang,
            "datePublished": p["date"], "dateModified": p["date"], "image": img, "mainEntityOfPage": urlfn(lang),
@@ -460,13 +482,14 @@ def blog_post(lang, p):
     else:
         cta = (f'<h2>{bt["tryh"]}</h2><p><a href="{url_app(lang, app)}"><strong>{name}</strong></a> — {bt["soon"]}.</p>'
                f'<p>{bt["tryy"]}:</p><p><a class="btn" href="{PLAY}" rel="noopener">{bt["get"]}</a></p>')
-    hk = HUB_OF.get(p["slug"])
-    same = [q for q in POSTS if q["slug"] != p["slug"] and hk and HUB_OF.get(q["slug"]) == hk]
-    rest = [q for q in POSTS if q["slug"] != p["slug"] and q not in same]
+    hk = hub_of(lang, p["slug"])
+    pool = [q for q in POSTS if lang in q and q["slug"] != p["slug"]]
+    same = [q for q in pool if hk and hub_of(lang, q["slug"]) == hk]
+    rest = [q for q in pool if q not in same]
     ycrumb = f' · <a href="{url_hub(lang, hk)}">{HUBS[hk]["T"][lang]["h1"]}</a>' if hk else ""
     rel = "".join(f'<li><a href="{url_post(lang, q["slug"])}">{q[lang]["title"]}</a></li>' for q in (same + rest)[:5])
     return head(lang, d["title"], d["desc"], urlfn(lang), alts, ld, img) + \
-        f'<header><b><a href="{url_home(lang)}" style="text-decoration:none">Tonn</a> / {bt["blog"]}</b>{hnav(lang, urlfn, BLOG_LANGS)}</header>' \
+        f'<header><b><a href="{url_home(lang)}" style="text-decoration:none">Tonn</a> / {bt["blog"]}</b>{hnav(lang, urlfn, post_langs(p))}</header>' \
         f'<main><article class="post"><p class="crumb"><a href="{url_blog(lang)}">← {bt["blog"]}</a>{ycrumb}</p><h1>{d["title"]}</h1>' \
         f'<p class="meta">{bt["pub"]}: {p["date"]} · {reading_min(d["body"])} {bt["min"]}</p>' \
         f'<figure><img src="{img}" width="900" height="507" alt="{d["title"]}" fetchpriority="high"></figure>' \
@@ -496,11 +519,12 @@ for lang in LANGS:
 
 
 for lang in BLOG_LANGS:
-    for _k in HUB_ORDER:
+    for _k in hubs_in(lang):
         write(f"{pre(lang)}{HUBS[_k]['dir']}/index.html", hub_page(lang, _k))
     write(f"{pre(lang)}blog/index.html", blog_index(lang))
     for p in POSTS:
-        write(f"{pre(lang)}blog/{p['slug']}/index.html", blog_post(lang, p))
+        if lang in p:
+            write(f"{pre(lang)}blog/{p['slug']}/index.html", blog_post(lang, p))
 
 
 # <lastmod>: дата останньої зміни файлу в git; якщо файл змінений і ще не закомічений — сьогодні.
@@ -527,9 +551,10 @@ def lm(url):
     return f"<lastmod>{_lm_cache[rel]}</lastmod>"
 
 
-def sm_blog(fn):
-    x = "".join(f'<xhtml:link rel="alternate" hreflang="{c}" href="{fn(c)}"/>' for c in BLOG_LANGS) + f'<xhtml:link rel="alternate" hreflang="x-default" href="{fn("en")}"/>'
-    return "".join(f"<url><loc>{fn(c)}</loc>{lm(fn(c))}{x}</url>\n" for c in BLOG_LANGS)
+def sm_blog(fn, langs=None):
+    langs = langs or BLOG_LANGS
+    x = "".join(f'<xhtml:link rel="alternate" hreflang="{c}" href="{fn(c)}"/>' for c in langs) + f'<xhtml:link rel="alternate" hreflang="x-default" href="{fn("en")}"/>'
+    return "".join(f"<url><loc>{fn(c)}</loc>{lm(fn(c))}{x}</url>\n" for c in langs)
 
 
 def sm_entry(urlfn):
@@ -543,7 +568,7 @@ if AIM_PLAY:
     body += sm_entry(lambda c: url_app(c, "tonnaim"))
 if CALIS_PLAY:
     body += sm_entry(lambda c: url_app(c, "tonncalis"))
-body += "".join(sm_blog(lambda c, k=k: url_hub(c, k)) for k in HUB_ORDER) + sm_blog(url_blog) + "".join(sm_blog(lambda c, q=q: url_post(c, q["slug"])) for q in POSTS)
+body += "".join(sm_blog(lambda c, k=k: url_hub(c, k), hub_langs(k)) for k in HUB_ORDER) + sm_blog(url_blog) + "".join(sm_blog(lambda c, q=q: url_post(c, q["slug"]), post_langs(q)) for q in POSTS)
 body += "".join(f"<url><loc>{SITE}/{s}/{f}</loc></url>\n" for s in slugs for f in ("privacy-policy.html", "terms-of-use.html") if (ROOT / s / f).exists())
 write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + body + "</urlset>\n")
 # Простий sitemap без hreflang (резервний): лише <loc> і <lastmod>.
@@ -552,4 +577,4 @@ _plain = "".join(f"<url><loc>{u}</loc>{lm(u)}</url>\n" for u in _re.findall(r"<u
 write("sitemap-pages.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + _plain + "</urlset>\n")
 write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\nSitemap: {SITE}/sitemap-pages.xml\n")
 write(".nojekyll", "")
-print("OK", len(LANGS) * (1 + len(slugs)) + len(BLOG_LANGS) * (1 + len(HUB_ORDER) + len(POSTS)), "pages")
+print("OK", len(LANGS) * (1 + len(slugs)) + sum(1 + len(hubs_in(l)) + sum(1 for p in POSTS if l in p) for l in BLOG_LANGS), "pages")
