@@ -18,6 +18,11 @@ APPS = [("tonnyog", "TonnYog", PLAY)]    # сюди додаються інші 
 # Коли додаток вийде: вписати сюди посилання (AIM_PLAY = "https://play.google.com/store/apps/details?id=com.TonnProSport.Tonn_AIM"),
 # запустити build.py — сторінка стане звичайною (кнопка Google Play, індексація, sitemap, картка на головній).
 AIM_PLAY = None
+# Соцмережі в підвалі всіх сторінок
+SOCIAL = "".join(f'<a href="{u}" rel="noopener me" target="_blank">{n}</a>' for n, u in (
+    ("YouTube", "https://www.youtube.com/@TonnYogApp"),
+    ("TikTok", "https://www.tiktok.com/@tonnprosport"),
+    ("Instagram", "https://www.instagram.com/tonnprosport/")))
 # TonnCalis: так само, як TonnAIM (полна сторінка, але «У розробці», noindex, поза sitemap) — доки CALIS_PLAY = None.
 CALIS_PLAY = None
 PLAY_OF = {"TonnAIM": lambda: AIM_PLAY, "TonnCalis": lambda: CALIS_PLAY}
@@ -140,7 +145,7 @@ def app_page(lang, slug, name, play, texts=None, shots_prefix="", og=None, icon=
 <h2>{d['feat_h']}</h2><div class="grid">{feats}</div>
 {more}<div class="band"><h2 style="margin-top:0">{d['lvl_h']}</h2><p>{d['lvl']}</p><p>{btn}</p></div>
 <h2>{d['faq_h']}</h2>{faqs}</main>
-<footer><a href="{url_home(lang)}">{d['all']}</a>{legal}{gp}<p>© TonnProSport · {d['foot']}</p></footer>
+<footer><a href="{url_home(lang)}">{d['all']}</a>{legal}{gp}{SOCIAL}<p>© TonnProSport · {d['foot']}</p></footer>
 </div></body></html>"""
 
 
@@ -164,7 +169,7 @@ def home_page(lang):
         extra = f'<p style="margin-top:10px"><a class="btn sm" href="{play}" rel="noopener">Google Play</a></p>' if live else f'<span class="badge">{BADGE[lang]}</span>'
         cards += card(n.lower(), n, tx[lang], extra, not live)
     return head(lang, d["home_title"], d["home_desc"], urlfn(lang), alts_for(urlfn), ld) + \
-        f'<header><b>Tonn</b>{hnav(lang, urlfn)}</header><main><section class="hero home"><div><h1>{d["home_h1"]}</h1><p style="font-size:19px">{d["home_lead"]}</p></div></section><div class="grid">{cards}</div></main><footer><p>© TonnProSport</p></footer></div></body></html>'
+        f'<header><b>Tonn</b>{hnav(lang, urlfn)}</header><main><section class="hero home"><div><h1>{d["home_h1"]}</h1><p style="font-size:19px">{d["home_lead"]}</p></div></section><div class="grid">{cards}</div></main><footer>{SOCIAL}<p>© TonnProSport</p></footer></div></body></html>'
 
 
 def soon_page(lang, name, texts):
@@ -197,7 +202,7 @@ def soon_page(lang, name, texts):
 <div class="grid">{cards}</div>
 {hub_link(lang, HUB_MAIN_BY_APP.get(slug, ""))}<div class="band"><h2 style="margin-top:0">{fill('band_h')}</h2><p>{fill('band_t')}</p><p><span class="btn off" aria-disabled="true">{BADGE[lang]}</span></p></div>
 <h2>{d['faq_h']}</h2>{faqs}</main>
-<footer><a href="{url_home(lang)}">{d['all']}</a><a href="{SITE}/{slug}/privacy-policy.html">{d['priv']}</a><a href="{SITE}/{slug}/terms-of-use.html">{d['terms']}</a><p>© TonnProSport · {fill('foot')}</p></footer>
+<footer><a href="{url_home(lang)}">{d['all']}</a><a href="{SITE}/{slug}/privacy-policy.html">{d['priv']}</a><a href="{SITE}/{slug}/terms-of-use.html">{d['terms']}</a>{SOCIAL}<p>© TonnProSport · {fill('foot')}</p></footer>
 </div></body></html>"""
 
 
@@ -436,7 +441,7 @@ def hub_page(lang, key):
         f'<main><h1>{h["h1"]}</h1>{intro}{secs}' \
         f'<div class="band"><h2 style="margin-top:0">{h["app_h"]}</h2><p>{h["app_p"]}</p>{cta if H["apps"] != ["tonnyog"] else "<p>" + cta + "</p>"}</div>' \
         f'<p class="disc">{DISCLAIMER[lang]}</p></main>' \
-        f'<footer><a href="{url_blog(lang)}">{bt["blog"]}</a><a href="{url_home(lang)}">{L[lang]["all"]}</a><p>© TonnProSport</p></footer></div></body></html>'
+        f'<footer><a href="{url_blog(lang)}">{bt["blog"]}</a><a href="{url_home(lang)}">{L[lang]["all"]}</a>{SOCIAL}<p>© TonnProSport</p></footer></div></body></html>'
 
 
 GUIDES_T = {"en": {"h": "Guides and tips", "p": "Practical articles on yoga, stretching, strength, home and outdoor workouts and breathing.", "all": "All articles →"},
@@ -472,7 +477,7 @@ def blog_index(lang):
     return head(lang, bt["title"], bt["desc"], url_blog(lang), alts) + \
         f'<header><b><a href="{url_home(lang)}" style="text-decoration:none">Tonn</a> / {bt["blog"]}</b>{hnav(lang, url_blog, BLOG_LANGS)}</header>' \
         f'<main><h1>{bt["h1"]}</h1><p>{bt["lead"]}</p><div class="grid">{cards}</div></main>' \
-        f'<footer><a href="{url_home(lang)}">{L[lang]["all"]}</a><p>© TonnProSport</p></footer></div></body></html>'
+        f'<footer><a href="{url_home(lang)}">{L[lang]["all"]}</a>{SOCIAL}<p>© TonnProSport</p></footer></div></body></html>'
 
 def blog_post(lang, p):
     bt = BLOG_T[lang]; d = p[lang]
@@ -503,7 +508,7 @@ def blog_post(lang, p):
         f'<figure><img src="{img}" width="900" height="507" alt="{d["title"]}" fetchpriority="high"></figure>' \
         f'{render_body(lang, d["body"])}<div class="band">{cta}</div>' \
         f'<h2>{bt["related"]}</h2><ul>{rel}</ul><p class="disc">{DISCLAIMER[lang]}</p></article></main>' \
-        f'<footer><a href="{url_blog(lang)}">{bt["blog"]}</a><a href="{url_home(lang)}">{L[lang]["all"]}</a><p>© TonnProSport</p></footer></div></body></html>'
+        f'<footer><a href="{url_blog(lang)}">{bt["blog"]}</a><a href="{url_home(lang)}">{L[lang]["all"]}</a>{SOCIAL}<p>© TonnProSport</p></footer></div></body></html>'
 
 
 def write(rel, text):
