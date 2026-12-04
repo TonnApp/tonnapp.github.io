@@ -61,6 +61,8 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;ba
  radial-gradient(45vmax 40vmax at 105% 22%,rgba(0,152,166,.24),transparent 70%),
  radial-gradient(50vmax 42vmax at -12% 72%,rgba(140,70,200,.17),transparent 70%),
  radial-gradient(48vmax 40vmax at 85% 108%,rgba(255,160,0,.13),transparent 70%)}
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:url(/img/bg-poses.webp) 0 0/1080px repeat;opacity:.09}
+@media(max-width:640px){body::after{background-size:720px}}
 a{color:var(--a)}
 .card,details,.topics a{backdrop-filter:blur(8px)}
 .card{box-shadow:0 10px 30px rgba(0,0,0,.18);transition:border-color .2s,transform .2s}
