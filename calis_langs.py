@@ -30,7 +30,7 @@ CALIS["en"] = dict(
   ("Which calisthenics skills are included?", "Pull-ups, push-ups, dips, pistol squat, handstand, L-sit, muscle-up, front lever, planche, hanging leg raises, rings and more, with over 100 progression steps."),
   ("Can I train without equipment?", "Yes. Switch to Home mode and start with push-ups, squats, planks and mobility work; add a bar, parallettes or rings when you have them.")],
  plat=("Which platforms will be supported?", "TonnCalis is being prepared for Android and will soon be available on Google Play. This page will be updated.", "TonnCalis is available for Android on Google Play."),
- foot="Calisthenics app for Android by TonnProSport",
+ foot="Calisthenics app for Android by TonnKM",
  kw="calisthenics app, bodyweight training, skill tree, pull-ups, muscle-up, handstand, AMRAP workouts, offline workout app")
 
 CALIS["uk"] = dict(
@@ -58,7 +58,7 @@ CALIS["uk"] = dict(
   ("Які навички калістеніки є в застосунку?", "Підтягування, віджимання, бруси, присідання на одній нозі, стійка на руках, куточок, вихід силою, фронтальний важіль, планш, ноги до перекладини, кільця й інші: понад 100 кроків прогресії."),
   ("Чи можна тренуватися без обладнання?", "Так. Увімкніть режим «Вдома» й почніть із віджимань, присідань, планок і мобільності; турнік, паралети чи кільця додасте, коли з'являться.")],
  plat=("На яких платформах буде доступний застосунок?", "TonnCalis готується для Android і незабаром з'явиться в Google Play. Цю сторінку буде оновлено.", "TonnCalis доступний для Android у Google Play."),
- foot="Застосунок для калістеніки на Android від TonnProSport",
+ foot="Застосунок для калістеніки на Android від TonnKM",
  kw="калістеніка, тренування з власною вагою, дерево навичок, підтягування, вихід силою, стійка на руках, AMRAP, офлайн тренування")
 
 CALIS["es"] = dict(
@@ -86,7 +86,7 @@ CALIS["es"] = dict(
   ("¿Qué habilidades de calistenia incluye?", "Dominadas, flexiones, fondos, sentadilla a una pierna, parada de manos, L-sit, muscle-up, front lever, planche, elevaciones de piernas, anillas y más, con más de 100 pasos de progresión."),
   ("¿Puedo entrenar sin material?", "Sí. Activa el modo En casa y empieza con flexiones, sentadillas, planchas y movilidad; añade barra, paralelas o anillas cuando las tengas.")],
  plat=("¿Qué plataformas se admitirán?", "TonnCalis se está preparando para Android y pronto estará disponible en Google Play. Esta página se actualizará.", "TonnCalis está disponible para Android en Google Play."),
- foot="App de calistenia para Android de TonnProSport",
+ foot="App de calistenia para Android de TonnKM",
  kw="app de calistenia, entrenamiento con peso corporal, árbol de habilidades, dominadas, muscle-up, parada de manos, AMRAP, entrenamiento sin conexión")
 
 CALIS["de"] = dict(
@@ -114,7 +114,7 @@ CALIS["de"] = dict(
   ("Welche Calisthenics-Skills sind enthalten?", "Klimmzüge, Liegestütze, Dips, Pistol Squat, Handstand, L-Sit, Muscle-up, Front Lever, Planche, hängendes Beinheben, Ringe und mehr, mit über 100 Progressionsschritten."),
   ("Kann ich ohne Equipment trainieren?", "Ja. Aktiviere den Modus „Zuhause“ und starte mit Liegestützen, Kniebeugen, Planks und Mobility; Stange, Parallettes oder Ringe ergänzt du später.")],
  plat=("Welche Plattformen werden unterstützt?", "TonnCalis wird für Android vorbereitet und erscheint bald bei Google Play. Diese Seite wird aktualisiert.", "TonnCalis ist für Android bei Google Play erhältlich."),
- foot="Calisthenics-App für Android von TonnProSport",
+ foot="Calisthenics-App für Android von TonnKM",
  kw="Calisthenics App, Training mit Körpergewicht, Skill-Baum, Klimmzüge, Muscle-up, Handstand, AMRAP, Offline-Workout")
 
 CALIS["fr"] = dict(
@@ -142,7 +142,7 @@ CALIS["fr"] = dict(
   ("Quelles compétences de callisthénie sont incluses ?", "Tractions, pompes, dips, squat sur une jambe, équilibre sur les mains, L-sit, muscle-up, front lever, planche, relevés de jambes suspendu, anneaux et plus, avec plus de 100 étapes de progression."),
   ("Peut-on s'entraîner sans matériel ?", "Oui. Activez le mode À la maison et commencez par des pompes, des squats, des gainages et de la mobilité ; ajoutez barre, parallettes ou anneaux quand vous en avez.")],
  plat=("Quelles plateformes seront prises en charge ?", "TonnCalis est en préparation pour Android et sera bientôt disponible sur Google Play. Cette page sera mise à jour.", "TonnCalis est disponible pour Android sur Google Play."),
- foot="Appli de callisthénie pour Android par TonnProSport",
+ foot="Appli de callisthénie pour Android par TonnKM",
  kw="appli callisthénie, entraînement au poids du corps, arbre de compétences, tractions, muscle-up, équilibre sur les mains, AMRAP, entraînement hors ligne")
 
 CALIS["pt"] = dict(
@@ -170,7 +170,7 @@ CALIS["pt"] = dict(
   ("Que habilidades de calistenia estão incluídas?", "Barras, flexões, paralelas, agachamento numa perna, pino, L-sit, muscle-up, front lever, planche, elevação de pernas suspenso, argolas e mais, com mais de 100 passos de progressão."),
   ("Posso treinar sem material?", "Sim. Ative o modo Em casa e comece com flexões, agachamentos, pranchas e mobilidade; acrescente barra, paralettes ou argolas quando as tiver.")],
  plat=("Que plataformas serão suportadas?", "O TonnCalis está a ser preparado para Android e estará em breve no Google Play. Esta página será atualizada.", "O TonnCalis está disponível para Android no Google Play."),
- foot="App de calistenia para Android da TonnProSport",
+ foot="App de calistenia para Android da TonnKM",
  kw="app de calistenia, treino com peso corporal, árvore de habilidades, barra fixa, muscle-up, pino, AMRAP, treino offline")
 
 CALIS["pl"] = dict(
@@ -198,7 +198,7 @@ CALIS["pl"] = dict(
   ("Jakie umiejętności kalisteniki są w aplikacji?", "Podciągnięcia, pompki, dipy, przysiad na jednej nodze, stanie na rękach, L-sit, muscle-up, front lever, planche, unoszenie nóg w zwisie, kółka i inne, ponad 100 kroków progresji."),
   ("Czy mogę ćwiczyć bez sprzętu?", "Tak. Włącz tryb W domu i zacznij od pompek, przysiadów, deski i mobilności; drążek, paralettes czy kółka dodasz, gdy je zdobędziesz.")],
  plat=("Na jakich platformach będzie dostępna?", "TonnCalis jest przygotowywany na Androida i wkrótce pojawi się w Google Play. Ta strona zostanie zaktualizowana.", "TonnCalis jest dostępny na Androida w Google Play."),
- foot="Aplikacja do kalisteniki na Androida od TonnProSport",
+ foot="Aplikacja do kalisteniki na Androida od TonnKM",
  kw="aplikacja kalistenika, trening z własną masą ciała, drzewko umiejętności, podciągnięcia, muscle-up, stanie na rękach, AMRAP, trening offline")
 
 CALIS["tr"] = dict(
@@ -226,7 +226,7 @@ CALIS["tr"] = dict(
   ("Hangi calisthenics yetenekleri var?", "Barfiks, şınav, paralel bar, tek bacak squat, amuda, L-sit, muscle-up, front lever, planche, asılı bacak kaldırma, halkalar ve daha fazlası; 100'den fazla ilerleme adımı."),
   ("Ekipmansız antrenman yapabilir miyim?", "Evet. Evde modunu aç ve şınav, squat, plank ve mobiliteyle başla; barfiks, paralettes ya da halkaları sonradan eklersin.")],
  plat=("Hangi platformlar desteklenecek?", "TonnCalis Android için hazırlanıyor ve yakında Google Play'de olacak. Bu sayfa güncellenecek.", "TonnCalis, Android için Google Play'de mevcuttur."),
- foot="TonnProSport'tan Android için calisthenics uygulaması",
+ foot="TonnKM'den Android için calisthenics uygulaması",
  kw="calisthenics uygulaması, vücut ağırlığı antrenmanı, yetenek ağacı, barfiks, muscle-up, amuda, AMRAP, çevrimdışı antrenman")
 
 CALIS["it"] = dict(
@@ -254,5 +254,5 @@ CALIS["it"] = dict(
   ("Quali abilità di calisthenics include?", "Trazioni, flessioni, dip, squat su una gamba, verticale, L-sit, muscle-up, front lever, planche, sollevamenti di gambe alla sbarra, anelli e altro, con oltre 100 passi di progressione."),
   ("Posso allenarmi senza attrezzi?", "Sì. Attiva la modalità A casa e inizia con flessioni, squat, plank e mobilità; aggiungi sbarra, parallettes o anelli quando li avrai.")],
  plat=("Su quali piattaforme sarà disponibile?", "TonnCalis è in preparazione per Android e arriverà presto su Google Play. Questa pagina verrà aggiornata.", "TonnCalis è disponibile per Android su Google Play."),
- foot="App di calisthenics per Android di TonnProSport",
+ foot="App di calisthenics per Android di TonnKM",
  kw="app calisthenics, allenamento a corpo libero, albero delle abilità, trazioni, muscle-up, verticale, AMRAP, allenamento offline")

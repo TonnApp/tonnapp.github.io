@@ -38,7 +38,7 @@ L["en"] = dict(
   ("Can I create my own yoga routine?", "Yes. The routine builder lets you choose poses, their order and duration, then save the program and practise it any time."),
   ("Does TonnYog have breathing exercises and meditation?", "Yes. It includes 14 breathing techniques with a guided breathing circle and 10 meditations with a bell and voice guidance. They are free."),
   ("Can I do yoga on a chair with TonnYog?", "Yes. The Gentle Start group offers chair yoga, poses for drivers (only when parked), supported lying poses and seated floor poses, for anyone who finds the floor difficult.")],
- foot="Yoga app for Android by TonnProSport", priv="Privacy Policy", terms="Terms of Use", all="All Tonn apps",
+ foot="Yoga app for Android by TonnKM", priv="Privacy Policy", terms="Terms of Use", all="All Tonn apps",
  kw="yoga app, offline yoga, yoga for beginners, 30-day yoga program, yoga poses, asana guide, yoga tracker, yoga at home")
 
 L["uk"] = dict(
@@ -73,7 +73,7 @@ L["uk"] = dict(
   ("Чи можна створити власну програму йоги?", "Так. Конструктор дозволяє обрати пози, їх порядок і тривалість, зберегти програму й виконувати її будь-коли."),
   ("Чи є в TonnYog дихання та медитації?", "Так. Є 14 дихальних технік із колом дихання та 10 медитацій із дзвоном і голосовим супроводом. Вони безкоштовні."),
   ("Чи можна займатися йогою на стільці?", "Так. Група «М'який старт» містить йогу на стільці, пози для водіїв (лише на стоянці), пози лежачи з опорою та сидячи на підлозі — для тих, кому важко на підлозі.")],
- foot="Додаток для йоги на Android від TonnProSport", priv="Політика конфіденційності", terms="Умови використання", all="Усі додатки Tonn",
+ foot="Додаток для йоги на Android від TonnKM", priv="Політика конфіденційності", terms="Умови використання", all="Усі додатки Tonn",
  kw="йога вдома, йога для початківців, програма йоги на 30 днів, асани, довідник асан, йога офлайн, трекер йоги")
 
 L["es"] = dict(
@@ -108,7 +108,7 @@ L["es"] = dict(
   ("¿Puedo crear mi propia rutina de yoga?", "Sí. El constructor te permite elegir posturas, su orden y duración, guardar el programa y practicarlo cuando quieras."),
   ("¿TonnYog incluye respiración y meditación?", "Sí. Incluye 14 técnicas de respiración con círculo guiado y 10 meditaciones con campana y guía por voz. Son gratuitas."),
   ("¿Puedo hacer yoga en una silla con TonnYog?", "Sí. El grupo Inicio suave ofrece yoga en silla, posturas para conductores (solo con el vehículo parado), posturas tumbado con apoyo y sentado en el suelo, pensado para quienes tienen dificultad para trabajar en el suelo.")],
- foot="App de yoga para Android de TonnProSport", priv="Política de privacidad", terms="Condiciones de uso", all="Todas las apps Tonn",
+ foot="App de yoga para Android de TonnKM", priv="Política de privacidad", terms="Condiciones de uso", all="Todas las apps Tonn",
  kw="app de yoga, yoga sin conexión, yoga para principiantes, programa de yoga 30 días, posturas de yoga, asanas, yoga en casa")
 
 L["de"] = dict(
@@ -143,7 +143,7 @@ L["de"] = dict(
   ("Kann ich ein eigenes Yoga-Programm erstellen?", "Ja. Im Programm-Editor wählst du Posen, Reihenfolge und Dauer, speicherst das Programm und übst damit jederzeit."),
   ("Gibt es in TonnYog Atemübungen und Meditation?", "Ja. Es gibt 14 Atemtechniken mit geführtem Atemkreis und 10 Meditationen mit Glocke und Sprachanleitung. Sie sind kostenlos."),
   ("Kann ich mit TonnYog Yoga auf dem Stuhl machen?", "Ja. Die Gruppe „Sanfter Start“ bietet Stuhl-Yoga, Posen für Autofahrer (nur im Stand), Posen im Liegen mit Unterstützung und im Sitzen auf dem Boden – für alle, denen der Boden schwerfällt.")],
- foot="Yoga-App für Android von TonnProSport", priv="Datenschutzerklärung", terms="Nutzungsbedingungen", all="Alle Tonn Apps",
+ foot="Yoga-App für Android von TonnKM", priv="Datenschutzerklärung", terms="Nutzungsbedingungen", all="Alle Tonn Apps",
  kw="Yoga App, Yoga offline, Yoga für Anfänger, 30 Tage Yoga Programm, Yoga Übungen, Asanas, Yoga zu Hause")
 
 L["fr"] = dict(
@@ -178,7 +178,7 @@ L["fr"] = dict(
   ("Puis-je créer ma propre routine de yoga ?", "Oui. Le créateur de programmes permet de choisir les postures, leur ordre et leur durée, puis d'enregistrer le programme et de le pratiquer à tout moment."),
   ("TonnYog propose-t-elle de la respiration et de la méditation ?", "Oui. Elle propose 14 techniques de respiration avec cercle guidé et 10 méditations avec cloche et guidage vocal. Elles sont gratuites."),
   ("Puis-je faire du yoga sur une chaise avec TonnYog ?", "Oui. Le groupe « Départ en douceur » propose du yoga sur chaise, des postures pour conducteurs (uniquement à l'arrêt), des postures allongées avec appui et assises au sol, pour ceux qui ont du mal à travailler au sol.")],
- foot="Appli de yoga pour Android par TonnProSport", priv="Politique de confidentialité", terms="Conditions d'utilisation", all="Toutes les applis Tonn",
+ foot="Appli de yoga pour Android par TonnKM", priv="Politique de confidentialité", terms="Conditions d'utilisation", all="Toutes les applis Tonn",
  kw="appli yoga, yoga hors ligne, yoga pour débutants, programme yoga 30 jours, postures de yoga, asanas, yoga à la maison")
 
 L["pt"] = dict(
@@ -213,7 +213,7 @@ L["pt"] = dict(
   ("Posso criar a minha própria rotina de yoga?", "Sim. O construtor permite escolher as posturas, a ordem e a duração, guardar o programa e praticá-lo quando quiser."),
   ("O TonnYog tem respiração e meditação?", "Sim. Inclui 14 técnicas de respiração com círculo guiado e 10 meditações com sino e orientação por voz. São gratuitas."),
   ("Posso fazer yoga numa cadeira com o TonnYog?", "Sim. O grupo Início suave oferece yoga na cadeira, posturas para condutores (só com o veículo parado), posturas deitado com apoio e sentado no chão, para quem tem dificuldade em trabalhar no chão.")],
- foot="App de yoga para Android da TonnProSport", priv="Política de privacidade", terms="Termos de utilização", all="Todos os apps Tonn",
+ foot="App de yoga para Android da TonnKM", priv="Política de privacidade", terms="Termos de utilização", all="Todos os apps Tonn",
  kw="app de yoga, yoga offline, yoga para iniciantes, programa de yoga 30 dias, posturas de yoga, asanas, yoga em casa")
 
 L["pl"] = dict(
@@ -248,7 +248,7 @@ L["pl"] = dict(
   ("Czy mogę stworzyć własny program jogi?", "Tak. Kreator pozwala wybrać pozycje, ich kolejność i czas trwania, zapisać program i ćwiczyć według niego w dowolnej chwili."),
   ("Czy w TonnYog są ćwiczenia oddechowe i medytacja?", "Tak. Jest 14 technik oddechowych z prowadzonym kołem oddechu i 10 medytacji z dzwonkiem i lektorem. Są darmowe."),
   ("Czy mogę ćwiczyć jogę na krześle w TonnYog?", "Tak. Grupa „Łagodny start” oferuje jogę na krześle, pozycje dla kierowców (tylko na postoju), pozycje leżące z podparciem i siedzące na podłodze – dla tych, którym trudno ćwiczyć na podłodze.")],
- foot="Aplikacja do jogi na Androida od TonnProSport", priv="Polityka prywatności", terms="Warunki korzystania", all="Wszystkie aplikacje Tonn",
+ foot="Aplikacja do jogi na Androida od TonnKM", priv="Polityka prywatności", terms="Warunki korzystania", all="Wszystkie aplikacje Tonn",
  kw="aplikacja do jogi, joga offline, joga dla początkujących, program jogi 30 dni, pozycje jogi, asany, joga w domu")
 
 L["tr"] = dict(
@@ -283,7 +283,7 @@ L["tr"] = dict(
   ("Kendi yoga programımı oluşturabilir miyim?", "Evet. Program oluşturucu ile duruşları, sıralarını ve sürelerini seçip programı kaydedebilir ve istediğiniz zaman uygulayabilirsiniz."),
   ("TonnYog'da nefes egzersizleri ve meditasyon var mı?", "Evet. Yönlendirmeli nefes çemberiyle 14 nefes tekniği ve çan ile sesli rehberli 10 meditasyon vardır. Hepsi ücretsizdir."),
   ("TonnYog ile sandalyede yoga yapabilir miyim?", "Evet. Yumuşak başlangıç grubunda sandalyede yoga, sürücüler için duruşlar (yalnızca araç park halindeyken), destekli yatarak ve yerde oturarak yapılan duruşlar bulunur; yerde çalışmakta zorlananlar için uygundur.")],
- foot="TonnProSport'tan Android için yoga uygulaması", priv="Gizlilik politikası", terms="Kullanım koşulları", all="Tüm Tonn uygulamaları",
+ foot="TonnKM'den Android için yoga uygulaması", priv="Gizlilik politikası", terms="Kullanım koşulları", all="Tüm Tonn uygulamaları",
  kw="yoga uygulaması, çevrimdışı yoga, yeni başlayanlar için yoga, 30 günlük yoga programı, yoga duruşları, asana, evde yoga")
 
 L["it"] = dict(
@@ -318,5 +318,5 @@ L["it"] = dict(
   ("Posso creare un mio programma di yoga?", "Sì. Il costruttore ti permette di scegliere le posizioni, il loro ordine e la durata, salvare il programma e praticarlo quando vuoi."),
   ("TonnYog include respirazione e meditazione?", "Sì. Include 14 tecniche di respirazione con cerchio guidato e 10 meditazioni con campana e guida vocale. Sono gratuite."),
   ("Posso fare yoga sulla sedia con TonnYog?", "Sì. Il gruppo Inizio dolce offre yoga sulla sedia, posizioni per chi guida (solo a veicolo fermo), posizioni sdraiato con supporto e seduto a terra, per chi trova difficile lavorare sul pavimento.")],
- foot="App di yoga per Android di TonnProSport", priv="Informativa sulla privacy", terms="Termini di utilizzo", all="Tutte le app Tonn",
+ foot="App di yoga per Android di TonnKM", priv="Informativa sulla privacy", terms="Termini di utilizzo", all="Tutte le app Tonn",
  kw="app di yoga, yoga offline, yoga per principianti, programma yoga 30 giorni, posizioni yoga, asana, yoga a casa")
