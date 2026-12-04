@@ -585,6 +585,8 @@ write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="htt
 import re as _re
 _plain = "".join(f"<url><loc>{u}</loc>{lm(u)}</url>\n" for u in _re.findall(r"<url><loc>([^<]+)</loc>", body))
 write("sitemap-pages.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + _plain + "</urlset>\n")
-write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\nSitemap: {SITE}/sitemap-pages.xml\n")
+# Текстовий sitemap (по одній адресі в рядку).
+write("sitemap.txt", "".join(u + chr(10) for u in _re.findall(r"<url><loc>([^<]+)</loc>", body)))
+write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\nSitemap: {SITE}/sitemap-pages.xml\nSitemap: {SITE}/sitemap.txt\n")
 write(".nojekyll", "")
 print("OK", len(LANGS) * (1 + len(slugs)) + sum(1 + len(hubs_in(l)) + sum(1 for p in POSTS if l in p) for l in BLOG_LANGS), "pages")
