@@ -356,7 +356,7 @@ MORE = [
 <li>Remind yourself why you started.</li>
 <li>Vary the exercises to keep it interesting.</li>
 </ul>
-<p>The TonnAIM app is built on exactly this idea: daily exercises with a “+5” button, streaks of days, ranks and up to two rest days a week that do not break the streak.</p>
+<p>The TonnAIM app is built on exactly this idea: daily exercises with a “+” button, streaks of days, ranks and up to two rest days a week that do not break the streak.</p>
 """,
  },
  "uk": {
@@ -388,7 +388,7 @@ MORE = [
 <li>Нагадайте собі, навіщо ви почали.</li>
 <li>Змінюйте вправи, щоб було цікаво.</li>
 </ul>
-<p>Додаток TonnAIM побудований саме на цій ідеї: щоденні вправи з кнопкою «+5», серії днів, звання та до двох вихідних на тиждень, що не обривають серію.</p>
+<p>Додаток TonnAIM побудований саме на цій ідеї: щоденні вправи з кнопкою «+», серії днів, звання та до двох вихідних на тиждень, що не обривають серію.</p>
 """,
  },
 },

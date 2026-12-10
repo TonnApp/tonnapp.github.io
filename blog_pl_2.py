@@ -22,7 +22,7 @@ HUB_PL["home-workouts"] = {
            "Zacznij od małych kroków, dbaj o poprawną technikę i zwiększaj obciążenie stopniowo. Dni odpoczynku są częścią planu."],
  "groups": ["Zacznij trenować w domu", "Core i regularność"],
  "app_h": "Trening w domu z aplikacją",
- "app_p": "TonnAIM jest już dostępny w Google Play, a TonnFit jest w przygotowaniu. TonnFit obejmuje treningi z własną masą ciała i sprzętem z programami na 30 dni i trackerem; TonnAIM stworzono do codziennych ćwiczeń z przyciskiem „+5”, seriami dni i deskami.",
+ "app_p": "TonnAIM jest już dostępny w Google Play, a TonnFit jest w przygotowaniu. TonnFit obejmuje treningi z własną masą ciała i sprzętem z programami na 30 dni i trackerem; TonnAIM stworzono do codziennych ćwiczeń z przyciskiem „+”, seriami dni i deskami.",
 }
 
 POSTS_PL["workout-diary-why-and-how"] = {
@@ -275,6 +275,6 @@ POSTS_PL["build-a-daily-exercise-habit"] = {
 <li>Przypomnij sobie, dlaczego zacząłeś.</li>
 <li>Zmieniaj ćwiczenia, by było ciekawie.</li>
 </ul>
-<p>Aplikacja TonnAIM jest zbudowana właśnie na tym pomyśle: codzienne ćwiczenia z przyciskiem „+5”, serie dni, rangi i do dwóch dni odpoczynku w tygodniu, które nie przerywają serii.</p>
+<p>Aplikacja TonnAIM jest zbudowana właśnie na tym pomyśle: codzienne ćwiczenia z przyciskiem „+”, serie dni, rangi i do dwóch dni odpoczynku w tygodniu, które nie przerywają serii.</p>
 """,
 }

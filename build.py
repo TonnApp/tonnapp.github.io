@@ -127,7 +127,8 @@ def app_page(lang, slug, name, play, texts=None, shots_prefix="", og=None, icon=
     h = head(lang, d["title"], d["desc"], canon, alts_for(urlfn), ld + accent(slug) + f'<meta name="keywords" content="{d["kw"]}">' + robots, og)
     feats = "".join(f'<div class="card"><h3>{t}</h3><p>{p}</p></div>' for t, p in d["feats"])
     faqs = "".join(f"<details><summary>{q}</summary><p>{a}</p></details>" for q, a in qa)
-    shots = "".join(f'<img src="{SITE}/img/shots/{shots_prefix}{lang}-{i}.webp" width="215" height="440" loading="lazy" alt="{a}">' for i, a in enumerate(d["alts"], 1))
+    sw = 248 if slug == "tonnaim" else 215        # ширина скриншота при висоті 440: у TonnAIM пропорції 9:16
+    shots = "".join(f'<img src="{SITE}/img/shots/{shots_prefix}{lang}-{i}.webp" width="{sw}" height="440" loading="lazy" alt="{a}">' for i, a in enumerate(d["alts"], 1))
     btn = f'<a class="btn" href="{play}" rel="noopener">{d["cta"]}</a>' if live else f'<span class="btn off" aria-disabled="true">{BADGE[lang]}</span>'
     more = yoga_link(lang) if slug == "tonnyog" else hub_link(lang, HUB_MAIN_BY_APP.get(slug, ""))
     gp = f'<a href="{play}" rel="noopener">Google Play</a>' if live else ""
@@ -137,7 +138,7 @@ def app_page(lang, slug, name, play, texts=None, shots_prefix="", og=None, icon=
 <header><b><a href="{url_home(lang)}" style="text-decoration:none">Tonn</a> / {name}</b>{hnav(lang, urlfn)}</header>
 <main><section class="hero"><div><h1>{d['h1']}</h1><p>{d['lead']}</p>
 <p>{btn}</p></div>
-<img src="{SITE}/img/shots/{shots_prefix}{lang}-1.webp" width="215" height="440" alt="{d['alts'][0]}" fetchpriority="high" class="h phone"></section>
+<img src="{SITE}/img/shots/{shots_prefix}{lang}-1.webp" width="{sw}" height="440" alt="{d['alts'][0]}" fetchpriority="high" class="h phone"></section>
 <h2>{d['shots_h']}</h2><div class="shots">{shots}</div>
 <h2>{d['feat_h']}</h2><div class="grid">{feats}</div>
 {more}<div class="band"><h2 style="margin-top:0">{d['lvl_h']}</h2><p>{d['lvl']}</p><p>{btn}</p></div>
@@ -300,7 +301,7 @@ HUBS["home-workouts"] = _hub("home-workouts", [
             "Start small, keep good form and increase gradually. Rest days are part of the plan."],
   "groups": ["Start training at home", "Core and consistency"],
   "app_h": "Home workouts with an app",
-  "app_p": "TonnAIM is available on Google Play, and TonnFit is in development. TonnFit covers workouts with your own weight and equipment with 30-day programs and a tracker; TonnAIM is built for daily exercises with a “+5” button, streaks and planks."},
+  "app_p": "TonnAIM is available on Google Play, and TonnFit is in development. TonnFit covers workouts with your own weight and equipment with 30-day programs and a tracker; TonnAIM is built for daily exercises with a “+” button, streaks and planks."},
  {"nav": "Вдома", "title": "Тренування вдома: програми з власною вагою, планка, щоденні звички | Tonn",
   "desc": "Практичні поради для тренувань удома без інвентаря: план на 30 днів, віджимання й присідання, планка й формування щоденної звички.",
   "h1": "Тренування вдома: усі поради",
@@ -308,7 +309,7 @@ HUBS["home-workouts"] = _hub("home-workouts", [
             "Починайте з малого, стежте за технікою й збільшуйте навантаження поступово. Вихідні це частина плану."],
   "groups": ["Починаємо вдома", "Кор і регулярність"],
   "app_h": "Тренування вдома з додатком",
-  "app_p": "TonnAIM уже доступний у Google Play, а TonnFit у розробці. TonnFit охоплює тренування з власною вагою та інвентарем із програмами на 30 днів і трекером; TonnAIM створений для щоденних вправ із кнопкою «+5», серіями днів і планками."})
+  "app_p": "TonnAIM уже доступний у Google Play, а TonnFit у розробці. TonnFit охоплює тренування з власною вагою та інвентарем із програмами на 30 днів і трекером; TonnAIM створений для щоденних вправ із кнопкою «+», серіями днів і планками."})
 
 HUBS["outdoor"] = _hub("outdoor", [
     ["pull-up-bar-and-parallel-bars-for-beginners"],

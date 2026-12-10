@@ -22,7 +22,7 @@ HUB_TR["home-workouts"] = {
            "Küçük başlayın, tekniğe dikkat edin ve yavaşça artırın. Dinlenme günleri planın parçasıdır."],
  "groups": ["Evde antrenmana başlayın", "Core ve istikrar"],
  "app_h": "Uygulamayla evde antrenman",
- "app_p": "TonnAIM Google Play'de; TonnFit ise geliştiriliyor. TonnFit, vücut ağırlığı ve ekipmanla antrenmanları 30 günlük programlar ve takiple kapsar; TonnAIM ise “+5” düğmeli günlük egzersizler, gün serileri ve plank için tasarlandı.",
+ "app_p": "TonnAIM Google Play'de; TonnFit ise geliştiriliyor. TonnFit, vücut ağırlığı ve ekipmanla antrenmanları 30 günlük programlar ve takiple kapsar; TonnAIM ise “+” düğmeli günlük egzersizler, gün serileri ve plank için tasarlandı.",
 }
 
 POSTS_TR["workout-diary-why-and-how"] = {
@@ -275,6 +275,6 @@ POSTS_TR["build-a-daily-exercise-habit"] = {
 <li>Neden başladığınızı hatırlayın.</li>
 <li>İlgiyi korumak için hareketleri çeşitlendirin.</li>
 </ul>
-<p>TonnAIM uygulaması tam bu fikre dayanır: “+5” düğmeli günlük egzersizler, gün serileri, rütbeler ve seriyi bozmayan haftada en çok iki dinlenme günü.</p>
+<p>TonnAIM uygulaması tam bu fikre dayanır: “+” düğmeli günlük egzersizler, gün serileri, rütbeler ve seriyi bozmayan haftada en çok iki dinlenme günü.</p>
 """,
 }

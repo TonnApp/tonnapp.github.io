@@ -22,7 +22,7 @@ HUB_DE["home-workouts"] = {
            "Beginne klein, achte auf saubere Technik und steigere dich nach und nach. Ruhetage gehören zum Plan."],
  "groups": ["Mit dem Training zu Hause starten", "Rumpf und Regelmäßigkeit"],
  "app_h": "Training zu Hause mit einer App",
- "app_p": "TonnAIM ist bei Google Play erhältlich, TonnFit ist in Entwicklung. TonnFit deckt Workouts mit dem eigenen Körpergewicht und mit Geräten ab, mit 30-Tage-Programmen und einem Tracker; TonnAIM ist für tägliche Übungen mit einer „+5“-Taste, Tagesserien und Planks gebaut.",
+ "app_p": "TonnAIM ist bei Google Play erhältlich, TonnFit ist in Entwicklung. TonnFit deckt Workouts mit dem eigenen Körpergewicht und mit Geräten ab, mit 30-Tage-Programmen und einem Tracker; TonnAIM ist für tägliche Übungen mit einer „+“-Taste, Tagesserien und Planks gebaut.",
 }
 
 POSTS_DE["workout-diary-why-and-how"] = {
@@ -275,6 +275,6 @@ POSTS_DE["build-a-daily-exercise-habit"] = {
 <li>Erinnere dich daran, warum du angefangen hast.</li>
 <li>Variiere die Übungen, damit es interessant bleibt.</li>
 </ul>
-<p>Die App TonnAIM baut genau auf dieser Idee auf: tägliche Übungen mit einer „+5“-Taste, Tagesserien, Ränge und bis zu zwei Ruhetage pro Woche, die die Serie nicht unterbrechen.</p>
+<p>Die App TonnAIM baut genau auf dieser Idee auf: tägliche Übungen mit einer „+“-Taste, Tagesserien, Ränge und bis zu zwei Ruhetage pro Woche, die die Serie nicht unterbrechen.</p>
 """,
 }
