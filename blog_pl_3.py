@@ -191,6 +191,6 @@ POSTS_PL["why-offline-fitness-apps-are-better"] = {
 <h2>Kompromisy</h2>
 <p>Aplikacje offline zwykle nie oferują synchronizacji w chmurze ani kanałów społecznościowych. Jeśli zmieniasz telefon, sprawdź, jak działa kopia zapasowa.</p>
 <h2>Podejście Tonn</h2>
-<p>Wszystkie aplikacje Tonn są zbudowane tak, by działać offline: TonnYog jest już dostępny w Google Play, a TonnProSport, TonnPower, TonnFit, TonnWorkout, TonnAIM i TonnCalis są w przygotowaniu.</p>
+<p>Wszystkie aplikacje Tonn są zbudowane tak, by działać offline: TonnYog i TonnAIM są już dostępne w Google Play, a TonnProSport, TonnPower, TonnFit, TonnWorkout i TonnCalis są w przygotowaniu.</p>
 """,
 }

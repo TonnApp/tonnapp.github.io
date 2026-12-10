@@ -29,7 +29,7 @@ AIM["en"] = dict(
   ("Do I need internet to exercise with TonnAIM?", "No. The app works fully offline once it is installed, and your data stays on your phone."),
   ("Which exercises are in TonnAIM?", "Bodyweight exercises for daily practice: squats, lunges, push-ups, ab exercises and planks, with pictures and instructions."),
   ("How do streaks and rest days work?", "The app counts your days in a row, and on the rest days you choose (up to 2 a week) skipping a workout does not break the streak.")],
- plat=("Which platforms will be supported?", "TonnAIM is being prepared for Android and will soon be available on Google Play. This page will be updated.", "TonnAIM is available for Android on Google Play."),
+ plat=("Which platforms are supported?", "TonnAIM is being prepared for Android and will soon be available on Google Play. This page will be updated.", "TonnAIM is available for Android on Google Play."),
  foot="Daily exercises app for Android by TonnKM",
  kw="daily exercises app, home workout, plank timer, bodyweight exercises, workout streak, offline exercise tracker")
 
@@ -57,7 +57,7 @@ AIM["uk"] = dict(
   ("Чи потрібен інтернет для вправ у TonnAIM?", "Ні. Після встановлення додаток працює повністю офлайн, а дані зберігаються на телефоні."),
   ("Які вправи є в TonnAIM?", "Вправи з власною вагою для щоденної практики: присідання, випади, віджимання, вправи на прес і планки, із зображеннями та інструкціями."),
   ("Як працюють серії днів і вихідні?", "Додаток рахує серію днів поспіль, а в обрані вихідні (до 2 днів на тиждень) пропуск тренування серію не обриває.")],
- plat=("На яких платформах буде доступний додаток?", "TonnAIM готується для Android і незабаром з'явиться в Google Play. Ця сторінка оновиться.", "TonnAIM доступний для Android у Google Play."),
+ plat=("На яких платформах доступний додаток?", "TonnAIM готується для Android і незабаром з'явиться в Google Play. Ця сторінка оновиться.", "TonnAIM доступний для Android у Google Play."),
  foot="Додаток щоденних вправ для Android від TonnKM",
  kw="щоденні вправи, вправи вдома, таймер планки, вправи з власною вагою, серія тренувань, трекер вправ офлайн")
 
@@ -85,7 +85,7 @@ AIM["es"] = dict(
   ("¿Necesito internet para hacer ejercicio con TonnAIM?", "No. Una vez instalada, la app funciona totalmente sin conexión y tus datos se guardan en tu teléfono."),
   ("¿Qué ejercicios incluye TonnAIM?", "Ejercicios con tu peso corporal para la práctica diaria: sentadillas, zancadas, flexiones, ejercicios abdominales y planchas, con imágenes e instrucciones."),
   ("¿Cómo funcionan las rachas y los días de descanso?", "La app cuenta tus días seguidos, y en los días de descanso que elijas (hasta 2 por semana) saltarte el entrenamiento no rompe la racha.")],
- plat=("¿En qué plataformas estará disponible?", "TonnAIM se está preparando para Android y llegará pronto a Google Play. Esta página se actualizará.", "TonnAIM está disponible para Android en Google Play."),
+ plat=("¿En qué plataformas está disponible?", "TonnAIM se está preparando para Android y llegará pronto a Google Play. Esta página se actualizará.", "TonnAIM está disponible para Android en Google Play."),
  foot="App de ejercicios diarios para Android de TonnKM",
  kw="ejercicios diarios, ejercicios en casa, temporizador de plancha, ejercicios con peso corporal, racha de entrenamiento, seguimiento de ejercicios sin conexión")
 
@@ -113,7 +113,7 @@ AIM["de"] = dict(
   ("Brauche ich Internet für Übungen mit TonnAIM?", "Nein. Nach der Installation funktioniert die App vollständig offline, und deine Daten bleiben auf deinem Handy."),
   ("Welche Übungen gibt es in TonnAIM?", "Übungen mit dem eigenen Körpergewicht für den Alltag: Kniebeugen, Ausfallschritte, Liegestütze, Bauchübungen und Planks, mit Bildern und Anleitungen."),
   ("Wie funktionieren Serien und Ruhetage?", "Die App zählt deine Tage in Folge, und an den gewählten Ruhetagen (bis zu 2 pro Woche) unterbricht ein ausgefallenes Training die Serie nicht.")],
- plat=("Auf welchen Plattformen wird die App verfügbar sein?", "TonnAIM wird für Android vorbereitet und erscheint bald bei Google Play. Diese Seite wird aktualisiert.", "TonnAIM ist für Android bei Google Play erhältlich."),
+ plat=("Auf welchen Plattformen ist die App verfügbar?", "TonnAIM wird für Android vorbereitet und erscheint bald bei Google Play. Diese Seite wird aktualisiert.", "TonnAIM ist für Android bei Google Play erhältlich."),
  foot="App für tägliche Übungen für Android von TonnKM",
  kw="tägliche Übungen, Übungen zu Hause, Plank Timer, Körpergewicht Übungen, Trainingsserie, Fitness Tracker offline")
 
@@ -141,7 +141,7 @@ AIM["fr"] = dict(
   ("Faut-il internet pour s'entraîner avec TonnAIM ?", "Non. Une fois installée, l'appli fonctionne entièrement hors ligne et vos données restent sur votre téléphone."),
   ("Quels exercices propose TonnAIM ?", "Des exercices au poids du corps pour la pratique quotidienne : squats, fentes, pompes, exercices abdominaux et planches, avec images et instructions."),
   ("Comment fonctionnent les séries et les jours de repos ?", "L'appli compte vos jours consécutifs, et les jours de repos que vous choisissez (jusqu'à 2 par semaine) n'interrompent pas la série si vous sautez la séance.")],
- plat=("Sur quelles plateformes sera-t-elle disponible ?", "TonnAIM est en préparation pour Android et arrivera bientôt sur Google Play. Cette page sera mise à jour.", "TonnAIM est disponible pour Android sur Google Play."),
+ plat=("Sur quelles plateformes est-elle disponible ?", "TonnAIM est en préparation pour Android et arrivera bientôt sur Google Play. Cette page sera mise à jour.", "TonnAIM est disponible pour Android sur Google Play."),
  foot="Appli d'exercices quotidiens pour Android par TonnKM",
  kw="exercices quotidiens, exercices à la maison, minuteur de planche, exercices au poids du corps, série d'entraînement, suivi d'exercices hors ligne")
 
@@ -169,7 +169,7 @@ AIM["pt"] = dict(
   ("Preciso de internet para treinar com o TonnAIM?", "Não. Depois de instalado, o app funciona totalmente offline e os seus dados ficam guardados no seu telemóvel."),
   ("Que exercícios inclui o TonnAIM?", "Exercícios com o peso do corpo para a prática diária: agachamentos, avanços, flexões, exercícios abdominais e pranchas, com imagens e instruções."),
   ("Como funcionam as sequências e os dias de descanso?", "O app conta os seus dias seguidos, e nos dias de descanso que escolher (até 2 por semana) faltar ao treino não quebra a sequência.")],
- plat=("Em que plataformas estará disponível?", "O TonnAIM está a ser preparado para Android e chegará em breve ao Google Play. Esta página será atualizada.", "O TonnAIM está disponível para Android no Google Play."),
+ plat=("Em que plataformas está disponível?", "O TonnAIM está a ser preparado para Android e chegará em breve ao Google Play. Esta página será atualizada.", "O TonnAIM está disponível para Android no Google Play."),
  foot="App de exercícios diários para Android da TonnKM",
  kw="exercícios diários, exercícios em casa, temporizador de prancha, exercícios com peso do corpo, sequência de treino, acompanhamento de exercícios offline")
 
@@ -197,7 +197,7 @@ AIM["pl"] = dict(
   ("Czy potrzebuję internetu, aby ćwiczyć z TonnAIM?", "Nie. Po zainstalowaniu aplikacja działa w pełni offline, a Twoje dane są na telefonie."),
   ("Jakie ćwiczenia są w TonnAIM?", "Ćwiczenia z własną masą ciała do codziennej praktyki: przysiady, wykroki, pompki, ćwiczenia na brzuch i deski, z obrazkami i instrukcjami."),
   ("Jak działają serie dni i dni wolne?", "Aplikacja liczy kolejne dni, a w wybrane dni wolne (do 2 w tygodniu) opuszczenie treningu nie przerywa serii.")],
- plat=("Na jakich platformach będzie dostępna aplikacja?", "TonnAIM jest przygotowywany na Androida i wkrótce pojawi się w Google Play. Ta strona zostanie zaktualizowana.", "TonnAIM jest dostępny na Androida w Google Play."),
+ plat=("Na jakich platformach dostępna jest aplikacja?", "TonnAIM jest przygotowywany na Androida i wkrótce pojawi się w Google Play. Ta strona zostanie zaktualizowana.", "TonnAIM jest dostępny na Androida w Google Play."),
  foot="Aplikacja do codziennych ćwiczeń na Androida od TonnKM",
  kw="codzienne ćwiczenia, ćwiczenia w domu, timer deski, ćwiczenia z masą ciała, seria treningów, tracker ćwiczeń offline")
 
@@ -225,7 +225,7 @@ AIM["tr"] = dict(
   ("TonnAIM ile egzersiz yapmak için internet gerekir mi?", "Hayır. Kurulduktan sonra uygulama tamamen çevrimdışı çalışır ve verileriniz telefonunuzda kalır."),
   ("TonnAIM'de hangi egzersizler var?", "Günlük pratik için vücut ağırlığıyla yapılan egzersizler: squat, hamle, şınav, karın egzersizleri ve plank; görseller ve talimatlarla."),
   ("Seriler ve dinlenme günleri nasıl çalışır?", "Uygulama art arda günlerinizi sayar; seçtiğiniz dinlenme günlerinde (haftada en fazla 2) antrenmanı atlamak seriyi bozmaz.")],
- plat=("Hangi platformlarda olacak?", "TonnAIM Android için hazırlanıyor ve yakında Google Play'de olacak. Bu sayfa güncellenecek.", "TonnAIM, Google Play'de Android için mevcuttur."),
+ plat=("Hangi platformlarda var?", "TonnAIM Android için hazırlanıyor ve yakında Google Play'de olacak. Bu sayfa güncellenecek.", "TonnAIM, Google Play'de Android için mevcuttur."),
  foot="TonnKM'den Android için günlük egzersiz uygulaması",
  kw="günlük egzersizler, evde egzersiz, plank zamanlayıcı, vücut ağırlığı egzersizleri, antrenman serisi, çevrimdışı egzersiz takibi")
 
@@ -253,6 +253,6 @@ AIM["it"] = dict(
   ("Serve internet per allenarsi con TonnAIM?", "No. Una volta installata, l'app funziona completamente offline e i tuoi dati restano sul telefono."),
   ("Quali esercizi include TonnAIM?", "Esercizi a corpo libero per la pratica quotidiana: squat, affondi, flessioni, esercizi per gli addominali e plank, con immagini e istruzioni."),
   ("Come funzionano le serie e i giorni di riposo?", "L'app conta i tuoi giorni consecutivi e nei giorni di riposo che scegli (fino a 2 a settimana) saltare l'allenamento non interrompe la serie.")],
- plat=("Su quali piattaforme sarà disponibile?", "TonnAIM è in preparazione per Android e arriverà presto su Google Play. Questa pagina sarà aggiornata.", "TonnAIM è disponibile per Android su Google Play."),
+ plat=("Su quali piattaforme è disponibile?", "TonnAIM è in preparazione per Android e arriverà presto su Google Play. Questa pagina sarà aggiornata.", "TonnAIM è disponibile per Android su Google Play."),
  foot="App di esercizi quotidiani per Android di TonnKM",
  kw="esercizi quotidiani, esercizi a casa, timer plank, esercizi a corpo libero, serie di allenamento, tracker esercizi offline")

@@ -19,7 +19,7 @@ APPS = [("tonnyog", "TonnYog", PLAY)]    # сюди додаються інші 
 # TonnAIM: повна сторінка зі скриншотами вже є, але в Google Play додатка ще немає — тому кнопка «У розробці», noindex, не в sitemap.
 # Коли додаток вийде: вписати сюди посилання (AIM_PLAY = "https://play.google.com/store/apps/details?id=com.TonnProSport.Tonn_AIM"),
 # запустити build.py — сторінка стане звичайною (кнопка Google Play, індексація, sitemap, картка на головній).
-AIM_PLAY = None
+AIM_PLAY = "https://play.google.com/store/apps/details?id=com.TonnProSport.Tonn_AIM"
 # TonnCalis: так само, як TonnAIM (полна сторінка, але «У розробці», noindex, поза sitemap) — доки CALIS_PLAY = None.
 CALIS_PLAY = None
 PLAY_OF = {"TonnAIM": lambda: AIM_PLAY, "TonnCalis": lambda: CALIS_PLAY}
@@ -300,7 +300,7 @@ HUBS["home-workouts"] = _hub("home-workouts", [
             "Start small, keep good form and increase gradually. Rest days are part of the plan."],
   "groups": ["Start training at home", "Core and consistency"],
   "app_h": "Home workouts with an app",
-  "app_p": "TonnFit and TonnAIM are in development. TonnFit covers workouts with your own weight and equipment with 30-day programs and a tracker; TonnAIM is built for daily exercises with a “+5” button, streaks and planks."},
+  "app_p": "TonnAIM is available on Google Play, and TonnFit is in development. TonnFit covers workouts with your own weight and equipment with 30-day programs and a tracker; TonnAIM is built for daily exercises with a “+5” button, streaks and planks."},
  {"nav": "Вдома", "title": "Тренування вдома: програми з власною вагою, планка, щоденні звички | Tonn",
   "desc": "Практичні поради для тренувань удома без інвентаря: план на 30 днів, віджимання й присідання, планка й формування щоденної звички.",
   "h1": "Тренування вдома: усі поради",
@@ -308,7 +308,7 @@ HUBS["home-workouts"] = _hub("home-workouts", [
             "Починайте з малого, стежте за технікою й збільшуйте навантаження поступово. Вихідні це частина плану."],
   "groups": ["Починаємо вдома", "Кор і регулярність"],
   "app_h": "Тренування вдома з додатком",
-  "app_p": "TonnFit і TonnAIM у розробці. TonnFit охоплює тренування з власною вагою та інвентарем із програмами на 30 днів і трекером; TonnAIM створений для щоденних вправ із кнопкою «+5», серіями днів і планками."})
+  "app_p": "TonnAIM уже доступний у Google Play, а TonnFit у розробці. TonnFit охоплює тренування з власною вагою та інвентарем із програмами на 30 днів і трекером; TonnAIM створений для щоденних вправ із кнопкою «+5», серіями днів і планками."})
 
 HUBS["outdoor"] = _hub("outdoor", [
     ["pull-up-bar-and-parallel-bars-for-beginners"],
@@ -430,6 +430,10 @@ def hub_page(lang, key):
     intro = "".join(f"<p>{x}</p>" for x in h["intro"])
     if H["apps"] == ["tonnyog"]:
         cta = f'<a class="btn" href="{PLAY}" rel="noopener">{bt["get"]}</a> &nbsp; <a href="{url_app(lang, "tonnyog")}">TonnYog</a>'
+    elif AIM_PLAY and "tonnaim" in H["apps"]:        # один із додатків хабу вже в Google Play
+        dev = " · ".join(f'<a href="{url_app(lang, a)}"><strong>{APP_NAMES[a]}</strong></a>' for a in H["apps"] if a != "tonnaim")
+        cta = f'<p><a class="btn" href="{AIM_PLAY}" rel="noopener">{bt["get"]}</a> &nbsp; <a href="{url_app(lang, "tonnaim")}">TonnAIM</a></p>' \
+              + (f'<p>{dev} — {bt["soon"]}.</p>' if dev else "")
     else:
         names = " · ".join(f'<a href="{url_app(lang, a)}"><strong>{APP_NAMES[a]}</strong></a>' for a in H["apps"])
         cta = f'<p>{names} — {bt["soon"]}.</p><p>{bt["tryy"]}:</p><a class="btn" href="{PLAY}" rel="noopener">{bt["get"]}</a>'
@@ -489,6 +493,9 @@ def blog_post(lang, p):
     app = p["app"]; name = APP_NAMES[app]
     if app == "tonnyog":
         cta = f'<h2>{bt["tryh"]}</h2><p><a class="btn" href="{PLAY}" rel="noopener">{bt["get"]}</a></p>'
+    elif app == "tonnaim" and AIM_PLAY:
+        cta = (f'<h2>{bt["tryh"]}</h2><p><a href="{url_app(lang, app)}"><strong>{name}</strong></a></p>'
+               f'<p><a class="btn" href="{AIM_PLAY}" rel="noopener">{bt["get"]}</a></p>')
     else:
         cta = (f'<h2>{bt["tryh"]}</h2><p><a href="{url_app(lang, app)}"><strong>{name}</strong></a> — {bt["soon"]}.</p>'
                f'<p>{bt["tryy"]}:</p><p><a class="btn" href="{PLAY}" rel="noopener">{bt["get"]}</a></p>')

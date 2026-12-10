@@ -22,7 +22,7 @@ HUB_IT["home-workouts"] = {
            "Inizia in piccolo, cura la tecnica e aumenta gradualmente. I giorni di riposo fanno parte del piano."],
  "groups": ["Inizia ad allenarti a casa", "Core e costanza"],
  "app_h": "Allenamento a casa con un'app",
- "app_p": "TonnFit e TonnAIM sono in sviluppo. TonnFit copre allenamenti a corpo libero e con attrezzi con programmi di 30 giorni e monitoraggio; TonnAIM è pensata per gli esercizi quotidiani con un pulsante «+5», serie di giorni e plank.",
+ "app_p": "TonnAIM è disponibile su Google Play e TonnFit è in sviluppo. TonnFit copre allenamenti a corpo libero e con attrezzi con programmi di 30 giorni e monitoraggio; TonnAIM è pensata per gli esercizi quotidiani con un pulsante «+5», serie di giorni e plank.",
 }
 
 POSTS_IT["workout-diary-why-and-how"] = {
@@ -206,7 +206,7 @@ POSTS_IT["how-many-push-ups-and-squats-per-day"] = {
 </ul>
 <h2>Riposo e recupero</h2>
 <p>La pratica quotidiana è possibile se il volume è basso. Se sei indolenzito o stanco, riposa o fai una giornata leggera. Il dolore articolare è un segnale per fermarti.</p>
-<p>L'app TonnAIM, in sviluppo, permette di aggiungere ripetizioni con un tocco e di vedere l'obiettivo giornaliero passare dal rosso all'arancione al verde.</p>
+<p>L'app TonnAIM permette di aggiungere ripetizioni con un tocco e di vedere l'obiettivo giornaliero passare dal rosso all'arancione al verde.</p>
 """,
 }
 
@@ -242,7 +242,7 @@ POSTS_IT["plank-technique-and-progression"] = {
 <h2>Varianti</h2>
 <p>Il plank laterale allena gli obliqui e gli stabilizzatori.</p>
 [[m_sideplank.jpg|Plank laterale con un braccio sollevato]]
-<p>L'app TonnAIM, in sviluppo, ha una modalità plank con cronometro e record o conto alla rovescia a tempo fisso.</p>
+<p>L'app TonnAIM ha una modalità plank con cronometro e record o conto alla rovescia a tempo fisso.</p>
 """,
 }
 
@@ -275,6 +275,6 @@ POSTS_IT["build-a-daily-exercise-habit"] = {
 <li>Ricorda perché hai iniziato.</li>
 <li>Varia gli esercizi per tenere vivo l'interesse.</li>
 </ul>
-<p>L'app TonnAIM, in sviluppo, si basa proprio su questa idea: esercizi quotidiani con un pulsante «+5», serie di giorni, gradi e fino a due giorni di riposo a settimana che non interrompono la serie.</p>
+<p>L'app TonnAIM si basa proprio su questa idea: esercizi quotidiani con un pulsante «+5», serie di giorni, gradi e fino a due giorni di riposo a settimana che non interrompono la serie.</p>
 """,
 }

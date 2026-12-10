@@ -22,7 +22,7 @@ HUB_DE["home-workouts"] = {
            "Beginne klein, achte auf saubere Technik und steigere dich nach und nach. Ruhetage gehören zum Plan."],
  "groups": ["Mit dem Training zu Hause starten", "Rumpf und Regelmäßigkeit"],
  "app_h": "Training zu Hause mit einer App",
- "app_p": "TonnFit und TonnAIM sind in Entwicklung. TonnFit deckt Workouts mit dem eigenen Körpergewicht und mit Geräten ab, mit 30-Tage-Programmen und einem Tracker; TonnAIM ist für tägliche Übungen mit einer „+5“-Taste, Tagesserien und Planks gebaut.",
+ "app_p": "TonnAIM ist bei Google Play erhältlich, TonnFit ist in Entwicklung. TonnFit deckt Workouts mit dem eigenen Körpergewicht und mit Geräten ab, mit 30-Tage-Programmen und einem Tracker; TonnAIM ist für tägliche Übungen mit einer „+5“-Taste, Tagesserien und Planks gebaut.",
 }
 
 POSTS_DE["workout-diary-why-and-how"] = {
@@ -206,7 +206,7 @@ POSTS_DE["how-many-push-ups-and-squats-per-day"] = {
 </ul>
 <h2>Ruhe und Erholung</h2>
 <p>Tägliches Üben ist möglich, wenn das Volumen niedrig ist. Wenn du Muskelkater oder Müdigkeit spürst, lege einen Ruhetag oder einen leichteren Tag ein. Gelenkschmerzen sind ein Signal zum Aufhören.</p>
-<p>Mit der App TonnAIM, in Entwicklung, fügst du Wiederholungen mit einem Fingertipp hinzu und siehst, wie dein Tagesziel von Rot über Orange zu Grün wechselt.</p>
+<p>Mit der App TonnAIM fügst du Wiederholungen mit einem Fingertipp hinzu und siehst, wie dein Tagesziel von Rot über Orange zu Grün wechselt.</p>
 """,
 }
 
@@ -242,7 +242,7 @@ POSTS_DE["plank-technique-and-progression"] = {
 <h2>Varianten</h2>
 <p>Der seitliche Plank trainiert die schrägen Bauchmuskeln und die Stabilisatoren.</p>
 [[m_sideplank.jpg|Seitlicher Plank mit erhobenem Arm]]
-<p>Die App TonnAIM, in Entwicklung, hat einen Plank-Modus mit Stoppuhr und Rekorden oder mit einem Countdown für eine feste Zeit.</p>
+<p>Die App TonnAIM hat einen Plank-Modus mit Stoppuhr und Rekorden oder mit einem Countdown für eine feste Zeit.</p>
 """,
 }
 
@@ -275,6 +275,6 @@ POSTS_DE["build-a-daily-exercise-habit"] = {
 <li>Erinnere dich daran, warum du angefangen hast.</li>
 <li>Variiere die Übungen, damit es interessant bleibt.</li>
 </ul>
-<p>Die App TonnAIM, in Entwicklung, baut genau auf dieser Idee auf: tägliche Übungen mit einer „+5“-Taste, Tagesserien, Ränge und bis zu zwei Ruhetage pro Woche, die die Serie nicht unterbrechen.</p>
+<p>Die App TonnAIM baut genau auf dieser Idee auf: tägliche Übungen mit einer „+5“-Taste, Tagesserien, Ränge und bis zu zwei Ruhetage pro Woche, die die Serie nicht unterbrechen.</p>
 """,
 }

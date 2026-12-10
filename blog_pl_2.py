@@ -22,7 +22,7 @@ HUB_PL["home-workouts"] = {
            "Zacznij od małych kroków, dbaj o poprawną technikę i zwiększaj obciążenie stopniowo. Dni odpoczynku są częścią planu."],
  "groups": ["Zacznij trenować w domu", "Core i regularność"],
  "app_h": "Trening w domu z aplikacją",
- "app_p": "TonnFit i TonnAIM są w przygotowaniu. TonnFit obejmuje treningi z własną masą ciała i sprzętem z programami na 30 dni i trackerem; TonnAIM stworzono do codziennych ćwiczeń z przyciskiem „+5”, seriami dni i deskami.",
+ "app_p": "TonnAIM jest już dostępny w Google Play, a TonnFit jest w przygotowaniu. TonnFit obejmuje treningi z własną masą ciała i sprzętem z programami na 30 dni i trackerem; TonnAIM stworzono do codziennych ćwiczeń z przyciskiem „+5”, seriami dni i deskami.",
 }
 
 POSTS_PL["workout-diary-why-and-how"] = {
@@ -206,7 +206,7 @@ POSTS_PL["how-many-push-ups-and-squats-per-day"] = {
 </ul>
 <h2>Odpoczynek i regeneracja</h2>
 <p>Codzienna praktyka jest możliwa, jeśli objętość jest niska. Jeśli czujesz zakwasy lub zmęczenie, zrób dzień odpoczynku lub lżejszy dzień. Ból stawów to sygnał, by przerwać.</p>
-<p>Aplikacja TonnAIM, w przygotowaniu, pozwala dodawać powtórzenia jednym dotknięciem i patrzeć, jak dzienny cel zmienia kolor z czerwonego na pomarańczowy i zielony.</p>
+<p>Aplikacja TonnAIM pozwala dodawać powtórzenia jednym dotknięciem i patrzeć, jak dzienny cel zmienia kolor z czerwonego na pomarańczowy i zielony.</p>
 """,
 }
 
@@ -242,7 +242,7 @@ POSTS_PL["plank-technique-and-progression"] = {
 <h2>Warianty</h2>
 <p>Deska boczna angażuje mięśnie skośne i stabilizatory.</p>
 [[m_sideplank.jpg|Deska boczna z uniesioną ręką]]
-<p>Aplikacja TonnAIM, w przygotowaniu, ma tryb deski ze stoperem i rekordami lub z odliczaniem na stały czas.</p>
+<p>Aplikacja TonnAIM ma tryb deski ze stoperem i rekordami lub z odliczaniem na stały czas.</p>
 """,
 }
 
@@ -275,6 +275,6 @@ POSTS_PL["build-a-daily-exercise-habit"] = {
 <li>Przypomnij sobie, dlaczego zacząłeś.</li>
 <li>Zmieniaj ćwiczenia, by było ciekawie.</li>
 </ul>
-<p>Aplikacja TonnAIM, w przygotowaniu, jest zbudowana właśnie na tym pomyśle: codzienne ćwiczenia z przyciskiem „+5”, serie dni, rangi i do dwóch dni odpoczynku w tygodniu, które nie przerywają serii.</p>
+<p>Aplikacja TonnAIM jest zbudowana właśnie na tym pomyśle: codzienne ćwiczenia z przyciskiem „+5”, serie dni, rangi i do dwóch dni odpoczynku w tygodniu, które nie przerywają serii.</p>
 """,
 }

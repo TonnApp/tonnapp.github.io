@@ -191,6 +191,6 @@ POSTS_ES["why-offline-fitness-apps-are-better"] = {
 <h2>Contrapartidas</h2>
 <p>Las apps sin conexión normalmente no ofrecen sincronización en la nube ni redes sociales. Si cambias de teléfono, comprueba cómo funciona la copia de seguridad.</p>
 <h2>El enfoque de Tonn</h2>
-<p>Todas las apps de Tonn están creadas para funcionar sin conexión: TonnYog está disponible ahora en Google Play, y TonnProSport, TonnPower, TonnFit, TonnWorkout, TonnAIM y TonnCalis están en desarrollo.</p>
+<p>Todas las apps de Tonn están creadas para funcionar sin conexión: TonnYog y TonnAIM están disponibles ahora en Google Play, y TonnProSport, TonnPower, TonnFit, TonnWorkout y TonnCalis están en desarrollo.</p>
 """,
 }

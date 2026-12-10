@@ -191,6 +191,6 @@ POSTS_TR["why-offline-fitness-apps-are-better"] = {
 <h2>Ödünler</h2>
 <p>Çevrimdışı uygulamalar genellikle bulut eşitleme ya da sosyal akış sunmaz. Telefon değiştirecekseniz yedeklemenin nasıl çalıştığına bakın.</p>
 <h2>Tonn yaklaşımı</h2>
-<p>Tüm Tonn uygulamaları çevrimdışı çalışacak şekilde yapılır: TonnYog şu anda Google Play'de; TonnProSport, TonnPower, TonnFit, TonnWorkout, TonnAIM ve TonnCalis ise geliştiriliyor.</p>
+<p>Tüm Tonn uygulamaları çevrimdışı çalışacak şekilde yapılır: TonnYog ve TonnAIM şu anda Google Play'de; TonnProSport, TonnPower, TonnFit, TonnWorkout ve TonnCalis ise geliştiriliyor.</p>
 """,
 }

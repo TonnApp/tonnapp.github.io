@@ -22,7 +22,7 @@ HUB_FR["home-workouts"] = {
            "Commencez petit, gardez une bonne technique et augmentez progressivement. Les jours de repos font partie du plan."],
  "groups": ["Commencer à s'entraîner à la maison", "Gainage et régularité"],
  "app_h": "S'entraîner à la maison avec une appli",
- "app_p": "TonnFit et TonnAIM sont en développement. TonnFit couvre les entraînements au poids du corps et avec matériel, avec des programmes de 30 jours et un suivi ; TonnAIM est conçu pour les exercices quotidiens avec un bouton « +5 », des séries de jours et des planches.",
+ "app_p": "TonnAIM est disponible sur Google Play et TonnFit est en développement. TonnFit couvre les entraînements au poids du corps et avec matériel, avec des programmes de 30 jours et un suivi ; TonnAIM est conçu pour les exercices quotidiens avec un bouton « +5 », des séries de jours et des planches.",
 }
 
 POSTS_FR["workout-diary-why-and-how"] = {
@@ -206,7 +206,7 @@ POSTS_FR["how-many-push-ups-and-squats-per-day"] = {
 </ul>
 <h2>Repos et récupération</h2>
 <p>La pratique quotidienne est possible si le volume est faible. Si vous avez des courbatures ou êtes fatigué, prenez un jour de repos ou faites une journée plus légère. Une douleur articulaire est un signal d'arrêt.</p>
-<p>L'appli TonnAIM, en développement, vous permet d'ajouter des répétitions d'une seule touche et de voir votre objectif quotidien passer du rouge à l'orange puis au vert.</p>
+<p>L'appli TonnAIM vous permet d'ajouter des répétitions d'une seule touche et de voir votre objectif quotidien passer du rouge à l'orange puis au vert.</p>
 """,
 }
 
@@ -242,7 +242,7 @@ POSTS_FR["plank-technique-and-progression"] = {
 <h2>Variantes</h2>
 <p>La planche latérale travaille les obliques et les muscles stabilisateurs.</p>
 [[m_sideplank.jpg|Planche latérale avec un bras levé]]
-<p>L'appli TonnAIM, en développement, propose un mode planche avec chronomètre et records ou compte à rebours à durée fixe.</p>
+<p>L'appli TonnAIM propose un mode planche avec chronomètre et records ou compte à rebours à durée fixe.</p>
 """,
 }
 
@@ -275,6 +275,6 @@ POSTS_FR["build-a-daily-exercise-habit"] = {
 <li>Rappelez-vous pourquoi vous avez commencé.</li>
 <li>Variez les exercices pour garder de l'intérêt.</li>
 </ul>
-<p>L'appli TonnAIM, en développement, repose exactement sur cette idée : des exercices quotidiens avec un bouton « +5 », des séries de jours, des rangs et jusqu'à deux jours de repos par semaine qui ne brisent pas la série.</p>
+<p>L'appli TonnAIM repose exactement sur cette idée : des exercices quotidiens avec un bouton « +5 », des séries de jours, des rangs et jusqu'à deux jours de repos par semaine qui ne brisent pas la série.</p>
 """,
 }

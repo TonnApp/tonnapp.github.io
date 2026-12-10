@@ -191,6 +191,6 @@ POSTS_FR["why-offline-fitness-apps-are-better"] = {
 <h2>Les compromis</h2>
 <p>Les applis hors ligne n'offrent généralement ni synchronisation dans le cloud ni fil social. Si vous changez de téléphone, vérifiez comment fonctionne la sauvegarde.</p>
 <h2>L'approche Tonn</h2>
-<p>Toutes les applis Tonn sont conçues pour fonctionner hors ligne : TonnYog est disponible dès maintenant sur Google Play, et TonnProSport, TonnPower, TonnFit, TonnWorkout, TonnAIM et TonnCalis sont en développement.</p>
+<p>Toutes les applis Tonn sont conçues pour fonctionner hors ligne : TonnYog et TonnAIM sont disponibles dès maintenant sur Google Play, et TonnProSport, TonnPower, TonnFit, TonnWorkout et TonnCalis sont en développement.</p>
 """,
 }

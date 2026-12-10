@@ -286,7 +286,7 @@ MORE = [
 <h2>Variations</h2>
 <p>The side plank works the obliques and stabilisers.</p>
 [[m_sideplank.jpg|Side plank with a raised arm]]
-<p>The TonnAIM app, in development, has a plank mode with a stopwatch and records or a fixed-time countdown.</p>
+<p>The TonnAIM app has a plank mode with a stopwatch and records or a fixed-time countdown.</p>
 """,
  },
  "uk": {
@@ -321,7 +321,7 @@ MORE = [
 <h2>Варіації</h2>
 <p>Бічна планка працює на косі м’язи й стабілізатори.</p>
 [[m_sideplank.jpg|Бічна планка з піднятою рукою]]
-<p>У додатку TonnAIM, що в розробці, є режим планки з секундоміром і рекордами або із заданим часом і зворотним відліком.</p>
+<p>У додатку TonnAIM є режим планки з секундоміром і рекордами або із заданим часом і зворотним відліком.</p>
 """,
  },
 },
@@ -356,7 +356,7 @@ MORE = [
 <li>Remind yourself why you started.</li>
 <li>Vary the exercises to keep it interesting.</li>
 </ul>
-<p>The TonnAIM app, in development, is built on exactly this idea: daily exercises with a “+5” button, streaks of days, ranks and up to two rest days a week that do not break the streak.</p>
+<p>The TonnAIM app is built on exactly this idea: daily exercises with a “+5” button, streaks of days, ranks and up to two rest days a week that do not break the streak.</p>
 """,
  },
  "uk": {
@@ -388,7 +388,7 @@ MORE = [
 <li>Нагадайте собі, навіщо ви почали.</li>
 <li>Змінюйте вправи, щоб було цікаво.</li>
 </ul>
-<p>Додаток TonnAIM, що в розробці, побудований саме на цій ідеї: щоденні вправи з кнопкою «+5», серії днів, звання та до двох вихідних на тиждень, що не обривають серію.</p>
+<p>Додаток TonnAIM побудований саме на цій ідеї: щоденні вправи з кнопкою «+5», серії днів, звання та до двох вихідних на тиждень, що не обривають серію.</p>
 """,
  },
 },
@@ -420,7 +420,7 @@ MORE = [
 </ul>
 <h2>Rest and recovery</h2>
 <p>Daily practice is possible if the volume is low. If you feel sore or tired, take a rest day or do a lighter day. Joint pain is a signal to stop.</p>
-<p>The TonnAIM app, in development, lets you add repetitions with a single tap and see your daily goal turn from red to orange to green.</p>
+<p>The TonnAIM app lets you add repetitions with a single tap and see your daily goal turn from red to orange to green.</p>
 """,
  },
  "uk": {
@@ -449,7 +449,7 @@ MORE = [
 </ul>
 <h2>Відпочинок і відновлення</h2>
 <p>Щоденна практика можлива, якщо обсяг невеликий. Якщо відчуваєте біль у м’язах чи втому, зробіть вихідний або легший день. Біль у суглобах сигнал зупинитися.</p>
-<p>У додатку TonnAIM, що в розробці, повтори додаються одним дотиком, і ви бачите, як денна ціль змінюється з червоної на помаранчеву й зелену.</p>
+<p>У додатку TonnAIM повтори додаються одним дотиком, і ви бачите, як денна ціль змінюється з червоної на помаранчеву й зелену.</p>
 """,
  },
 },
@@ -743,7 +743,7 @@ MORE = [
 <h2>Trade-offs</h2>
 <p>Offline apps usually do not offer cloud sync or social feeds. If you change phones, check how backup works.</p>
 <h2>The Tonn approach</h2>
-<p>All Tonn apps are built to work offline: TonnYog is available now on Google Play, and TonnProSport, TonnPower, TonnFit, TonnWorkout, TonnAIM and TonnCalis are in development.</p>
+<p>All Tonn apps are built to work offline: TonnYog and TonnAIM are available now on Google Play, and TonnProSport, TonnPower, TonnFit, TonnWorkout and TonnCalis are in development.</p>
 """,
  },
  "uk": {
@@ -770,7 +770,7 @@ MORE = [
 <h2>Компроміси</h2>
 <p>Офлайн-додатки зазвичай не мають хмарної синхронізації чи соціальних стрічок. Якщо ви змінюєте телефон, перевірте, як працює резервна копія.</p>
 <h2>Підхід Tonn</h2>
-<p>Усі додатки Tonn створюються для роботи офлайн: TonnYog уже доступний у Google Play, а TonnProSport, TonnPower, TonnFit, TonnWorkout, TonnAIM і TonnCalis у розробці.</p>
+<p>Усі додатки Tonn створюються для роботи офлайн: TonnYog і TonnAIM уже доступні в Google Play, а TonnProSport, TonnPower, TonnFit, TonnWorkout і TonnCalis у розробці.</p>
 """,
  },
 },
