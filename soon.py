@@ -25,16 +25,6 @@ SOON = [
   "pl": "Dziennik treningów na siłowni offline: maszyny, hantle i sztanga.",
   "tr": "Çevrimdışı spor salonu antrenman günlüğü: aletler, dambıllar ve halter.",
   "it": "Diario di allenamento in palestra offline: macchine, manubri e bilanciere."}),
- ("TonnFit", {
-  "en": "Offline workouts with your own weight and equipment: programs and tracker.",
-  "uk": "Офлайн-тренування з власною вагою та інвентарем: програми й трекер.",
-  "es": "Entrenamientos sin conexión con tu peso corporal y material: programas y seguimiento.",
-  "de": "Offline-Workouts mit Körpergewicht und Geräten: Programme und Tracker.",
-  "fr": "Entraînements hors ligne au poids du corps et avec matériel : programmes et suivi.",
-  "pt": "Treinos offline com peso corporal e equipamento: programas e acompanhamento.",
-  "pl": "Treningi offline z własną masą ciała i sprzętem: programy i śledzenie postępów.",
-  "tr": "Vücut ağırlığı ve ekipmanla çevrimdışı antrenmanlar: programlar ve takip.",
-  "it": "Allenamenti offline a corpo libero e con attrezzi: programmi e monitoraggio."}),
  ("TonnWorkout", {
   "en": "Offline outdoor workouts: running, pull-up bar, parallel bars, bench and steps.",
   "uk": "Офлайн-тренування просто неба: біг, турнік, бруси, лавка й кроки.",
@@ -45,6 +35,16 @@ SOON = [
   "pl": "Treningi na świeżym powietrzu offline: bieg, drążek, poręcze, ławka i kroki.",
   "tr": "Çevrimdışı açık hava antrenmanları: koşu, barfiks, paralel bar, bank ve adımlar.",
   "it": "Allenamenti all'aperto offline: corsa, sbarra, parallele, panca e passi."}),
+ ("TonnFit", {
+  "en": "Offline workouts with your own weight and equipment: programs and tracker.",
+  "uk": "Офлайн-тренування з власною вагою та інвентарем: програми й трекер.",
+  "es": "Entrenamientos sin conexión con tu peso corporal y material: programas y seguimiento.",
+  "de": "Offline-Workouts mit Körpergewicht und Geräten: Programme und Tracker.",
+  "fr": "Entraînements hors ligne au poids du corps et avec matériel : programmes et suivi.",
+  "pt": "Treinos offline com peso corporal e equipamento: programas e acompanhamento.",
+  "pl": "Treningi offline z własną masą ciała i sprzętem: programy i śledzenie postępów.",
+  "tr": "Vücut ağırlığı ve ekipmanla çevrimdışı antrenmanlar: programlar ve takip.",
+  "it": "Allenamenti offline a corpo libero e con attrezzi: programmi e monitoraggio."}),
  ("TonnCalis", {
   "en": "Offline calisthenics app: skill tree with tests, timed workouts and programs.",
   "uk": "Офлайн-застосунок для калістеніки: дерево навичок із тестами, комплекси на час і програми.",
