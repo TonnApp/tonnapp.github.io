@@ -10,7 +10,7 @@ HUB_ES["strength"] = {
            "La técnica va siempre antes que el peso. Si tienes dudas sobre un ejercicio, pregunta a un entrenador cualificado y usa un compañero que te asegure o barras de seguridad en las series pesadas."],
  "groups": ["Fundamentos del gimnasio y progreso"],
  "app_h": "Un diario de gimnasio en tu bolsillo",
- "app_p": "TonnPower está en desarrollo. Es un diario de gimnasio sin conexión que registra el peso y las repeticiones de cada serie, rellena el peso anterior, tiene un temporizador de descanso con cuenta atrás por voz y muestra tus récords personales.",
+ "app_p": "TonnPower ya está disponible en Google Play. Es un diario de gimnasio sin conexión que registra el peso y las repeticiones de cada serie, rellena el peso anterior, tiene un temporizador de descanso con cuenta atrás por voz y muestra tus récords personales.",
 }
 
 HUB_ES["home-workouts"] = {
@@ -53,7 +53,7 @@ POSTS_ES["workout-diary-why-and-how"] = {
 </ol>
 <h2>¿Papel o app?</h2>
 <p>Sirven ambos si lo usas todas las veces. Una app ahorra tiempo porque puede rellenar el peso de la sesión anterior y mostrar gráficos automáticamente.</p>
-<p>Nuestra app TonnPower, en desarrollo, es un diario de gimnasio: registra el peso y las repeticiones de cada serie, rellena el peso anterior, tiene un temporizador de descanso con cuenta atrás por voz y muestra tus récords personales.</p>
+<p>Nuestra app TonnPower es un diario de gimnasio: registra el peso y las repeticiones de cada serie, rellena el peso anterior, tiene un temporizador de descanso con cuenta atrás por voz y muestra tus récords personales.</p>
 """,
 }
 
@@ -81,7 +81,7 @@ POSTS_ES["progressive-overload-explained"] = {
 <li>Asegúrate de anotar de verdad las cifras.</li>
 </ul>
 <h2>Seguridad</h2>
-<p>Nunca sacrifiques la técnica por el peso y consulta a un entrenador cualificado si tienes dudas sobre un ejercicio. La app TonnPower, en desarrollo, guardará tus pesos y repeticiones para que siempre sepas qué superar la próxima vez.</p>
+<p>Nunca sacrifiques la técnica por el peso y consulta a un entrenador cualificado si tienes dudas sobre un ejercicio. La app TonnPower guardará tus pesos y repeticiones para que siempre sepas qué superar la próxima vez.</p>
 """,
 }
 
@@ -109,7 +109,7 @@ POSTS_ES["one-rep-max-1rm-calculate"] = {
 <li>No pruebes un máximo real cuando estés cansado o solo.</li>
 </ul>
 <h2>Síguelo con el tiempo</h2>
-<p>El número importa menos que su tendencia. Si tu 1RM estimado sube a lo largo de las semanas, tu programa funciona. La app TonnPower, en desarrollo, muestra un 1RM estimado con la fórmula de Epley junto a tus récords personales.</p>
+<p>El número importa menos que su tendencia. Si tu 1RM estimado sube a lo largo de las semanas, tu programa funciona. La app TonnPower muestra un 1RM estimado con la fórmula de Epley junto a tus récords personales.</p>
 """,
 }
 
@@ -139,7 +139,7 @@ POSTS_ES["how-long-rest-between-sets"] = {
 <li>Tu técnica se deshace.</li>
 <li>Sigues respirando con dificultad cuando empieza la siguiente serie.</li>
 </ul>
-<p>La app TonnPower, en desarrollo, tiene un temporizador de descanso con cuenta atrás por voz, para que no tengas que mirar el teléfono.</p>
+<p>La app TonnPower tiene un temporizador de descanso con cuenta atrás por voz, para que no tengas que mirar el teléfono.</p>
 """,
 }
 

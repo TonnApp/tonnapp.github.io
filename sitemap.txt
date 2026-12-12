@@ -25,6 +25,15 @@ https://tonnapp.github.io/pt/tonnaim/
 https://tonnapp.github.io/pl/tonnaim/
 https://tonnapp.github.io/tr/tonnaim/
 https://tonnapp.github.io/it/tonnaim/
+https://tonnapp.github.io/tonnpower/
+https://tonnapp.github.io/uk/tonnpower/
+https://tonnapp.github.io/es/tonnpower/
+https://tonnapp.github.io/de/tonnpower/
+https://tonnapp.github.io/fr/tonnpower/
+https://tonnapp.github.io/pt/tonnpower/
+https://tonnapp.github.io/pl/tonnpower/
+https://tonnapp.github.io/tr/tonnpower/
+https://tonnapp.github.io/it/tonnpower/
 https://tonnapp.github.io/yoga/
 https://tonnapp.github.io/uk/yoga/
 https://tonnapp.github.io/pl/yoga/

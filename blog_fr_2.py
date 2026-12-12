@@ -10,7 +10,7 @@ HUB_FR["strength"] = {
            "La technique passe toujours avant la charge. Si vous avez un doute sur un mouvement, demandez à un coach qualifié et utilisez un pareur ou des barres de sécurité pour les séries lourdes."],
  "groups": ["Bases de la salle et progression"],
  "app_h": "Un carnet de salle dans votre poche",
- "app_p": "TonnPower est en développement. C'est un carnet de salle hors ligne qui enregistre la charge et les répétitions de chaque série, préremplit la charge précédente, dispose d'un minuteur de repos avec compte à rebours vocal et affiche vos records personnels.",
+ "app_p": "TonnPower est disponible sur Google Play. C'est un carnet de salle hors ligne qui enregistre la charge et les répétitions de chaque série, préremplit la charge précédente, dispose d'un minuteur de repos avec compte à rebours vocal et affiche vos records personnels.",
 }
 
 HUB_FR["home-workouts"] = {
@@ -53,7 +53,7 @@ POSTS_FR["workout-diary-why-and-how"] = {
 </ol>
 <h2>Papier ou appli ?</h2>
 <p>Les deux fonctionnent si vous l'utilisez à chaque fois. Une appli fait gagner du temps, car elle peut préremplir la charge de la séance précédente et afficher des graphiques automatiquement.</p>
-<p>Notre appli TonnPower, en développement, est un carnet de salle : elle enregistre la charge et les répétitions de chaque série, préremplit la charge précédente, dispose d'un minuteur de repos avec compte à rebours vocal et affiche vos records personnels.</p>
+<p>Notre appli TonnPower est un carnet de salle : elle enregistre la charge et les répétitions de chaque série, préremplit la charge précédente, dispose d'un minuteur de repos avec compte à rebours vocal et affiche vos records personnels.</p>
 """,
 }
 
@@ -81,7 +81,7 @@ POSTS_FR["progressive-overload-explained"] = {
 <li>Assurez-vous de bien noter les chiffres.</li>
 </ul>
 <h2>Sécurité</h2>
-<p>Ne sacrifiez jamais la technique à la charge et demandez à un coach qualifié si vous avez un doute sur un mouvement. L'appli TonnPower, en développement, conservera vos charges et répétitions pour que vous sachiez toujours quoi battre la prochaine fois.</p>
+<p>Ne sacrifiez jamais la technique à la charge et demandez à un coach qualifié si vous avez un doute sur un mouvement. L'appli TonnPower conservera vos charges et répétitions pour que vous sachiez toujours quoi battre la prochaine fois.</p>
 """,
 }
 
@@ -109,7 +109,7 @@ POSTS_FR["one-rep-max-1rm-calculate"] = {
 <li>Ne testez pas un vrai maximum quand vous êtes fatigué ou seul.</li>
 </ul>
 <h2>Suivez-le dans le temps</h2>
-<p>Le chiffre compte moins que sa tendance. Si votre 1RM estimé augmente au fil des semaines, votre programme fonctionne. L'appli TonnPower, en développement, affiche un 1RM estimé avec la formule d'Epley à côté de vos records personnels.</p>
+<p>Le chiffre compte moins que sa tendance. Si votre 1RM estimé augmente au fil des semaines, votre programme fonctionne. L'appli TonnPower affiche un 1RM estimé avec la formule d'Epley à côté de vos records personnels.</p>
 """,
 }
 
@@ -139,7 +139,7 @@ POSTS_FR["how-long-rest-between-sets"] = {
 <li>Votre technique se dégrade.</li>
 <li>Vous respirez encore fort quand la série suivante commence.</li>
 </ul>
-<p>L'appli TonnPower, en développement, dispose d'un minuteur de repos avec compte à rebours vocal, pour que vous n'ayez pas à regarder le téléphone.</p>
+<p>L'appli TonnPower dispose d'un minuteur de repos avec compte à rebours vocal, pour que vous n'ayez pas à regarder le téléphone.</p>
 """,
 }
 

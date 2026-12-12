@@ -677,7 +677,7 @@ MORE = [
 </ol>
 <h2>Paper or app?</h2>
 <p>Either works if you use it every time. An app saves time because it can fill in last session’s weight and show charts automatically.</p>
-<p>Our TonnPower app, in development, is a gym diary: it logs weight and reps for each set, fills in the previous weight, has a rest timer with a voice countdown and shows personal records.</p>
+<p>Our TonnPower app is a gym diary: it logs weight and reps for each set, fills in the previous weight, has a rest timer with a voice countdown and shows personal records.</p>
 """,
  },
  "uk": {
@@ -708,7 +708,7 @@ MORE = [
 </ol>
 <h2>Папір чи додаток?</h2>
 <p>Підходить будь-що, якщо ви користуєтеся цим щоразу. Додаток економить час, бо може підставляти вагу з минулого заняття й автоматично будувати графіки.</p>
-<p>Наш додаток TonnPower, що в розробці, це щоденник залу: він фіксує вагу й повтори кожного підходу, підставляє попередню вагу, має таймер відпочинку з голосовим відліком і показує особисті рекорди.</p>
+<p>Наш додаток TonnPower — це щоденник залу: він фіксує вагу й повтори кожного підходу, підставляє попередню вагу, має таймер відпочинку з голосовим відліком і показує особисті рекорди.</p>
 """,
  },
 },

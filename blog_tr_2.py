@@ -10,7 +10,7 @@ HUB_TR["strength"] = {
            "Teknik her zaman ağırlıktan önce gelir. Bir harekette emin değilseniz yetkin bir antrenöre sorun; ağır setlerde yardımcı ya da güvenlik barları kullanın."],
  "groups": ["Salon temelleri ve ilerleme"],
  "app_h": "Cebinizde bir antrenman günlüğü",
- "app_p": "TonnPower geliştiriliyor. Her setin ağırlık ve tekrarını kaydeden, önceki ağırlığı dolduran, sesli geri sayımlı dinlenme zamanlayıcısı olan ve kişisel rekorları gösteren çevrimdışı bir salon günlüğüdür.",
+ "app_p": "TonnPower Google Play'de. Her setin ağırlık ve tekrarını kaydeden, önceki ağırlığı dolduran, sesli geri sayımlı dinlenme zamanlayıcısı olan ve kişisel rekorları gösteren çevrimdışı bir salon günlüğüdür.",
 }
 
 HUB_TR["home-workouts"] = {
@@ -53,7 +53,7 @@ POSTS_TR["workout-diary-why-and-how"] = {
 </ol>
 <h2>Kâğıt mı uygulama mı?</h2>
 <p>Her seferinde kullanırsanız ikisi de işe yarar. Uygulama, önceki seansın ağırlığını doldurup grafikleri otomatik gösterdiği için zaman kazandırır.</p>
-<p>Geliştirilmekte olan TonnPower uygulamamız bir salon günlüğüdür: her setin ağırlık ve tekrarını kaydeder, önceki ağırlığı doldurur, sesli geri sayımlı dinlenme zamanlayıcısı vardır ve kişisel rekorları gösterir.</p>
+<p>TonnPower uygulamamız bir salon günlüğüdür: her setin ağırlık ve tekrarını kaydeder, önceki ağırlığı doldurur, sesli geri sayımlı dinlenme zamanlayıcısı vardır ve kişisel rekorları gösterir.</p>
 """,
 }
 
@@ -81,7 +81,7 @@ POSTS_TR["progressive-overload-explained"] = {
 <li>Rakamları gerçekten yazdığınızdan emin olun.</li>
 </ul>
 <h2>Güvenlik</h2>
-<p>Ağırlık için tekniği asla feda etmeyin; emin değilseniz yetkin bir antrenöre sorun. Geliştirilmekte olan TonnPower uygulaması ağırlık ve tekrarlarınızı saklayacak; bir sonraki sefer neyi geçeceğinizi hep bileceksiniz.</p>
+<p>Ağırlık için tekniği asla feda etmeyin; emin değilseniz yetkin bir antrenöre sorun. TonnPower uygulaması ağırlık ve tekrarlarınızı saklayacak; bir sonraki sefer neyi geçeceğinizi hep bileceksiniz.</p>
 """,
 }
 
@@ -109,7 +109,7 @@ POSTS_TR["one-rep-max-1rm-calculate"] = {
 <li>Yorgunken ya da yalnızken gerçek maksimum denemeyin.</li>
 </ul>
 <h2>Zaman içinde takip edin</h2>
-<p>Sayıdan çok eğilimi önemlidir. Tahmini 1RM haftalar içinde yükseliyorsa programınız işliyordur. Geliştirilmekte olan TonnPower uygulaması kişisel rekorların yanında Epley formülüyle tahmini 1RM gösterir.</p>
+<p>Sayıdan çok eğilimi önemlidir. Tahmini 1RM haftalar içinde yükseliyorsa programınız işliyordur. TonnPower uygulaması kişisel rekorların yanında Epley formülüyle tahmini 1RM gösterir.</p>
 """,
 }
 
@@ -139,7 +139,7 @@ POSTS_TR["how-long-rest-between-sets"] = {
 <li>Formunuz bozuluyor.</li>
 <li>Sonraki set başlarken hâlâ nefes nefesesiniz.</li>
 </ul>
-<p>Geliştirilmekte olan TonnPower uygulamasında sesli geri sayımlı dinlenme zamanlayıcısı vardır; telefona bakmanız gerekmez.</p>
+<p>TonnPower uygulamasında sesli geri sayımlı dinlenme zamanlayıcısı vardır; telefona bakmanız gerekmez.</p>
 """,
 }
 

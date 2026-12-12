@@ -28,7 +28,7 @@ MORE = [
 <li>Make sure you actually write the numbers down.</li>
 </ul>
 <h2>Safety</h2>
-<p>Never sacrifice technique for weight, and ask a qualified coach if you are unsure about a lift. The TonnPower app, in development, will keep your weights and reps so you always know what to beat next time.</p>
+<p>Never sacrifice technique for weight, and ask a qualified coach if you are unsure about a lift. The TonnPower app will keep your weights and reps so you always know what to beat next time.</p>
 """,
  },
  "uk": {
@@ -55,7 +55,7 @@ MORE = [
 <li>Переконайтеся, що ви справді записуєте цифри.</li>
 </ul>
 <h2>Безпека</h2>
-<p>Ніколи не жертвуйте технікою заради ваги, а якщо сумніваєтеся щодо вправи, запитайте кваліфікованого тренера. Додаток TonnPower, що в розробці, зберігатиме ваші ваги й повтори, тож ви завжди знатимете, що перевершувати наступного разу.</p>
+<p>Ніколи не жертвуйте технікою заради ваги, а якщо сумніваєтеся щодо вправи, запитайте кваліфікованого тренера. Додаток TonnPower зберігатиме ваші ваги й повтори, тож ви завжди знатимете, що перевершувати наступного разу.</p>
 """,
  },
 },
@@ -85,7 +85,7 @@ MORE = [
 <li>Do not test a true maximum when you are tired or alone.</li>
 </ul>
 <h2>Track it over time</h2>
-<p>The number matters less than its trend. If your estimated 1RM rises over weeks, your program works. The TonnPower app, in development, shows an estimated 1RM using the Epley formula next to your personal records.</p>
+<p>The number matters less than its trend. If your estimated 1RM rises over weeks, your program works. The TonnPower app shows an estimated 1RM using the Epley formula next to your personal records.</p>
 """,
  },
  "uk": {
@@ -112,7 +112,7 @@ MORE = [
 <li>Не перевіряйте справжній максимум, коли ви втомлені чи самі.</li>
 </ul>
 <h2>Відстежуйте в динаміці</h2>
-<p>Саме число менш важливе, ніж його тенденція. Якщо оцінений 1ПМ зростає тижнями, програма працює. Додаток TonnPower, що в розробці, показує оцінений 1ПМ за формулою Еплі поруч із особистими рекордами.</p>
+<p>Саме число менш важливе, ніж його тенденція. Якщо оцінений 1ПМ зростає тижнями, програма працює. Додаток TonnPower показує оцінений 1ПМ за формулою Еплі поруч із особистими рекордами.</p>
 """,
  },
 },
@@ -144,7 +144,7 @@ MORE = [
 <li>Your form breaks down.</li>
 <li>You are still breathing heavily when the next set begins.</li>
 </ul>
-<p>The TonnPower app, in development, has a rest timer with a voice countdown, so you can keep your eyes off the phone.</p>
+<p>The TonnPower app has a rest timer with a voice countdown, so you can keep your eyes off the phone.</p>
 """,
  },
  "uk": {
@@ -173,7 +173,7 @@ MORE = [
 <li>Техніка руйнується.</li>
 <li>Ви ще важко дихаєте, коли починається наступний підхід.</li>
 </ul>
-<p>У додатку TonnPower, що в розробці, є таймер відпочинку з голосовим відліком, тож можна не дивитися в телефон.</p>
+<p>У додатку TonnPower є таймер відпочинку з голосовим відліком, тож можна не дивитися в телефон.</p>
 """,
  },
 },
@@ -743,7 +743,7 @@ MORE = [
 <h2>Trade-offs</h2>
 <p>Offline apps usually do not offer cloud sync or social feeds. If you change phones, check how backup works.</p>
 <h2>The Tonn approach</h2>
-<p>All Tonn apps are built to work offline: TonnYog and TonnAIM are available now on Google Play, and TonnProSport, TonnPower, TonnFit, TonnWorkout and TonnCalis are in development.</p>
+<p>All Tonn apps are built to work offline: TonnYog, TonnAIM and TonnPower are available now on Google Play, and TonnProSport, TonnFit, TonnWorkout and TonnCalis are in development.</p>
 """,
  },
  "uk": {
@@ -770,7 +770,7 @@ MORE = [
 <h2>Компроміси</h2>
 <p>Офлайн-додатки зазвичай не мають хмарної синхронізації чи соціальних стрічок. Якщо ви змінюєте телефон, перевірте, як працює резервна копія.</p>
 <h2>Підхід Tonn</h2>
-<p>Усі додатки Tonn створюються для роботи офлайн: TonnYog і TonnAIM уже доступні в Google Play, а TonnProSport, TonnPower, TonnFit, TonnWorkout і TonnCalis у розробці.</p>
+<p>Усі додатки Tonn створюються для роботи офлайн: TonnYog, TonnAIM і TonnPower уже доступні в Google Play, а TonnProSport, TonnFit, TonnWorkout і TonnCalis у розробці.</p>
 """,
  },
 },

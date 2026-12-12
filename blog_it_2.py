@@ -10,7 +10,7 @@ HUB_IT["strength"] = {
            "La tecnica viene sempre prima del carico. Se hai dubbi su un esercizio chiedi a un istruttore qualificato e usa un assistente o le barre di sicurezza nelle serie pesanti."],
  "groups": ["Basi della palestra e progressi"],
  "app_h": "Un diario di palestra in tasca",
- "app_p": "TonnPower è in sviluppo. È un diario di palestra offline che registra peso e ripetizioni di ogni serie, compila il peso precedente, ha un timer di recupero con conto alla rovescia vocale e mostra i record personali.",
+ "app_p": "TonnPower è disponibile su Google Play. È un diario di palestra offline che registra peso e ripetizioni di ogni serie, compila il peso precedente, ha un timer di recupero con conto alla rovescia vocale e mostra i record personali.",
 }
 
 HUB_IT["home-workouts"] = {
@@ -53,7 +53,7 @@ POSTS_IT["workout-diary-why-and-how"] = {
 </ol>
 <h2>Carta o app?</h2>
 <p>Funzionano entrambi se li usi ogni volta. Un'app fa risparmiare tempo perché compila il peso della volta precedente e mostra i grafici automaticamente.</p>
-<p>La nostra app TonnPower, in sviluppo, è un diario di palestra: registra peso e ripetizioni di ogni serie, compila il peso precedente, ha un timer di recupero con conto alla rovescia vocale e mostra i record personali.</p>
+<p>La nostra app TonnPower è un diario di palestra: registra peso e ripetizioni di ogni serie, compila il peso precedente, ha un timer di recupero con conto alla rovescia vocale e mostra i record personali.</p>
 """,
 }
 
@@ -81,7 +81,7 @@ POSTS_IT["progressive-overload-explained"] = {
 <li>Assicurati di scrivere davvero i numeri.</li>
 </ul>
 <h2>Sicurezza</h2>
-<p>Non sacrificare mai la tecnica per il peso e chiedi a un istruttore qualificato se hai dubbi. L'app TonnPower, in sviluppo, conserverà pesi e ripetizioni così saprai sempre cosa battere la volta successiva.</p>
+<p>Non sacrificare mai la tecnica per il peso e chiedi a un istruttore qualificato se hai dubbi. L'app TonnPower conserverà pesi e ripetizioni così saprai sempre cosa battere la volta successiva.</p>
 """,
 }
 
@@ -109,7 +109,7 @@ POSTS_IT["one-rep-max-1rm-calculate"] = {
 <li>Non testare un vero massimale da stanco o da solo.</li>
 </ul>
 <h2>Seguilo nel tempo</h2>
-<p>Il numero conta meno dell'andamento. Se l'1RM stimato sale nel corso delle settimane, il programma funziona. L'app TonnPower, in sviluppo, mostra l'1RM stimato con la formula di Epley accanto ai record personali.</p>
+<p>Il numero conta meno dell'andamento. Se l'1RM stimato sale nel corso delle settimane, il programma funziona. L'app TonnPower mostra l'1RM stimato con la formula di Epley accanto ai record personali.</p>
 """,
 }
 
@@ -139,7 +139,7 @@ POSTS_IT["how-long-rest-between-sets"] = {
 <li>La tecnica si rompe.</li>
 <li>Hai ancora il fiatone quando inizia la serie successiva.</li>
 </ul>
-<p>L'app TonnPower, in sviluppo, ha un timer di recupero con conto alla rovescia vocale, così non devi guardare il telefono.</p>
+<p>L'app TonnPower ha un timer di recupero con conto alla rovescia vocale, così non devi guardare il telefono.</p>
 """,
 }
 

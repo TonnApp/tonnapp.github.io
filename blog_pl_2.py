@@ -10,7 +10,7 @@ HUB_PL["strength"] = {
            "Technika zawsze jest przed ciężarem. Jeśli nie jesteś pewien jakiegoś ćwiczenia, zapytaj wykwalifikowanego trenera i używaj asekuracji lub zabezpieczeń przy ciężkich seriach."],
  "groups": ["Podstawy siłowni i postępy"],
  "app_h": "Dziennik siłowni w kieszeni",
- "app_p": "TonnPower jest w przygotowaniu. To dziennik siłowni offline, który zapisuje ciężar i powtórzenia każdej serii, uzupełnia poprzedni ciężar, ma timer odpoczynku z odliczaniem głosowym i pokazuje rekordy życiowe.",
+ "app_p": "TonnPower jest dostępny w Google Play. To dziennik siłowni offline, który zapisuje ciężar i powtórzenia każdej serii, uzupełnia poprzedni ciężar, ma timer odpoczynku z odliczaniem głosowym i pokazuje rekordy życiowe.",
 }
 
 HUB_PL["home-workouts"] = {
@@ -53,7 +53,7 @@ POSTS_PL["workout-diary-why-and-how"] = {
 </ol>
 <h2>Papier czy aplikacja?</h2>
 <p>Działa jedno i drugie, jeśli używasz tego za każdym razem. Aplikacja oszczędza czas, bo potrafi uzupełnić ciężar z poprzedniej sesji i automatycznie pokazać wykresy.</p>
-<p>Nasza aplikacja TonnPower, w przygotowaniu, to dziennik siłowni: zapisuje ciężar i powtórzenia każdej serii, uzupełnia poprzedni ciężar, ma timer odpoczynku z odliczaniem głosowym i pokazuje rekordy życiowe.</p>
+<p>Nasza aplikacja TonnPower to dziennik siłowni: zapisuje ciężar i powtórzenia każdej serii, uzupełnia poprzedni ciężar, ma timer odpoczynku z odliczaniem głosowym i pokazuje rekordy życiowe.</p>
 """,
 }
 
@@ -81,7 +81,7 @@ POSTS_PL["progressive-overload-explained"] = {
 <li>Upewnij się, że naprawdę zapisujesz liczby.</li>
 </ul>
 <h2>Bezpieczeństwo</h2>
-<p>Nigdy nie poświęcaj techniki dla ciężaru i zapytaj wykwalifikowanego trenera, jeśli nie jesteś pewien ćwiczenia. Aplikacja TonnPower, w przygotowaniu, zapamięta twoje ciężary i powtórzenia, byś zawsze wiedział, co pobić następnym razem.</p>
+<p>Nigdy nie poświęcaj techniki dla ciężaru i zapytaj wykwalifikowanego trenera, jeśli nie jesteś pewien ćwiczenia. Aplikacja TonnPower zapamięta twoje ciężary i powtórzenia, byś zawsze wiedział, co pobić następnym razem.</p>
 """,
 }
 
@@ -109,7 +109,7 @@ POSTS_PL["one-rep-max-1rm-calculate"] = {
 <li>Nie testuj prawdziwego maksimum, gdy jesteś zmęczony lub sam.</li>
 </ul>
 <h2>Śledź w czasie</h2>
-<p>Liczba liczy się mniej niż jej trend. Jeśli twoje szacowane 1RM rośnie w ciągu tygodni, program działa. Aplikacja TonnPower, w przygotowaniu, pokazuje szacowane 1RM według wzoru Epleya obok twoich rekordów życiowych.</p>
+<p>Liczba liczy się mniej niż jej trend. Jeśli twoje szacowane 1RM rośnie w ciągu tygodni, program działa. Aplikacja TonnPower pokazuje szacowane 1RM według wzoru Epleya obok twoich rekordów życiowych.</p>
 """,
 }
 
@@ -139,7 +139,7 @@ POSTS_PL["how-long-rest-between-sets"] = {
 <li>Technika się załamuje.</li>
 <li>Gdy zaczyna się następna seria, wciąż ciężko oddychasz.</li>
 </ul>
-<p>Aplikacja TonnPower, w przygotowaniu, ma timer odpoczynku z odliczaniem głosowym, więc możesz nie patrzeć na telefon.</p>
+<p>Aplikacja TonnPower ma timer odpoczynku z odliczaniem głosowym, więc możesz nie patrzeć na telefon.</p>
 """,
 }
 
