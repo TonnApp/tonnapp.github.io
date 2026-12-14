@@ -87,7 +87,7 @@ def head(lang, title, desc, canon, alts, extra="", image=None):
 <style>{CSS}{CONTACT_CSS}{DARK_CSS}</style>{extra}</head><body><div class="w">"""
 
 
-ACCENT = {"tonnyog": "#2f6b3a", "tonnaim": "#b04a8c", "tonncalis": "#b36b00", "tonnfit": "#d96a00", "tonnpower": "#2f66c8",
+ACCENT = {"tonnyog": "#2f6b3a", "tonnaim": "#3f7d38", "tonncalis": "#b36b00", "tonnfit": "#8b2fb8", "tonnpower": "#2f66c8",
           "tonnworkout": "#0f807c", "tonnprosport": "#3d3d3d"}
 
 def accent(slug):
