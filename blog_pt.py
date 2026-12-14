@@ -390,7 +390,7 @@ POSTS_PT["breathing-techniques-for-calm"] = {
 </ul>
 [[relax.jpg|Deitar é outra posição confortável para praticar a respiração]]
 <h2>Respiração guiada nos apps</h2>
-<p>O TonnYog inclui um círculo de respiração guiada com ritmo uniforme (4 segundos inspirando, 4 expirando) que você pode ativar durante a prática.</p>
+<p>O TonnYog tem 14 técnicas de respiração com círculo guiado, som e voz, todas grátis.</p>
 """,
 }
 
@@ -416,7 +416,7 @@ POSTS_PT["guided-breathing-circle-explained"] = {
 <h2>Para quem é</h2>
 <p>Para quem quer respirar com mais calma: iniciantes, pessoas que se distraem contando e quem quer relaxar durante ou depois do exercício. Se o ritmo parecer rápido ou lento demais, você pode encurtá-lo ou alongá-lo.</p>
 <h2>Experimente em um app</h2>
-<p>No TonnYog você pode ligar um guia de respiração durante a prática: um ritmo uniforme de quatro segundos inspirando e quatro expirando, com som.</p>
+<p>O TonnYog tem 14 técnicas de respiração com círculo guiado, som e voz, todas grátis.</p>
 """,
 }
 

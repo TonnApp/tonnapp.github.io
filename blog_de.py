@@ -392,7 +392,7 @@ POSTS_DE["breathing-techniques-for-calm"] = {
 </ul>
 [[relax.jpg|Auch im Liegen kannst du bequem atmen üben]]
 <h2>Geführte Atmung in den Apps</h2>
-<p>TonnYog enthält einen geführten Atemkreis mit gleichmäßigem Rhythmus (4 Sekunden ein, 4 Sekunden aus), den du während der Übung einschalten kannst.</p>
+<p>TonnYog bietet 14 Atemtechniken mit Atemkreis, Klang und Sprachansagen, alle kostenlos.</p>
 """,
 }
 
@@ -418,7 +418,7 @@ POSTS_DE["guided-breathing-circle-explained"] = {
 <h2>Für wen er geeignet ist</h2>
 <p>Für alle, die ruhiger atmen möchten: Einsteiger, Menschen, die das Zählen ablenkt, und alle, die sich während oder nach dem Sport entspannen wollen. Wenn dir der Rhythmus zu schnell oder zu langsam ist, kannst du ihn verkürzen oder verlängern.</p>
 <h2>Probiere es in einer App aus</h2>
-<p>In TonnYog kannst du während der Übung eine Atemanleitung einschalten: ein gleichmäßiger Rhythmus aus vier Sekunden Einatmen und vier Sekunden Ausatmen, begleitet von Klang.</p>
+<p>TonnYog bietet 14 Atemtechniken mit Atemkreis, Klang und Sprachansagen, alle kostenlos.</p>
 """,
 }
 

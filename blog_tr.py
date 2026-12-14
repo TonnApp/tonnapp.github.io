@@ -389,7 +389,7 @@ POSTS_TR["breathing-techniques-for-calm"] = {
 </ul>
 [[relax.jpg|Uzanmak da nefes çalışması için rahat bir pozisyondur]]
 <h2>Uygulamalarda yönlendirmeli nefes</h2>
-<p>TonnYog'da çalışma sırasında açabileceğiniz, düzenli ritimli (4 saniye al, 4 saniye ver) yönlendirmeli bir nefes dairesi vardır.</p>
+<p>TonnYog'da rehber daire, ses ve sesli yönlendirmeyle 14 nefes tekniği vardır, hepsi ücretsiz.</p>
 """,
 }
 
@@ -415,7 +415,7 @@ POSTS_TR["guided-breathing-circle-explained"] = {
 <h2>Kimler için</h2>
 <p>Daha sakin nefes almak isteyen herkes için: yeni başlayanlar, saymaktan dikkati dağılanlar ve egzersiz sırasında ya da sonrasında gevşemek isteyenler. Ritim fazla hızlı ya da yavaş gelirse kısaltıp uzatabilirsiniz.</p>
 <h2>Bir uygulamada deneyin</h2>
-<p>TonnYog'da çalışma sırasında nefes rehberini açabilirsiniz: sesin eşlik ettiği dört saniye alma ve dört saniye verme ritmi.</p>
+<p>TonnYog'da rehber daire, ses ve sesli yönlendirmeyle 14 nefes tekniği vardır, hepsi ücretsiz.</p>
 """,
 }
 

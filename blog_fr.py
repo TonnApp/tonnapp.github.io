@@ -392,7 +392,7 @@ POSTS_FR["breathing-techniques-for-calm"] = {
 </ul>
 [[relax.jpg|Être allongé est une autre position confortable pour pratiquer la respiration]]
 <h2>Respiration guidée dans les applis</h2>
-<p>TonnYog comprend un cercle de respiration guidée à rythme régulier (4 secondes d'inspiration, 4 secondes d'expiration) que vous pouvez activer pendant la pratique.</p>
+<p>TonnYog propose 14 techniques de respiration avec cercle guidé, son et voix, toutes gratuites.</p>
 """,
 }
 
@@ -418,7 +418,7 @@ POSTS_FR["guided-breathing-circle-explained"] = {
 <h2>Pour qui</h2>
 <p>Pour toute personne qui veut respirer plus calmement : débutants, personnes que le comptage distrait et celles qui veulent se détendre pendant ou après l'exercice. Si le rythme vous semble trop rapide ou trop lent, vous pouvez le raccourcir ou l'allonger.</p>
 <h2>Essayez-le dans une appli</h2>
-<p>Dans TonnYog, vous pouvez activer un guide de respiration pendant la pratique : un rythme régulier de quatre secondes d'inspiration et quatre secondes d'expiration, accompagné de sons.</p>
+<p>TonnYog propose 14 techniques de respiration avec cercle guidé, son et voix, toutes gratuites.</p>
 """,
 }
 

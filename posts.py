@@ -214,7 +214,7 @@ POSTS = [
 </ul>
 [[relax.jpg|Lying down is another comfortable position for breathing practice]]
 <h2>Guided breathing in the apps</h2>
-<p>TonnYog includes a guided breathing circle with an even rhythm (4 seconds in, 4 seconds out) that you can enable during practice.</p>
+<p>TonnYog has 14 breathing techniques with a guided circle, sound and voice prompts, all free.</p>
 """,
  },
  "uk": {
@@ -247,7 +247,7 @@ POSTS = [
 </ul>
 [[relax.jpg|Положення лежачи теж зручне для дихальної практики]]
 <h2>Кероване дихання в додатках</h2>
-<p>У TonnYog є кероване коло дихання з рівним ритмом (4 секунди вдих, 4 секунди видих), яке можна ввімкнути під час заняття.</p>
+<p>У TonnYog є 14 дихальних технік із колом дихання, звуком і голосовими підказками, усі безкоштовні.</p>
 """,
  },
 },

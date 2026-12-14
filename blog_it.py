@@ -389,7 +389,7 @@ POSTS_IT["breathing-techniques-for-calm"] = {
 </ul>
 [[relax.jpg|Anche sdraiati si può praticare comodamente la respirazione]]
 <h2>Respirazione guidata nelle app</h2>
-<p>TonnYog include un cerchio di respirazione guidata con ritmo uniforme (4 secondi inspiro, 4 espiro) che puoi attivare durante la pratica.</p>
+<p>TonnYog offre 14 tecniche di respirazione con cerchio guidato, suono e voce, tutte gratuite.</p>
 """,
 }
 
@@ -415,7 +415,7 @@ POSTS_IT["guided-breathing-circle-explained"] = {
 <h2>Per chi è</h2>
 <p>Per chi vuole respirare con più calma: principianti, chi si distrae contando e chi vuole rilassarsi durante o dopo l'esercizio. Se il ritmo ti sembra troppo veloce o lento, puoi accorciarlo o allungarlo.</p>
 <h2>Provalo in un'app</h2>
-<p>In TonnYog puoi attivare una guida al respiro durante la pratica: un ritmo uniforme di quattro secondi di inspirazione e quattro di espirazione, accompagnato dal suono.</p>
+<p>TonnYog offre 14 tecniche di respirazione con cerchio guidato, suono e voce, tutte gratuite.</p>
 """,
 }
 

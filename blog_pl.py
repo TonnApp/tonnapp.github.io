@@ -392,7 +392,7 @@ POSTS_PL["breathing-techniques-for-calm"] = {
 </ul>
 [[relax.jpg|Leżenie to kolejna wygodna pozycja do ćwiczeń oddechowych]]
 <h2>Oddychanie z prowadzeniem w aplikacjach</h2>
-<p>TonnYog zawiera prowadzące koło oddechu z równym rytmem (4 sekundy wdech, 4 sekundy wydech), które możesz włączyć podczas praktyki.</p>
+<p>TonnYog ma 14 technik oddechowych z prowadzącym kołem, dźwiękiem i głosem, wszystkie za darmo.</p>
 """,
 }
 
@@ -418,7 +418,7 @@ POSTS_PL["guided-breathing-circle-explained"] = {
 <h2>Dla kogo</h2>
 <p>Dla każdego, kto chce oddychać spokojniej: początkujących, osób, którym liczenie przeszkadza, oraz tych, którzy chcą się rozluźnić podczas lub po ćwiczeniach. Jeśli rytm wydaje się zbyt szybki lub zbyt wolny, możesz go skrócić lub wydłużyć.</p>
 <h2>Wypróbuj w aplikacji</h2>
-<p>W TonnYog możesz włączyć przewodnik oddechu podczas praktyki: równy rytm czterech sekund wdechu i czterech sekund wydechu, któremu towarzyszy dźwięk.</p>
+<p>TonnYog ma 14 technik oddechowych z prowadzącym kołem, dźwiękiem i głosem, wszystkie za darmo.</p>
 """,
 }
 

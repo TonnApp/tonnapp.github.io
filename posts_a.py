@@ -618,7 +618,7 @@ MORE = [
 <h2>Who it is for</h2>
 <p>Anyone who wants calmer breathing: beginners, people who find counting distracting, and those who want to relax during or after exercise. If the rhythm feels too fast or too slow, you can shorten or lengthen it.</p>
 <h2>Try it in an app</h2>
-<p>In TonnYog you can turn on a breathing guide during practice: an even rhythm of four seconds in and four seconds out, accompanied by sound.</p>
+<p>TonnYog has 14 breathing techniques with a guided circle, sound and voice prompts, all free.</p>
 """,
  },
  "uk": {
@@ -643,7 +643,7 @@ MORE = [
 <h2>Для кого це</h2>
 <p>Для всіх, хто хоче дихати спокійніше: початківців, людей, яких рахунок відволікає, і тих, хто хоче розслабитися під час чи після тренування. Якщо ритм здається надто швидким чи повільним, його можна скоротити або подовжити.</p>
 <h2>Спробуйте в додатку</h2>
-<p>У TonnYog під час практики можна ввімкнути контроль дихання: рівний ритм чотири секунди вдих і чотири секунди видих зі звуком.</p>
+<p>У TonnYog є 14 дихальних технік із колом дихання, звуком і голосовими підказками, усі безкоштовні.</p>
 """,
  },
 },
