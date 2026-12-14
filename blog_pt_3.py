@@ -22,7 +22,7 @@ HUB_PT["outdoor"] = {
            "Confira o equipamento antes de usar, use calçado adequado e aumente a carga aos poucos."],
  "groups": ["Barras e peso do corpo", "Caminhada e corrida"],
  "app_h": "Treino ao ar livre com um app",
- "app_p": "O TonnWorkout está em desenvolvimento. Terá programas de barra fixa e paralelas, aquecimentos para corrida, metas diárias de passos e distância e um gráfico de 14 dias.",
+ "app_p": "O TonnWorkout já está disponível no Google Play. Tem programas de barra fixa e paralelas, aquecimentos para corrida, metas diárias de passos e distância e um gráfico de 14 dias.",
 }
 
 HUB_PT["breathing"] = {
@@ -69,7 +69,7 @@ POSTS_PT["pull-up-bar-and-parallel-bars-for-beginners"] = {
 <li>Aqueça ombros e punhos.</li>
 <li>Não dê trancos com o corpo; controle o movimento.</li>
 </ul>
-<p>O app TonnWorkout, em desenvolvimento, inclui programas de barra fixa e paralelas para treino ao ar livre.</p>
+<p>O app TonnWorkout inclui programas de barra fixa e paralelas para treino ao ar livre.</p>
 """,
 }
 
@@ -96,7 +96,7 @@ POSTS_PT["how-many-steps-per-day"] = {
 <p>Celular ou relógio contam os passos; o total semanal é mais útil que um dia isolado. Anote também a distância se correr ou fizer trilha, e observe a tendência de 14 dias.</p>
 <h2>Ouça o corpo</h2>
 <p>Aumente aos poucos, use calçado confortável e descanse se houver dor nas articulações ou nos pés. Se tiver alguma condição de saúde, pergunte ao médico qual é um nível seguro.</p>
-<p>O app TonnWorkout, em desenvolvimento, tem metas diárias de passos e distância, registro manual para qualquer dia e um gráfico de 14 dias.</p>
+<p>O app TonnWorkout tem metas diárias de passos e distância, registro manual para qualquer dia e um gráfico de 14 dias.</p>
 """,
 }
 
@@ -129,7 +129,7 @@ POSTS_PT["interval-running-for-beginners"] = {
 </ul>
 <h2>Sinais de alerta</h2>
 <p>Dor aguda, dor que piora durante a corrida ou que dura dias são motivos para parar e descansar. Procure um médico se persistir.</p>
-<p>O app TonnWorkout, em desenvolvimento, inclui programas rápidos de corrida intervalada, aquecimento antes de correr e volta à calma.</p>
+<p>O app TonnWorkout inclui programas rápidos de corrida intervalada, aquecimento antes de correr e volta à calma.</p>
 """,
 }
 
@@ -163,7 +163,7 @@ POSTS_PT["warm-up-before-running-and-cool-down"] = {
 <li>Parar de repente após uma corrida forte e sentar na hora.</li>
 <li>Pular a rotina em corridas curtas; é justamente quando é mais fácil fazê-la.</li>
 </ul>
-<p>O app TonnWorkout, em desenvolvimento, oferece programas prontos de aquecimento e volta à calma para corridas.</p>
+<p>O app TonnWorkout oferece programas prontos de aquecimento e volta à calma para corridas.</p>
 """,
 }
 
@@ -191,6 +191,6 @@ POSTS_PT["why-offline-fitness-apps-are-better"] = {
 <h2>Contrapartidas</h2>
 <p>Apps offline geralmente não oferecem sincronização na nuvem nem feed social. Se trocar de celular, veja como funciona o backup.</p>
 <h2>A abordagem Tonn</h2>
-<p>Todos os apps Tonn são feitos para funcionar offline: TonnYog, TonnAIM e TonnPower já estão disponíveis no Google Play, e TonnProSport, TonnFit, TonnWorkout e TonnCalis estão em desenvolvimento.</p>
+<p>Todos os apps Tonn são feitos para funcionar offline: TonnYog, TonnAIM, TonnPower e TonnWorkout já estão disponíveis no Google Play, e TonnProSport, TonnFit e TonnCalis estão em desenvolvimento.</p>
 """,
 }

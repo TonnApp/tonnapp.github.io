@@ -22,7 +22,7 @@ HUB_FR["outdoor"] = {
            "Vérifiez le matériel avant de l'utiliser, portez des chaussures adaptées et augmentez la charge progressivement."],
  "groups": ["Barres et poids du corps", "Marche et course"],
  "app_h": "S'entraîner dehors avec une appli",
- "app_p": "TonnWorkout est en développement. L'appli proposera des programmes à la barre de traction et aux barres parallèles, des échauffements avant la course, des objectifs quotidiens de pas et de distance et un graphique sur 14 jours.",
+ "app_p": "TonnWorkout est disponible sur Google Play. L'appli propose des programmes à la barre de traction et aux barres parallèles, des échauffements avant la course, des objectifs quotidiens de pas et de distance et un graphique sur 14 jours.",
 }
 
 HUB_FR["breathing"] = {
@@ -69,7 +69,7 @@ POSTS_FR["pull-up-bar-and-parallel-bars-for-beginners"] = {
 <li>Échauffez les épaules et les poignets.</li>
 <li>Ne donnez pas d'à-coups avec le corps ; contrôlez le mouvement.</li>
 </ul>
-<p>L'appli TonnWorkout, en développement, comprend des programmes à la barre de traction et aux barres parallèles pour l'entraînement en plein air.</p>
+<p>L'appli TonnWorkout comprend des programmes à la barre de traction et aux barres parallèles pour l'entraînement en plein air.</p>
 """,
 }
 
@@ -96,7 +96,7 @@ POSTS_FR["how-many-steps-per-day"] = {
 <p>Un téléphone ou une montre compte les pas ; un total hebdomadaire est plus utile qu'une seule journée. Notez aussi la distance si vous courez ou randonnez, et observez votre tendance sur 14 jours.</p>
 <h2>Écoutez votre corps</h2>
 <p>Augmentez progressivement, portez des chaussures confortables et reposez-vous en cas de douleur aux articulations ou aux pieds. Si vous avez un problème de santé, demandez à votre médecin quel niveau est sûr.</p>
-<p>L'appli TonnWorkout, en développement, propose des objectifs quotidiens de pas et de distance, la saisie manuelle pour n'importe quel jour et un graphique sur 14 jours.</p>
+<p>L'appli TonnWorkout propose des objectifs quotidiens de pas et de distance, la saisie manuelle pour n'importe quel jour et un graphique sur 14 jours.</p>
 """,
 }
 
@@ -129,7 +129,7 @@ POSTS_FR["interval-running-for-beginners"] = {
 </ul>
 <h2>Signes d'alerte</h2>
 <p>Une douleur vive, une douleur qui s'aggrave pendant la course ou qui dure plusieurs jours sont des raisons de s'arrêter et de se reposer. Consultez un médecin si elle persiste.</p>
-<p>L'appli TonnWorkout, en développement, comprend des programmes rapides de course par intervalles, d'échauffement avant la course et de retour au calme.</p>
+<p>L'appli TonnWorkout comprend des programmes rapides de course par intervalles, d'échauffement avant la course et de retour au calme.</p>
 """,
 }
 
@@ -163,7 +163,7 @@ POSTS_FR["warm-up-before-running-and-cool-down"] = {
 <li>S'arrêter net après une course difficile et s'asseoir aussitôt.</li>
 <li>Sauter la routine pour les sorties courtes ; c'est justement là qu'elle est le plus facile à faire.</li>
 </ul>
-<p>L'appli TonnWorkout, en développement, propose des programmes tout prêts d'échauffement et de retour au calme pour la course.</p>
+<p>L'appli TonnWorkout propose des programmes tout prêts d'échauffement et de retour au calme pour la course.</p>
 """,
 }
 
@@ -191,6 +191,6 @@ POSTS_FR["why-offline-fitness-apps-are-better"] = {
 <h2>Les compromis</h2>
 <p>Les applis hors ligne n'offrent généralement ni synchronisation dans le cloud ni fil social. Si vous changez de téléphone, vérifiez comment fonctionne la sauvegarde.</p>
 <h2>L'approche Tonn</h2>
-<p>Toutes les applis Tonn sont conçues pour fonctionner hors ligne : TonnYog, TonnAIM et TonnPower sont disponibles dès maintenant sur Google Play, et TonnProSport, TonnFit, TonnWorkout et TonnCalis sont en développement.</p>
+<p>Toutes les applis Tonn sont conçues pour fonctionner hors ligne : TonnYog, TonnAIM, TonnPower et TonnWorkout sont disponibles dès maintenant sur Google Play, et TonnProSport, TonnFit et TonnCalis sont en développement.</p>
 """,
 }

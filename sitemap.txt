@@ -34,6 +34,15 @@ https://tonnapp.github.io/pt/tonnpower/
 https://tonnapp.github.io/pl/tonnpower/
 https://tonnapp.github.io/tr/tonnpower/
 https://tonnapp.github.io/it/tonnpower/
+https://tonnapp.github.io/tonnworkout/
+https://tonnapp.github.io/uk/tonnworkout/
+https://tonnapp.github.io/es/tonnworkout/
+https://tonnapp.github.io/de/tonnworkout/
+https://tonnapp.github.io/fr/tonnworkout/
+https://tonnapp.github.io/pt/tonnworkout/
+https://tonnapp.github.io/pl/tonnworkout/
+https://tonnapp.github.io/tr/tonnworkout/
+https://tonnapp.github.io/it/tonnworkout/
 https://tonnapp.github.io/yoga/
 https://tonnapp.github.io/uk/yoga/
 https://tonnapp.github.io/pl/yoga/

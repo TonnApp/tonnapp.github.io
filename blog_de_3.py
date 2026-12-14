@@ -22,7 +22,7 @@ HUB_DE["outdoor"] = {
            "Prüfe die Geräte vor der Nutzung, trage passende Schuhe und steigere die Belastung nach und nach."],
  "groups": ["Stangen und Körpergewicht", "Gehen und Laufen"],
  "app_h": "Outdoor-Training mit einer App",
- "app_p": "TonnWorkout ist in Entwicklung. Es wird Programme für Klimmzugstange und Barren, Aufwärmübungen fürs Laufen, tägliche Schritt- und Distanzziele und ein 14-Tage-Diagramm enthalten.",
+ "app_p": "TonnWorkout ist bei Google Play erhältlich. Es enthält Programme für Klimmzugstange und Barren, Aufwärmübungen fürs Laufen, tägliche Schritt- und Distanzziele und ein 14-Tage-Diagramm.",
 }
 
 HUB_DE["breathing"] = {
@@ -69,7 +69,7 @@ POSTS_DE["pull-up-bar-and-parallel-bars-for-beginners"] = {
 <li>Wärme Schultern und Handgelenke auf.</li>
 <li>Ruckle nicht mit dem Körper; kontrolliere die Bewegung.</li>
 </ul>
-<p>Die App TonnWorkout, in Entwicklung, enthält Programme für Klimmzugstange und Barren für das Training im Freien.</p>
+<p>Die App TonnWorkout enthält Programme für Klimmzugstange und Barren für das Training im Freien.</p>
 """,
 }
 
@@ -96,7 +96,7 @@ POSTS_DE["how-many-steps-per-day"] = {
 <p>Ein Handy oder eine Uhr zählt Schritte; eine Wochensumme ist aussagekräftiger als ein einzelner Tag. Notiere auch die Distanz, wenn du läufst oder wanderst, und beachte deinen 14-Tage-Trend.</p>
 <h2>Höre auf deinen Körper</h2>
 <p>Steigere dich schrittweise, trage bequeme Schuhe und ruhe dich aus, wenn du Gelenk- oder Fußschmerzen hast. Wenn du eine Erkrankung hast, frage deinen Arzt nach einem sicheren Maß.</p>
-<p>Die App TonnWorkout, in Entwicklung, hat tägliche Schritt- und Distanzziele, manuelle Eingabe für jeden Tag und ein 14-Tage-Diagramm.</p>
+<p>Die App TonnWorkout hat tägliche Schritt- und Distanzziele, manuelle Eingabe für jeden Tag und ein 14-Tage-Diagramm.</p>
 """,
 }
 
@@ -129,7 +129,7 @@ POSTS_DE["interval-running-for-beginners"] = {
 </ul>
 <h2>Warnzeichen</h2>
 <p>Stechender Schmerz, Schmerz, der sich beim Laufen verschlimmert oder Tage anhält, sind Gründe zum Aufhören und Ausruhen. Hole ärztlichen Rat ein, wenn er bleibt.</p>
-<p>Die App TonnWorkout, in Entwicklung, enthält Schnellprogramme für Intervalllaufen, Aufwärmen vor dem Lauf und Abkühlen.</p>
+<p>Die App TonnWorkout enthält Schnellprogramme für Intervalllaufen, Aufwärmen vor dem Lauf und Abkühlen.</p>
 """,
 }
 
@@ -163,7 +163,7 @@ POSTS_DE["warm-up-before-running-and-cool-down"] = {
 <li>Nach einem harten Lauf abrupt stehen bleiben und sich sofort hinsetzen.</li>
 <li>Die Routine bei kurzen Läufen auslassen; gerade dann ist sie am leichtesten umzusetzen.</li>
 </ul>
-<p>Die App TonnWorkout, in Entwicklung, bietet fertige Aufwärm- und Abkühlprogramme für Läufe.</p>
+<p>Die App TonnWorkout bietet fertige Aufwärm- und Abkühlprogramme für Läufe.</p>
 """,
 }
 
@@ -191,6 +191,6 @@ POSTS_DE["why-offline-fitness-apps-are-better"] = {
 <h2>Kompromisse</h2>
 <p>Offline-Apps bieten meist keine Cloud-Synchronisierung und keine sozialen Feeds. Wenn du das Handy wechselst, prüfe, wie die Sicherung funktioniert.</p>
 <h2>Der Tonn-Ansatz</h2>
-<p>Alle Tonn-Apps sind so gebaut, dass sie offline funktionieren: TonnYog, TonnAIM und TonnPower sind jetzt bei Google Play erhältlich, und TonnProSport, TonnFit, TonnWorkout und TonnCalis sind in Entwicklung.</p>
+<p>Alle Tonn-Apps sind so gebaut, dass sie offline funktionieren: TonnYog, TonnAIM, TonnPower und TonnWorkout sind jetzt bei Google Play erhältlich, und TonnProSport, TonnFit und TonnCalis sind in Entwicklung.</p>
 """,
 }

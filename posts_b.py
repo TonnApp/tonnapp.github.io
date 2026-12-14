@@ -487,7 +487,7 @@ MORE = [
 <li>Warm up the shoulders and wrists.</li>
 <li>Do not jerk your body; control the movement.</li>
 </ul>
-<p>The TonnWorkout app, in development, includes pull-up bar and parallel bar programs for outdoor training.</p>
+<p>The TonnWorkout app includes pull-up bar and parallel bar programs for outdoor training.</p>
 """,
  },
  "uk": {
@@ -522,7 +522,7 @@ MORE = [
 <li>Розімніть плечі й зап’ястя.</li>
 <li>Не смикайтеся тілом, контролюйте рух.</li>
 </ul>
-<p>У додатку TonnWorkout, що в розробці, є програми для турніка й брусів для вуличних тренувань.</p>
+<p>У додатку TonnWorkout є програми для турніка й брусів для вуличних тренувань.</p>
 """,
  },
 },
@@ -551,7 +551,7 @@ MORE = [
 <p>A phone or a watch counts steps; a weekly total is more useful than any single day. Note the distance too if you run or hike, and look at your 14-day trend.</p>
 <h2>Listen to your body</h2>
 <p>Increase gradually, wear comfortable shoes and rest if you have joint or foot pain. If you have a health condition, ask your doctor about a safe level.</p>
-<p>The TonnWorkout app, in development, has daily step and distance goals, manual entry for any day and a 14-day chart.</p>
+<p>The TonnWorkout app has daily step and distance goals, manual entry for any day and a 14-day chart.</p>
 """,
  },
  "uk": {
@@ -577,7 +577,7 @@ MORE = [
 <p>Телефон чи годинник рахує кроки; тижнева сума корисніша за будь-який окремий день. Фіксуйте й дистанцію, якщо бігаєте чи ходите в походи, і дивіться на тенденцію за 14 днів.</p>
 <h2>Прислухайтеся до тіла</h2>
 <p>Збільшуйте поступово, носіть зручне взуття й відпочивайте при болю в суглобах чи стопах. Якщо у вас є захворювання, запитайте лікаря про безпечний рівень.</p>
-<p>У додатку TonnWorkout, що в розробці, є денні цілі кроків і дистанції, ручне введення за будь-який день і графік за 14 днів.</p>
+<p>У додатку TonnWorkout є денні цілі кроків і дистанції, ручне введення за будь-який день і графік за 14 днів.</p>
 """,
  },
 },
@@ -612,7 +612,7 @@ MORE = [
 </ul>
 <h2>Warning signs</h2>
 <p>Sharp pain, pain that gets worse during a run or lasts for days are reasons to stop and rest. Seek a doctor’s advice if it persists.</p>
-<p>The TonnWorkout app, in development, includes quick programs for interval running, warm-up before a run and a cool-down.</p>
+<p>The TonnWorkout app includes quick programs for interval running, warm-up before a run and a cool-down.</p>
 """,
  },
  "uk": {
@@ -644,7 +644,7 @@ MORE = [
 </ul>
 <h2>Тривожні ознаки</h2>
 <p>Різкий біль, біль, що посилюється під час бігу чи триває кілька днів, причина зупинитися й відпочити. Якщо він не минає, зверніться до лікаря.</p>
-<p>У додатку TonnWorkout, що в розробці, є швидкі програми для інтервального бігу, розминки перед бігом і заминки.</p>
+<p>У додатку TonnWorkout є швидкі програми для інтервального бігу, розминки перед бігом і заминки.</p>
 """,
  },
 },
@@ -680,7 +680,7 @@ MORE = [
 <li>Stopping dead after a hard run and sitting down at once.</li>
 <li>Skipping the routine on short runs; that is when it is easiest to do.</li>
 </ul>
-<p>The TonnWorkout app, in development, offers ready warm-up and cool-down programs for runs.</p>
+<p>The TonnWorkout app offers ready warm-up and cool-down programs for runs.</p>
 """,
  },
  "uk": {
@@ -713,7 +713,7 @@ MORE = [
 <li>Різко зупинятися після важкого бігу й одразу сідати.</li>
 <li>Пропускати комплекс на коротких пробіжках: саме тоді його найлегше зробити.</li>
 </ul>
-<p>У додатку TonnWorkout, що в розробці, є готові програми розминки й заминки для бігу.</p>
+<p>У додатку TonnWorkout є готові програми розминки й заминки для бігу.</p>
 """,
  },
 },
@@ -743,7 +743,7 @@ MORE = [
 <h2>Trade-offs</h2>
 <p>Offline apps usually do not offer cloud sync or social feeds. If you change phones, check how backup works.</p>
 <h2>The Tonn approach</h2>
-<p>All Tonn apps are built to work offline: TonnYog, TonnAIM and TonnPower are available now on Google Play, and TonnProSport, TonnFit, TonnWorkout and TonnCalis are in development.</p>
+<p>All Tonn apps are built to work offline: TonnYog, TonnAIM, TonnPower and TonnWorkout are available now on Google Play, and TonnProSport, TonnFit and TonnCalis are in development.</p>
 """,
  },
  "uk": {
@@ -770,7 +770,7 @@ MORE = [
 <h2>Компроміси</h2>
 <p>Офлайн-додатки зазвичай не мають хмарної синхронізації чи соціальних стрічок. Якщо ви змінюєте телефон, перевірте, як працює резервна копія.</p>
 <h2>Підхід Tonn</h2>
-<p>Усі додатки Tonn створюються для роботи офлайн: TonnYog, TonnAIM і TonnPower уже доступні в Google Play, а TonnProSport, TonnFit, TonnWorkout і TonnCalis у розробці.</p>
+<p>Усі додатки Tonn створюються для роботи офлайн: TonnYog, TonnAIM, TonnPower і TonnWorkout уже доступні в Google Play, а TonnProSport, TonnFit і TonnCalis у розробці.</p>
 """,
  },
 },

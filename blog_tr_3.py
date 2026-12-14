@@ -22,7 +22,7 @@ HUB_TR["outdoor"] = {
            "Kullanmadan önce ekipmanı kontrol edin, uygun ayakkabı giyin ve yükü yavaşça artırın."],
  "groups": ["Barlar ve vücut ağırlığı", "Yürüyüş ve koşu"],
  "app_h": "Uygulamayla açık havada antrenman",
- "app_p": "TonnWorkout geliştiriliyor. Barfiks ve paralel bar programları, koşu ısınmaları, günlük adım ve mesafe hedefleri ile 14 günlük grafik içerecek.",
+ "app_p": "TonnWorkout Google Play'de. Barfiks ve paralel bar programları, koşu ısınmaları, günlük adım ve mesafe hedefleri ile 14 günlük grafik içerir.",
 }
 
 HUB_TR["breathing"] = {
@@ -69,7 +69,7 @@ POSTS_TR["pull-up-bar-and-parallel-bars-for-beginners"] = {
 <li>Omuz ve bilekleri ısıtın.</li>
 <li>Bedeni silkelemeyin; hareketi kontrol edin.</li>
 </ul>
-<p>Geliştirilmekte olan TonnWorkout uygulaması açık havada antrenman için barfiks ve paralel bar programları içerir.</p>
+<p>TonnWorkout uygulaması açık havada antrenman için barfiks ve paralel bar programları içerir.</p>
 """,
 }
 
@@ -96,7 +96,7 @@ POSTS_TR["how-many-steps-per-day"] = {
 <p>Telefon ya da saat adımları sayar; haftalık toplam tek günden daha anlamlıdır. Koşuyor ya da doğa yürüyüşü yapıyorsanız mesafeyi de not edin ve 14 günlük eğilime bakın.</p>
 <h2>Bedeninizi dinleyin</h2>
 <p>Yavaşça artırın, rahat ayakkabı giyin, eklem ya da ayak ağrısında dinlenin. Bir sağlık sorununuz varsa güvenli seviyeyi doktorunuza sorun.</p>
-<p>Geliştirilmekte olan TonnWorkout uygulamasında günlük adım ve mesafe hedefleri, istenen güne elle giriş ve 14 günlük grafik vardır.</p>
+<p>TonnWorkout uygulamasında günlük adım ve mesafe hedefleri, istenen güne elle giriş ve 14 günlük grafik vardır.</p>
 """,
 }
 
@@ -129,7 +129,7 @@ POSTS_TR["interval-running-for-beginners"] = {
 </ul>
 <h2>Uyarı işaretleri</h2>
 <p>Keskin ağrı, koşu sırasında artan ya da günlerce süren ağrı durup dinlenme nedenidir. Sürerse doktora danışın.</p>
-<p>Geliştirilmekte olan TonnWorkout uygulaması interval koşu, koşu öncesi ısınma ve soğuma için hızlı programlar içerir.</p>
+<p>TonnWorkout uygulaması interval koşu, koşu öncesi ısınma ve soğuma için hızlı programlar içerir.</p>
 """,
 }
 
@@ -163,7 +163,7 @@ POSTS_TR["warm-up-before-running-and-cool-down"] = {
 <li>Zorlu bir koşudan sonra aniden durup hemen oturmak.</li>
 <li>Kısa koşularda rutini atlamak; yapması en kolay zaman tam da odur.</li>
 </ul>
-<p>Geliştirilmekte olan TonnWorkout uygulaması koşular için hazır ısınma ve soğuma programları sunar.</p>
+<p>TonnWorkout uygulaması koşular için hazır ısınma ve soğuma programları sunar.</p>
 """,
 }
 
@@ -191,6 +191,6 @@ POSTS_TR["why-offline-fitness-apps-are-better"] = {
 <h2>Ödünler</h2>
 <p>Çevrimdışı uygulamalar genellikle bulut eşitleme ya da sosyal akış sunmaz. Telefon değiştirecekseniz yedeklemenin nasıl çalıştığına bakın.</p>
 <h2>Tonn yaklaşımı</h2>
-<p>Tüm Tonn uygulamaları çevrimdışı çalışacak şekilde yapılır: TonnYog, TonnAIM ve TonnPower şu anda Google Play'de; TonnProSport, TonnFit, TonnWorkout ve TonnCalis ise geliştiriliyor.</p>
+<p>Tüm Tonn uygulamaları çevrimdışı çalışacak şekilde yapılır: TonnYog, TonnAIM, TonnPower ve TonnWorkout şu anda Google Play'de; TonnProSport, TonnFit ve TonnCalis ise geliştiriliyor.</p>
 """,
 }

@@ -5,6 +5,7 @@ from langs import L, NAMES
 from aim_langs import AIM
 from calis_langs import CALIS
 from power_langs import POWER
+from workout_langs import WORKOUT
 from contact import contact, CSS as CONTACT_CSS
 from theme import DARK_CSS
 from soon import SOON, BADGE
@@ -24,9 +25,10 @@ AIM_PLAY = "https://play.google.com/store/apps/details?id=com.TonnProSport.Tonn_
 # TonnCalis: так само, як TonnAIM (полна сторінка, але «У розробці», noindex, поза sitemap) — доки CALIS_PLAY = None.
 CALIS_PLAY = None
 POWER_PLAY = "https://play.google.com/store/apps/details?id=com.TonnProSport.Tonn_Power"
-PLAY_OF = {"TonnAIM": lambda: AIM_PLAY, "TonnCalis": lambda: CALIS_PLAY, "TonnPower": lambda: POWER_PLAY}
+WORKOUT_PLAY = "https://play.google.com/store/apps/details?id=com.tonnprosport.tonnworkout"
+PLAY_OF = {"TonnWorkout": lambda: WORKOUT_PLAY, "TonnAIM": lambda: AIM_PLAY, "TonnCalis": lambda: CALIS_PLAY, "TonnPower": lambda: POWER_PLAY}
 # випущені додатки (крім TonnYog): для кнопок у хабах і статтях
-LIVE = {k: v for k, v in (("tonnaim", AIM_PLAY), ("tonnpower", POWER_PLAY), ("tonncalis", CALIS_PLAY)) if v}
+LIVE = {k: v for k, v in (("tonnaim", AIM_PLAY), ("tonnpower", POWER_PLAY), ("tonnworkout", WORKOUT_PLAY), ("tonncalis", CALIS_PLAY)) if v}
 
 
 def pre(lang):                           # англійська — у корені, решта — у /<мова>/
@@ -86,7 +88,7 @@ def head(lang, title, desc, canon, alts, extra="", image=None):
 
 
 ACCENT = {"tonnyog": "#2f6b3a", "tonnaim": "#b04a8c", "tonncalis": "#b36b00", "tonnfit": "#d96a00", "tonnpower": "#2f66c8",
-          "tonnworkout": "#00833a", "tonnprosport": "#3d3d3d"}
+          "tonnworkout": "#0f807c", "tonnprosport": "#3d3d3d"}
 
 def accent(slug):
     return f"<style>:root{{--g:{ACCENT[slug]}}}</style>"
@@ -131,7 +133,7 @@ def app_page(lang, slug, name, play, texts=None, shots_prefix="", og=None, icon=
     h = head(lang, d["title"], d["desc"], canon, alts_for(urlfn), ld + accent(slug) + f'<meta name="keywords" content="{d["kw"]}">' + robots, og)
     feats = "".join(f'<div class="card"><h3>{t}</h3><p>{p}</p></div>' for t, p in d["feats"])
     faqs = "".join(f"<details><summary>{q}</summary><p>{a}</p></details>" for q, a in qa)
-    sw = {"tonnaim": 248, "tonnpower": 260}.get(slug, 215)   # ширина скриншота при висоті 440 залежить від пропорцій
+    sw = {"tonnaim": 248, "tonnpower": 260, "tonnworkout": 220}.get(slug, 215)   # ширина скриншота при висоті 440 залежить від пропорцій
     shots = "".join(f'<img src="{SITE}/img/shots/{shots_prefix}{lang}-{i}.webp" width="{sw}" height="440" loading="lazy" alt="{a}">' for i, a in enumerate(d["alts"], 1))
     btn = f'<a class="btn" href="{play}" rel="noopener">{d["cta"]}</a>' if live else f'<span class="btn off" aria-disabled="true">{BADGE[lang]}</span>'
     more = yoga_link(lang) if slug == "tonnyog" else hub_link(lang, HUB_MAIN_BY_APP.get(slug, ""))
@@ -325,7 +327,7 @@ HUBS["outdoor"] = _hub("outdoor", [
             "Check equipment before use, wear suitable shoes and increase the load gradually."],
   "groups": ["Bars and bodyweight", "Walking and running"],
   "app_h": "Outdoor workouts with an app",
-  "app_p": "TonnWorkout is in development. It will include pull-up bar and parallel bar programs, running warm-ups, daily step and distance goals and a 14-day chart."},
+  "app_p": "TonnWorkout is available on Google Play. It includes pull-up bar and parallel bar programs, running warm-ups, daily step and distance goals and a 14-day chart."},
  {"nav": "Вулиця", "title": "Тренування просто неба: турнік, кроки, біг для початківців | Tonn",
   "desc": "Практичні поради для тренувань на вулиці: турнік і бруси, денні кроки, інтервальний біг і розминка перед пробіжкою.",
   "h1": "Тренування просто неба: усі поради",
@@ -333,7 +335,7 @@ HUBS["outdoor"] = _hub("outdoor", [
             "Перевіряйте інвентар перед використанням, носіть відповідне взуття й збільшуйте навантаження поступово."],
   "groups": ["Турнік і власна вага", "Ходьба та біг"],
   "app_h": "Вуличні тренування з додатком",
-  "app_p": "TonnWorkout у розробці. У ньому будуть програми для турніка й брусів, розминки перед бігом, денні цілі кроків і дистанції та графік за 14 днів."})
+  "app_p": "TonnWorkout уже доступний у Google Play. У ньому є програми для турніка й брусів, розминки перед бігом, денні цілі кроків і дистанції та графік за 14 днів."})
 
 HUBS["breathing"] = _hub("breathing", [
     ["breathing-techniques-for-calm", "guided-breathing-circle-explained", "reduce-stress-in-3-minutes-breathing", "breathing-exercises-before-sleep"],
@@ -536,6 +538,8 @@ for lang in LANGS:
             write(f"{pre(lang)}tonnaim/index.html", app_page(lang, "tonnaim", "TonnAIM", AIM_PLAY, AIM[lang], "tonnaim-", f"{SITE}/img/og-tonnaim.jpg", f"{SITE}/img/apps/tonnaim.png"))
         elif name == "TonnPower":
             write(f"{pre(lang)}tonnpower/index.html", app_page(lang, "tonnpower", "TonnPower", POWER_PLAY, POWER[lang], "tonnpower-", f"{SITE}/img/og-tonnpower.jpg", f"{SITE}/img/apps/tonnpower.png"))
+        elif name == "TonnWorkout":
+            write(f"{pre(lang)}tonnworkout/index.html", app_page(lang, "tonnworkout", "TonnWorkout", WORKOUT_PLAY, WORKOUT[lang], "tonnworkout-", f"{SITE}/img/og-tonnworkout.jpg", f"{SITE}/img/apps/tonnworkout.png"))
         elif name == "TonnCalis":
             write(f"{pre(lang)}tonncalis/index.html", app_page(lang, "tonncalis", "TonnCalis", CALIS_PLAY, CALIS[lang], "tonncalis-", f"{SITE}/img/og-tonncalis.jpg", f"{SITE}/img/apps/tonncalis.png"))
         else:
@@ -592,6 +596,8 @@ if AIM_PLAY:
     body += sm_entry(lambda c: url_app(c, "tonnaim"))
 if POWER_PLAY:
     body += sm_entry(lambda c: url_app(c, "tonnpower"))
+if WORKOUT_PLAY:
+    body += sm_entry(lambda c: url_app(c, "tonnworkout"))
 if CALIS_PLAY:
     body += sm_entry(lambda c: url_app(c, "tonncalis"))
 body += "".join(sm_blog(lambda c, k=k: url_hub(c, k), hub_langs(k)) for k in HUB_ORDER) + sm_blog(url_blog) + "".join(sm_blog(lambda c, q=q: url_post(c, q["slug"]), post_langs(q)) for q in POSTS)

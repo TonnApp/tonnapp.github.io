@@ -22,7 +22,7 @@ HUB_PL["outdoor"] = {
            "Sprawdzaj sprzęt przed użyciem, noś odpowiednie buty i zwiększaj obciążenie stopniowo."],
  "groups": ["Drążek i masa ciała", "Chodzenie i bieganie"],
  "app_h": "Trening na dworze z aplikacją",
- "app_p": "TonnWorkout jest w przygotowaniu. Będzie zawierać programy na drążek i poręcze, rozgrzewki przed biegiem, dzienne cele kroków i dystansu oraz 14-dniowy wykres.",
+ "app_p": "TonnWorkout jest dostępny w Google Play. Zawiera programy na drążek i poręcze, rozgrzewki przed biegiem, dzienne cele kroków i dystansu oraz 14-dniowy wykres.",
 }
 
 HUB_PL["breathing"] = {
@@ -69,7 +69,7 @@ POSTS_PL["pull-up-bar-and-parallel-bars-for-beginners"] = {
 <li>Rozgrzej barki i nadgarstki.</li>
 <li>Nie szarp ciałem; kontroluj ruch.</li>
 </ul>
-<p>Aplikacja TonnWorkout, w przygotowaniu, zawiera programy na drążek i poręcze do treningu na dworze.</p>
+<p>Aplikacja TonnWorkout zawiera programy na drążek i poręcze do treningu na dworze.</p>
 """,
 }
 
@@ -96,7 +96,7 @@ POSTS_PL["how-many-steps-per-day"] = {
 <p>Telefon lub zegarek liczy kroki; suma tygodniowa jest bardziej użyteczna niż pojedynczy dzień. Notuj też dystans, jeśli biegasz lub chodzisz po górach, i patrz na trend z 14 dni.</p>
 <h2>Słuchaj swojego ciała</h2>
 <p>Zwiększaj stopniowo, noś wygodne buty i odpocznij, jeśli czujesz ból stawów lub stóp. Jeśli masz chorobę, zapytaj lekarza o bezpieczny poziom.</p>
-<p>Aplikacja TonnWorkout, w przygotowaniu, ma dzienne cele kroków i dystansu, ręczne wpisywanie dla dowolnego dnia i 14-dniowy wykres.</p>
+<p>Aplikacja TonnWorkout ma dzienne cele kroków i dystansu, ręczne wpisywanie dla dowolnego dnia i 14-dniowy wykres.</p>
 """,
 }
 
@@ -129,7 +129,7 @@ POSTS_PL["interval-running-for-beginners"] = {
 </ul>
 <h2>Sygnały ostrzegawcze</h2>
 <p>Ostry ból, ból nasilający się w trakcie biegu lub trwający kilka dni to powody, by przerwać i odpocząć. Jeśli utrzymuje się, zasięgnij porady lekarza.</p>
-<p>Aplikacja TonnWorkout, w przygotowaniu, zawiera szybkie programy do biegania interwałowego, rozgrzewkę przed biegiem i wyciszenie.</p>
+<p>Aplikacja TonnWorkout zawiera szybkie programy do biegania interwałowego, rozgrzewkę przed biegiem i wyciszenie.</p>
 """,
 }
 
@@ -163,7 +163,7 @@ POSTS_PL["warm-up-before-running-and-cool-down"] = {
 <li>Nagłe zatrzymanie po ciężkim biegu i natychmiastowe usiadanie.</li>
 <li>Pomijanie rutyny na krótkich biegach; wtedy najłatwiej ją wykonać.</li>
 </ul>
-<p>Aplikacja TonnWorkout, w przygotowaniu, oferuje gotowe programy rozgrzewki i wyciszenia przed i po biegu.</p>
+<p>Aplikacja TonnWorkout oferuje gotowe programy rozgrzewki i wyciszenia przed i po biegu.</p>
 """,
 }
 
@@ -191,6 +191,6 @@ POSTS_PL["why-offline-fitness-apps-are-better"] = {
 <h2>Kompromisy</h2>
 <p>Aplikacje offline zwykle nie oferują synchronizacji w chmurze ani kanałów społecznościowych. Jeśli zmieniasz telefon, sprawdź, jak działa kopia zapasowa.</p>
 <h2>Podejście Tonn</h2>
-<p>Wszystkie aplikacje Tonn są zbudowane tak, by działać offline: TonnYog, TonnAIM i TonnPower są już dostępne w Google Play, a TonnProSport, TonnFit, TonnWorkout i TonnCalis są w przygotowaniu.</p>
+<p>Wszystkie aplikacje Tonn są zbudowane tak, by działać offline: TonnYog, TonnAIM, TonnPower i TonnWorkout są już dostępne w Google Play, a TonnProSport, TonnFit i TonnCalis są w przygotowaniu.</p>
 """,
 }
