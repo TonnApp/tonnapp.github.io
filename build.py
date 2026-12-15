@@ -6,7 +6,9 @@ from aim_langs import AIM
 from calis_langs import CALIS
 from power_langs import POWER
 from workout_langs import WORKOUT
-from contact import contact, CSS as CONTACT_CSS
+from videos import VIDEOS
+from contact import video_block
+from contact import contact, CSS as CONTACT_CSS, VIDEO_CSS
 from theme import DARK_CSS
 from soon import SOON, BADGE
 from posts import POSTS, DISCLAIMER
@@ -84,7 +86,7 @@ def head(lang, title, desc, canon, alts, extra="", image=None):
 <link rel="icon" href="{SITE}/favicon.png"><link rel="apple-touch-icon" href="{SITE}/img/apple-touch-icon.png">
 <meta name="theme-color" content="#0a120d"><meta name="color-scheme" content="dark">
 <meta name="google-site-verification" content="q_HQcKnOih3g3LKpe_9UcSt0CxUO9D2H3V_Xl3kqjgw" />
-<style>{CSS}{CONTACT_CSS}{DARK_CSS}</style>{extra}</head><body><div class="w">"""
+<style>{CSS}{CONTACT_CSS}{VIDEO_CSS}{DARK_CSS}</style>{extra}</head><body><div class="w">"""
 
 
 ACCENT = {"tonnyog": "#2f6b3a", "tonnaim": "#3f7d38", "tonncalis": "#b36b00", "tonnfit": "#8b2fb8", "tonnpower": "#2f66c8",
@@ -128,7 +130,13 @@ def app_page(lang, slug, name, play, texts=None, shots_prefix="", og=None, icon=
         qa.append((d["plat"][0], d["plat"][2] if live else d["plat"][1]))
     faq = {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": lang, "mainEntity": [
         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in qa]}
-    ld = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in (app, faq))
+    vid = VIDEOS.get(slug, {}).get(lang) or VIDEOS.get(slug, {}).get("en")
+    ldx = [app, faq]
+    if vid:
+        ldx.append({"@context": "https://schema.org", "@type": "VideoObject", "name": vid["title"], "description": d["desc"],
+                    "thumbnailUrl": f"{SITE}/img/vthumbs/{vid['id']}.webp", "uploadDate": vid["date"], "duration": vid["dur"],
+                    "embedUrl": f"https://www.youtube-nocookie.com/embed/{vid['id']}", "contentUrl": f"https://www.youtube.com/watch?v={vid['id']}", "inLanguage": lang})
+    ld = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in ldx)
     robots = "" if live else '<meta name="robots" content="noindex, follow">'
     h = head(lang, d["title"], d["desc"], canon, alts_for(urlfn), ld + accent(slug) + f'<meta name="keywords" content="{d["kw"]}">' + robots, og)
     feats = "".join(f'<div class="card"><h3>{t}</h3><p>{p}</p></div>' for t, p in d["feats"])
@@ -146,6 +154,7 @@ def app_page(lang, slug, name, play, texts=None, shots_prefix="", og=None, icon=
 <p>{btn}</p></div>
 <img src="{SITE}/img/shots/{shots_prefix}{lang}-1.webp" width="{sw}" height="440" alt="{d['alts'][0]}" fetchpriority="high" class="h phone"></section>
 <h2>{d['shots_h']}</h2><div class="shots">{shots}</div>
+{video_block(lang, slug, name, VIDEOS)}
 <h2>{d['feat_h']}</h2><div class="grid">{feats}</div>
 {more}<div class="band"><h2 style="margin-top:0">{d['lvl_h']}</h2><p>{d['lvl']}</p><p>{btn}</p></div>
 <h2>{d['faq_h']}</h2>{faqs}</main>

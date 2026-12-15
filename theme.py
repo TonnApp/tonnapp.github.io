@@ -30,4 +30,5 @@ a{color:var(--a)}
 .contact{background:rgba(255,255,255,.045);border:1px solid var(--line);backdrop-filter:blur(8px)}
 /* без ліній-рамок навколо карток і блоків */
 .card,.card.app:hover,.card.pc:hover,details,.band,.contact,.topics a{border-color:transparent}
+
 """

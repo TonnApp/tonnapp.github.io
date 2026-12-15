@@ -52,6 +52,15 @@ footer{margin:48px 0 32px;color:var(--m);font-size:15px}footer a{margin-right:14
 .contact .ic a:hover,.contact .ic a:focus-visible{background:#c4e3a9;border-color:#c4e3a9;color:#101a14;transform:translateY(-2px)}
 footer{margin-top:24px}
 
+.video{max-width:760px;margin:0 auto 8px}
+.vid{position:relative;display:block;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#000;box-shadow:0 14px 40px rgba(0,0,0,.45)}
+.vid img,.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}
+.vid .pl{position:absolute;left:50%;top:50%;width:76px;height:76px;margin:-38px 0 0 -38px;border-radius:50%;background:rgba(0,0,0,.62);border:2px solid rgba(255,255,255,.85);display:grid;place-items:center;transition:.2s}
+.vid .pl::after{content:"";margin-left:6px;border-left:24px solid #fff;border-top:14px solid transparent;border-bottom:14px solid transparent}
+.vid:hover .pl,.vid:focus-visible .pl{background:var(--g);transform:scale(1.08)}
+iframe.vid{width:100%;border:0}
+.vlink{margin:12px 0 0;text-align:center}
+
 :root{--ink:#e9f0e7;--m:#a8b8ac;--bg:#0a120d;--c:rgba(255,255,255,.045);--line:rgba(255,255,255,.10)}
 :root,body{--l:color-mix(in srgb,var(--g) 24%,#0d1710);--a:color-mix(in srgb,var(--g) 42%,#e4f6da)}
 html{background:var(--bg)}
@@ -80,4 +89,5 @@ a{color:var(--a)}
 .contact{background:rgba(255,255,255,.045);border:1px solid var(--line);backdrop-filter:blur(8px)}
 /* без ліній-рамок навколо карток і блоків */
 .card,.card.app:hover,.card.pc:hover,details,.band,.contact,.topics a{border-color:transparent}
+
 </style></head><body><div class="w"><h1>404</h1><p><a href="https://tonnapp.github.io/">Tonn</a></p></div></body></html>

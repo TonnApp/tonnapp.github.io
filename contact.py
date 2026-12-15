@@ -47,3 +47,50 @@ def contact(lang):
     return (f'<section class="contact"><div><p class="eb">{eb}</p><h2>{h}</h2><p class="tx">{tx}</p>'
             f'<a class="mail" href="mailto:{EMAIL}">{EMAIL}</a></div>'
             f'<div><p class="fl">{fl}</p><div class="ic">{icons}</div></div></section>')
+
+
+# ── відеоогляд на сторінці застосунку ──
+VT = {  # заголовок, «Дивитися на YouTube», «Відтворити відео»
+ "en": ("Video overview", "Watch on YouTube", "Play video"),
+ "uk": ("Відеоогляд", "Дивитися на YouTube", "Відтворити відео"),
+ "es": ("Vídeo de presentación", "Ver en YouTube", "Reproducir el vídeo"),
+ "de": ("Video-Überblick", "Auf YouTube ansehen", "Video abspielen"),
+ "fr": ("Présentation en vidéo", "Voir sur YouTube", "Lire la vidéo"),
+ "pt": ("Vídeo de apresentação", "Ver no YouTube", "Reproduzir o vídeo"),
+ "pl": ("Przegląd wideo", "Obejrzyj na YouTube", "Odtwórz wideo"),
+ "tr": ("Video tanıtım", "YouTube'da izle", "Videoyu oynat"),
+ "it": ("Video di presentazione", "Guarda su YouTube", "Riproduci il video"),
+}
+
+VIDEO_CSS = """
+.video{max-width:760px;margin:0 auto 8px}
+.vid{position:relative;display:block;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#000;box-shadow:0 14px 40px rgba(0,0,0,.45)}
+.vid img,.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}
+.vid .pl{position:absolute;left:50%;top:50%;width:76px;height:76px;margin:-38px 0 0 -38px;border-radius:50%;background:rgba(0,0,0,.62);border:2px solid rgba(255,255,255,.85);display:grid;place-items:center;transition:.2s}
+.vid .pl::after{content:"";margin-left:6px;border-left:24px solid #fff;border-top:14px solid transparent;border-bottom:14px solid transparent}
+.vid:hover .pl,.vid:focus-visible .pl{background:var(--g);transform:scale(1.08)}
+iframe.vid{width:100%;border:0}
+.vlink{margin:12px 0 0;text-align:center}
+"""
+
+VIDEO_JS = (
+    "<script>document.addEventListener('click',function(e){var a=e.target.closest('a.vid');if(!a)return;"
+    "e.preventDefault();var f=document.createElement('iframe');"
+    "f.src='https://www.youtube-nocookie.com/embed/'+a.dataset.v+'?autoplay=1&rel=0';"
+    "f.className='vid';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.title=a.dataset.t;"
+    "a.replaceWith(f)});</script>"
+)
+
+
+def video_block(lang, slug, name, videos):
+    v = videos.get(slug, {}).get(lang) or videos.get(slug, {}).get("en")
+    if not v:
+        return ""
+    h, watch, play = VT[lang]
+    url = f"https://www.youtube.com/watch?v={v['id']}"
+    return (f'<h2>{h}</h2><div class="video"><a class="vid" href="{url}" data-v="{v["id"]}" data-t="{name}" rel="noopener" aria-label="{play}: {name}">'
+            f'<img src="{SITE_URL}/img/vthumbs/{v["id"]}.webp" width="640" height="360" loading="lazy" alt="{v["title"]}"><span class="pl"></span></a>'
+            f'<p class="vlink"><a href="{url}" rel="noopener" target="_blank">{watch} →</a></p></div>{VIDEO_JS}')
+
+
+SITE_URL = "https://tonnapp.github.io"
